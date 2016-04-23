@@ -1,6 +1,6 @@
-Chan-sccp-b Wiki [[download_button]]
+Chan-sccp Wiki
 ====================================
-Welcome to the wiki for the chan_sccp Project. On these pages here, you can find the support documentation, example setups and more. By the way, all members of the chan-sccp-b project are invited to extend this wiki, update pages and add comments.
+Welcome to the wiki for the chan_sccp Project. On these pages, you can find the support documentation, example setup, Q&A and more. By the way, all members of the chan-sccp project are invited to extend this wiki, update pages and add comments.
 
 **To get started, please have a look at the some of these pages:**
 
@@ -33,8 +33,6 @@ And don't forget to Join our [Google+ Community](https://plus.google.com/communi
 
 Please do not directly contact any of the maintainers of this project for assistance; The project does provide a web site, mailing lists and this wiki.
 
-If you would like, you can make a [donation](https://sourceforge.net/p/chan-sccp-b/donate/) to support the project.
+If you would like, you consider to [![donateQWithPaypal](https://www.paypalobjects.com/webstatic/en_US/btn/btn_donate_pp_142x27.png)](https://www.paypal.com/cgi-bin/webscr?item_name=Donation+to+Chan-SCCP+channel+driver+for+Asterisk&locale.x=en_US&cmd=_donations&business=chan.sccp.b.pp%40gmail.com) to support the project.
 
-[[project_admins]]
-
-Developed under the [GNU License](http://www.gnu.org/licenses/gpl-1.0-standalone.html)
+Developed under the [GNU Public License 1.0](http://www.gnu.org/licenses/gpl-1.0-standalone.html)
