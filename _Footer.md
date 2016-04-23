@@ -1,0 +1,2 @@
+---
+If you would like the chan-sccp project, consider to [![donateQWithPaypal](https://www.paypalobjects.com/webstatic/en_US/btn/btn_donate_pp_142x27.png)](https://www.paypal.com/cgi-bin/webscr?item_name=Donation+to+Chan-SCCP+channel+driver+for+Asterisk&locale.x=en_US&cmd=_donations&business=chan.sccp.b.pp%40gmail.com) to show your support and enthusiasm.
