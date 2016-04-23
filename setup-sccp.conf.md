@@ -13,7 +13,7 @@ Pointers:
  * refer to [Button Configuration]
 
 Example sccp.conf:
-[sccp.conf](../master/conf/sccp.conf)
+[sccp.conf](../blob/master/conf/sccp.conf)
 
 [[include repo=chan-sccp-b:code path=/trunk/conf/sccp.conf]]
 
