@@ -12,15 +12,10 @@ Pointers:
  * refer to [Realtime Configuration]
  * refer to [Button Configuration]
 
-Example sccp.conf:
-[sccp.conf](../blob/master/conf/sccp.conf)
+Example [sccp.conf](../raw/master/conf/sccp.conf)
+Example [sccp.conf.annotated](../raw/master/conf/sccp.conf.annotated) with all possible parameter
 
-[[include repo=chan-sccp-b:code path=/trunk/conf/sccp.conf]]
+These parameters/options are defined directly in the sources [here](../raw/master/src/sccp_config_entries.hh)
 
-All Possible sccp.conf parameters:
-[[include repo=chan-sccp-b:code path=/trunk/conf/sccp.conf.annotated]]
-
-Where are these parameters/options defined:
-[[include repo=chan-sccp-b:code path=/trunk/src/sccp_config_entries.hh]]
 
 
