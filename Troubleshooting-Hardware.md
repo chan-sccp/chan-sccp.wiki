@@ -186,4 +186,4 @@ http://www.hardwarebook.info/Cisco_Console_%289%29
 http://www.connectzone.com/cab-7960-cons.html
 
 ## 7912G Rebooting aster Successfull Registration ##
-See [712G Rebooting](712G Rebooting after Successfull Registration)  after Successfull Registration.
+See [7912G Keeps Rebooting](Troubleshooting: 7912G Keeps Rebooting event after Successfull Registration) even after Successfull Registration.
