@@ -33,6 +33,4 @@ And don't forget to Join our [Google+ Community](https://plus.google.com/communi
 
 Please do not directly contact any of the maintainers of this project for assistance; The project does provide a web site, mailing lists and this wiki.
 
-If you would like, you consider to [![donateQWithPaypal](https://www.paypalobjects.com/webstatic/en_US/btn/btn_donate_pp_142x27.png)](https://www.paypal.com/cgi-bin/webscr?item_name=Donation+to+Chan-SCCP+channel+driver+for+Asterisk&locale.x=en_US&cmd=_donations&business=chan.sccp.b.pp%40gmail.com) to support the project.
-
 Developed under the [GNU Public License 1.0](http://www.gnu.org/licenses/gpl-1.0-standalone.html)
