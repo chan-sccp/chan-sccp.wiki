@@ -10,7 +10,7 @@ Welcome to the wiki for the chan_sccp Project. On these pages, you can find the 
 * [[How to setup the chan_sccp Module]]
 * [[Frequently Asked Questions]]
 * Troubleshooting
-    * [Software](Troubleshooting)
+    * [Software](Troubleshooting Software)
     * [Hardware](Troubleshooting Hardware)
 * [[Cisco-XML]]
 * [[User Manuals]]
