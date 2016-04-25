@@ -16,7 +16,7 @@ Welcome to the wiki for the chan_sccp Project. On these pages, you can find the 
 * [[User Manuals]]
 * Using the [[FreePBX]] Frontend
 * [[Snippets]]
-* [[Donations]]
+* [[Donate]]
 * Interesting/Remote [[Links]]
 * [Chan-SCCP developers](../blob/master/AUTHORS)
 
