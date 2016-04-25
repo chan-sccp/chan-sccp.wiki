@@ -24,3 +24,6 @@ Tip:
 To reduce the amount of work when setting up new phone, instead of copying SEP...cnf.xml file, you can just create a small number of template files per type and softlink directly to them (reduce diskspace / work).
 
 You can find more information about the parameters inside the cnf.xml files via [conf/tftp/SEP0000000000.cnf.xml_annotated](../raw/master/conf/tftp/SEP0000000000.cnf.xml_annotated)
+
+Tip:
+To speed up restarting Java Based phones, you need to know that they will try to download firmware files via http on port 6970 before connecting to the tftp server. If you do not provide an http server on this port, the device have to wait for the http request to timeout, which can take some time. makeing the restart on these devices slow. Just start a new http service on 6970 and point it at the same tftpboot directory to speed things up.
