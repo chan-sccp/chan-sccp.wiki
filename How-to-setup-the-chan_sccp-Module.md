@@ -15,7 +15,6 @@ Basic Setup
 * [setup sccp.conf](setup sccp.conf)
 * [Button Configuration](Button Configuration)
 * [asterisk dialplan](asterisk dialplan)
-* [change firmware to sccp](change firmware to sccp)
 
 Advanced Setup
 --------------
