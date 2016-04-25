@@ -1,7 +1,7 @@
 If you would like to make a financial contribution to the chan-sccp-b project then make a [donation](https://www.paypal.com/cgi-bin/webscr?item_name=Donation+to+Chan-SCCP+channel+driver+for+Asterisk&locale.x=en_US&cmd=_donations&business=chan.sccp.b.pp%40gmail.com) via paypal. A donation is more than welcome and will secure the existence of the project into the future.
 
 Donations Received
-==================
+------------------
 
 | Date        | Name                                                            | Amount (USD) |
 | ----------- | --------------------------------------------------------------- | ------------:|
