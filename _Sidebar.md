@@ -5,7 +5,7 @@
 * [[How to setup the chan_sccp Module]]
 * [[Frequently Asked Questions]]
 * Troubleshooting
-    * [Software](Troubleshooting)
+    * [Software](Troubleshooting Software)
     * [Hardware](Troubleshooting Hardware)
 * [[Cisco-XML]]
 * [[User Manuals]]
