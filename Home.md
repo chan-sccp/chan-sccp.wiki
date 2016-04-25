@@ -8,14 +8,13 @@ Welcome to the wiki for the chan_sccp Project. On these pages, you can find the 
 * [Features](Features)
 * [Building and Installation Guide](Building and Installation Guide)
 * [How to setup the chan_sccp Module](How to setup the chan_sccp Module)
-* [What is new](What is new)
-* Using the [FreePBX](FreePBX) Frontend
 * [Frequently Asked Questions](Frequently Asked Questions)
 * Troubleshooting
     * [Software](Troubleshooting)
     * [Hardware](Troubleshooting Hardware)
 * [Cisco-XML](Cisco-XML)
 * [User Manuals](User Manuals)
+* Using the [FreePBX](FreePBX) Frontend
 * [Snippets](Snippets)
 * [Donations](Donate)
 * Interesting/Remote [Links](Links)
