@@ -7,4 +7,5 @@ If you would like to see a new feature in one of the coming releases, then visit
 - check if it does not already [exist](https://github.com/chan-sccp/chan-sccp/issues)
 - create a new [issue](https://github.com/chan-sccp/chan-sccp/issues/new)
 - mark it with the 'enhancement' label
+
 Thanks !
