@@ -18,7 +18,7 @@ Welcome to the wiki for the chan_sccp Project. On these pages, you can find the 
 * [Snippets](Snippets)
 * [Donations](Donate)
 * Interesting/Remote [Links](Links)
-* [Can-sccp developers](../blob/master/AUTHORS)
+* [Chan-SCCP developers](../blob/master/AUTHORS)
 
 **Guidelines:**
 
