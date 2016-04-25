@@ -2,7 +2,7 @@ This page can be used to exchange user manuals in different languages. When you 
 
 Language      | Link               | PDF URL
 ------------- | ------------------ | -----------------------------------------
-English       | [[English Manual]] | [![English Manual](../images/pdf_logo.png)](http://example.org/URL.pdf)
+English       | [[English Manual]] | [![English Manual](images/pdf_logo.png)](http://example.org/URL.pdf)
 German        | [[German Manual]]  | [![German Manual](../images/pdf_logo.png)](http://example.org/URL.pdf)
 French        | [[French Manual]]  | [![French Manual](../images/pdf_logo.png)](http://example.org/URL.pdf)
 
