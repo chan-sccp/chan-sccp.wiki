@@ -13,7 +13,7 @@
 * [Snippets](Snippets)
 * [Donations](Donate)
 * Interesting/Remote [Links](Links)
-* [More](Meet the Authors) about who has developed/is developing chan-sccp-b.
+* [Chan-SCCP developers](../blob/master/AUTHORS)
 
 **Guidelines:**
 * [Discuss Issues](Discuss Issues)
