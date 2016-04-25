@@ -12,7 +12,7 @@ Follow these links to find out more about these features:
 * [[Conferencing]]
 * [[Hotline]]
 * [[AdHoc - Plar]]
-* [[Compilation]][
+* [[Compilation]]
 * [[Troubleshooting]]
 
 If you have installed [[FreePBX]] and would like to know how to integrate chan-sccp and [[FreePBX]] to work together nicely, have a look here [[FreePBX]]
