@@ -12,11 +12,9 @@ Pointers:
  * checkout [Realtime Configuration]
  * make sure you uderstand [Button Configuration]
 
-Example sccp.conf:
-
-[![Alt sccp.conf](../raw/master/conf/sccp.conf)](../raw/master/conf/sccp.conf)
-
-Example [sccp.conf](../raw/master/conf/sccp.conf.annotated) with all possible parameter
+Examples:
+- basic [sccp.conf](../raw/master/conf/sccp.conf)
+- extended [sccp.conf.annotated](../raw/master/conf/sccp.conf.annotated) with all possible parameters
 
 These parameters/options are defined directly in the sources [here](../raw/master/src/sccp_config_entries.hh)
 
