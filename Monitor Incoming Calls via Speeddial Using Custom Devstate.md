@@ -1,6 +1,3 @@
-Monitor Inbound Calls via Speed-dial Using Custom Dev-state 
-============================================================
-
 You could specify the following hinted speeddial button in sccp.conf:
 
     [SEP.......]
@@ -50,4 +47,4 @@ Now we should have a flashing speeddial on the sccp phone when we have an incomi
     exten => _**001.,n,Pickup(${EXTEN:2}@PICKUPMARK)
     exten => _**001.,n,Hangup()
 
-(Example created by Marcello)
+(Example created by @marcelloceschia)

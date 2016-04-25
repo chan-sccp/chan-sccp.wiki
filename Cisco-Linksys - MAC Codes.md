@@ -1,9 +1,9 @@
-Cisco/Linksys - MAC Codes
-===
+As we all know, Cisco use a different MAC vendor ID code for each handset model and can use different ID's
+for the same model and different models can have the same ID! This is a pain when trying to do auto-provision (amongst other things).
+So I have created this list as a guide to get you started. 
 
-As we all know, Cisco use a different MAC vendor ID code for each handset model and can use different ID's for the same model and different models can have the same ID! This is a pain when trying to do auto-provision (amongst other things). So I have created this list as a guide to get you started. 
-
-If you have any codes that are not listed here (or can correct any errors there may be), please either edit this page directly (preferred) or e-mail them to me (see my SF profile for the address) and I'll get them added to this list ASAP.
+If you have any codes that are not listed here (or can correct any errors there may be), please either edit this page directly (preferred)
+or e-mail them to me (see my SF profile for the address) and We'll add them added to this list ASAP.
 
 Here are the codes I have so far...
 
