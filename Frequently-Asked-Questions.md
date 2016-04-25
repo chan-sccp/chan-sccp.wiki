@@ -1,10 +1,10 @@
 Follow these links to find out more about these features:
 
-* [[Shared Lines]
-* []Dynamic Speeddials]]
-* [[Feature Button]]
+* [[Shared Lines]]
+* [[Dynamic Speeddials]]
+* [[Button Configuration]]
 * [[Softkeys]]
-* [[Module Reload][
+* [[Module Reload]]
 * [[Dialplan]]
 * [[Dialplan Functions]]
 * [[Device/Channel State]]
