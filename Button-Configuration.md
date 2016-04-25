@@ -1,5 +1,3 @@
-Button Configuration
-====================
 We do not use the different autologin, speeddial options any longer, instead chan-sccp-b uses a unified scheme for adding buttons: Each button is added to the phone in the order as specified in the config file by specifying a "button" assignment. The syntax is:
 
     button = <empty|line|speeddial|feature|service>[, name[, option1[, option2]]]
