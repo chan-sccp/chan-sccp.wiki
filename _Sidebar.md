@@ -3,7 +3,6 @@
 * [Features](Features)
 * [Building and Installation Guide](Building and Installation Guide)
 * [How to setup the chan_sccp Module](How to setup the chan_sccp Module)
-* [What is new](What is new)
 * Using the [FreePBX](FreePBX) Frontend
 * [Frequently Asked Questions](Frequently Asked Questions)
 * Troubleshooting
