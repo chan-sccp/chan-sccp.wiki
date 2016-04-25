@@ -52,3 +52,7 @@ xinetd & in.tftpd
         server_args     = /data/tftpboot
         FLAGS           = IPv6 IPv4
     }
+
+Tip: Java Phones and Provisioning over http:
+-----
+To speed up restarting Java Based phones, you need to know that they will try to download firmware files via http on port 6970 before connecting to the tftp server. If you do not provide an http server on this port, the device have to wait for the http request to timeout, which can take some time. makeing the restart on these devices slow. Just start a new http service on 6970 and point it at the same tftpboot directory to speed things up.
