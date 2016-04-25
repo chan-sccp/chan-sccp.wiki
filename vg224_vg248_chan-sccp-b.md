@@ -295,7 +295,7 @@ To use these 'devices' with chan-sccp-b, you can use this in your sccp.conf file
  
 
 For configuration of Cisco  VG224 device might look something like:
-[[include ref=vg224_config]]
+[[vg224_config]]
  
 You can use the Web Interface of the VG224/VG248 to change the settings for:
 
