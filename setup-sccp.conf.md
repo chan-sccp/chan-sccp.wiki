@@ -12,7 +12,9 @@ Pointers:
  * checkout [Realtime Configuration]
  * make sure you uderstand [Button Configuration]
 
-Example [sccp.conf](../raw/master/conf/sccp.conf)
+Example sccp.conf:
+
+[![Alt sccp.conf](../raw/master/conf/sccp.conf)](../raw/master/conf/sccp.conf)
 
 Example [sccp.conf](../raw/master/conf/sccp.conf.annotated) with all possible parameter
 
