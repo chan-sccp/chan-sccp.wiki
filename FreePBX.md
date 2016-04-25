@@ -1,6 +1,6 @@
 Installation
 ============
-The installation of Chan-SCCP-B from source has been simplified to the point that the preferred method is always installation from source. Chan-SCCP-B Versions since 4.1 automatically take into account the various versions of Asterisk and install correctly based on that.
+The installation of Chan-SCCP-B from source has been simplified to the point that the preferred method is always installation from source. Chan-SCCP Versions since 4.1 automatically take into account the various versions of Asterisk and install correctly based on that.
 
 > ***Note: Centos 5 / 6***
 > 
@@ -327,18 +327,15 @@ To quickly change speeddials or other display elements on your SCCP connected ph
 
 Be sure to update the appropriate res_\*mysql.conf file to connect the realtime engine to the changes in the extconfig.conf file.
 
-<pre>
-echo "sccpdevice => mysql,asterisk,sccpdevice >> /etc/asterisk/extconfig.conf
-echo "sccpline => mysql,asterisk,sccpline >> /etc/asterisk/extconfig.conf
-mysql -p asterisk < /usr/src/chan-sccp-b/conf/mysql-v5.sql
-</pre>
+    echo "sccpdevice => mysql,asterisk,sccpdevice" \>\> /etc/asterisk/extconfig.conf
+    echo "sccpline => mysql,asterisk,sccpline" \>\> /etc/asterisk/extconfig.conf
+    mysql -p asterisk < /usr/src/chan-sccp-b/conf/mysql-v5.sql
 
 This information may need to change with FreePBX 13.
 
 One-way audio after coming off hold
 -----------------------------------
 From time to time, people will experience a problem with one-way or no audio after coming back from "on-hold" or "in-queue".  This problem can be traced to the fact that most sound files for Music On Hold and Announcements are stored as GSM files, but SCCP doesn't support GSM codecs natively.  The solution to the problem is to transcode your sound files into the format(s) you use.  For people in the US, the default should be "U-Law" and for everyone else, the default is "A-Law".
-
 <pre>
 #!/bin/sh
 #
@@ -352,13 +349,12 @@ do
     done
 done
 </pre>
-
 Note that production systems should always statically transcode their files (when possible) to minimize transcoding on the fly.
 
 FreePBX Specifics
 =================
 There are some FreePBX "unique" elements that you need to be aware of.
 
-1)  When using FreePBX, double check the context in which your phones will be installed.  The normal context for chan-sccp-b is "default", which is equivalent to "from-internal" in FreePBX.  Some users find that "from-internal-xfer" works better for them than the stock "from-internal".  The "bad-numbers" context was not entailed in "from-internal-xfer", speeding up dialing in countries not having a fix number dialplan (germany for example).
+1) When using FreePBX, double check the context in which your phones will be installed. The normal context for chan-sccp-b is "default", which is equivalent to "from-internal" in FreePBX. Some users find that "from-internal-xfer" works better for them than the stock "from-internal". The "bad-numbers" context was not entailed in "from-internal-xfer", speeding up dialing in countries not having a fix number dialplan (germany for example).
 
-2)  When configuring your system, if you have problems with RTP working sporadically when you allow the system to bind to 0.0.0.0, change the bind address to the server address of your PBX.  If your server lives behind a NAT, your server address will probably be something like 192.168.x.x or 10.0.0.x.  If not, if the system has multiple NICs and only one is associated with PBX functionality, or if the system is dual-addressed, use the address of the interface that the SCCP phones connect to. For most installations, 0.0.0.0 should work fine - you should only do this is you are having one-way audio problems with JUST your SCCP phones.
+2) When configuring your system, if you have problems with RTP working sporadically when you allow the system to bind to 0.0.0.0, change the bind address to the server address of your PBX. If your server lives behind a NAT, your server address will probably be something like 192.168.x.x or 10.0.0.x. If not, if the system has multiple NICs and only one is associated with PBX functionality, or if the system is dual-addressed, use the address of the interface that the SCCP phones connect to. For most installations, 0.0.0.0 should work fine - you should only do this is you are having one-way audio problems with JUST your SCCP phones.
