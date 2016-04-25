@@ -15,6 +15,7 @@
 ***FreePBX Section***
 
 * [[Setup FreePBX]]
+* [[FreePBX]]
 * [[Intercom HOW-TO]]
 * Todo
    * [Realtime DB](Realtime DB-FreePBX)
