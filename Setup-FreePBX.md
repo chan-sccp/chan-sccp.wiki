@@ -430,7 +430,7 @@ There are some FreePBX "unique" elements that you need to be aware of.
 
 -- If the system has multiple NICs and only one is associated with PBX functionality, or if the system is dual-addressed, using the address of the interface that the SCCP phones connect to can minimize some network problems. For most installations, 0.0.0.0 should work fine - you should only do this is you are having one-way audio problems with JUST your SCCP phones.
 
-FreePBX Snippets
+FreePBX Related Links / Snippets
 -----------------
 * [[FreePBX]]
 * [[Intercom HOW-TO]]
