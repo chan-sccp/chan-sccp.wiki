@@ -1,6 +1,3 @@
-How to setup the chan_sccp Module
-=================================
-
 This page will guide you in setting up your asterisk server. 
 
 If you are using [FreePBX](http://www.freepbx.org/), please follow these [guidelines](FreePBX) instead.
