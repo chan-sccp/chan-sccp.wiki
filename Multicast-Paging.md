@@ -4,21 +4,17 @@ The main script requires [PAMI](http://marcelog.github.io/PAMI/) as it retrieves
 
 You can improve the speed for large page groups by using push2phone.php.  Replace
 
-~~~~~~
-  echo $pusher->push2phone($ip)
-~~~~~~
+    echo $pusher->push2phone($ip)
 
 with
 
-~~~~~~
-  exec("php push2phone.php {$ip} \"{$uri}\" {$uid} {$pwd} > /dev/null &")
-~~~~~~
+    exec("php push2phone.php {$ip} \"{$uri}\" {$uid} {$pwd} > /dev/null &")
 
 This will shell off a php process and background it, moving on to the next phone while the new process waits for a responce.  Paging a dozen sets on a dual core PC with 4gb of RAM only takes 0.2s.
 
 One big caveat I didn't think of so I'll put it up here at the top.  If your PBX is multi-homed make sure you add routing for multicast to go out the interface your phones are connected to, eg.
 
-route add -net 239.0.0.0/8 dev eth0.2
+    route add -net 239.0.0.0/8 dev eth0.2
 ****
 ####paging.php####
 
