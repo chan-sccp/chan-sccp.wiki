@@ -4,7 +4,7 @@ UNIX, BSD and Linux
 These instructions are valid for most UNIX-like operating systems, including BSD and Linux variants.
 Precompiled for your Platform
 
-On http://chan-sccp-b.sourceforge.net/download.shtml you can find links to a lot of precompiled versions of chan-sccp-b. You can just at the specific repository file specific to your platform to your system and install chan-sccp-b from there.
+In [README.md](../blob/README.md) you can find links to a lot of pre-compiled versions of chan-sccp. You can just at the specific repository file specific to your platform to your system and install chan-sccp from there.
 Prerequisites
 
 The following prerequisites are required:
@@ -22,30 +22,54 @@ Building and Installation
 * Using Prebuild Binaries:
     * [OpenSuSE](http://download.opensuse.org/repositories/home:/chan-sccp-b:/)
     * [Centos / Fedora](http://download.opensuse.org/repositories/home:/chan-sccp-b:/other/)
-    * [Debian 6.0](http://download.opensuse.org/repositories/home:/chan-sccp-b:/asterisk-1.6_chan-sccp-b/Debian_6.0/) / [Debian 7.0](http://download.opensuse.org/repositories/home:/chan-sccp-b:/asterisk-1.8_chan-sccp-b/Debian_7.0/)
+    * [Debian 7.0](http://download.opensuse.org/repositories/home:/chan-sccp-b:/asterisk-1.8_chan-sccp-b/Debian_7.0/)
+    * [Debian 8.0](http://download.opensuse.org/repositories/home:/chan-sccp-b:/asterisk-11_chan-sccp-b/Debian_8.0/)
     * [Ubuntu / Launchpad / PPA](https://launchpad.net/~chan-sccp-b/+archive/ubuntu/ppa)
 
     > Note: When installing prebuild binaries please include debuginfo / symbol packages aswell, this will make debugging using gdb possible at a later stage.
 
 * Source Based:
     * Using the Repository (preferred)
-        * SVN Checkout:
-    svn co https://svn.code.sf.net/p/chan-sccp-b/code/trunk chan-sccp-b-trunk
-        * Or [Generate Tarball from the Repository](https://sourceforge.net/p/chan-sccp-b/code/HEAD/tarball?path=/trunk)
-    * Download [Release Tarball](https://sourceforge.net/projects/chan-sccp-b/files/latest/download?source=files)
+        * Git Master (current stable repository):
+
+            <pre>
+            git clone https://github.com/chan-sccp/chan-sccp chan-sccp_master
+            cd chan-sccp_master
+            git checkout master
+            </pre>
+         * Or get a [master-tarball](https://github.com/chan-sccp/chan-sccp/archive/master.tar.gz) directly from the Repository
+        * Git Develop (current development repository):
+
+            <pre>
+            git clone https://github.com/chan-sccp/chan-sccp chan-sccp_develop
+            cd chan-sccp_develop
+            git checkout develop
+            </pre>
+        * Or get a [develop-tarball directly](https://github.com/chan-sccp/chan-sccp/archive/master.tar.gz) from the Repository
+    * Releases
+        * Git:
+
+            <pre>
+            git clone https://github.com/chan-sccp/chan-sccp chan-sccp_release
+            cd chan-sccp_release
+            git branch -a               #show all the branch and pick one
+            git checkout vx.x
+            </pre>
+    * Pick a [Release Tarball](https://github.com/chan-sccp/chan-sccp/releases)
 
 * Compiling:
     * Extract the source tree to a clean directory.
-    * If you are using subversion/svn then perform an update:
+    * If you are using git then get the latest revision using:
 
-        > svn update
+        > git pull
 
     * To get started with configure please run (run "./configure --help" to get a list of all the possible configure flags)
     * Note: Some of the configure switches have changed during the latest development, please check before running configure (./configure --help)
 
         > ./configure [....any configure flags you like, see below....]
-        > make
+        > make            # or 'make -j2' to use 2 cpu's 
         > make install
+        > make reload     # unload and load a previously installed chan-sccp module
 
 For source code maintainers it is important to know that when you change something in one of the Makefile.am files or configure.ac you should run ./tools/bootstrap.sh before commiting to the repository. 
 
