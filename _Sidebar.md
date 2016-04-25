@@ -1,4 +1,4 @@
-**Main Menu:**
+[**Main Menu:**](Home)
 * [What is chan-sccp-b](What is chan-sccp-b)
 * [Features](Features)
 * [Building and Installation Guide](Building and Installation Guide)
