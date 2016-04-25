@@ -11,7 +11,7 @@
 * [[User Manuals]]
 * Using the [[FreePBX]] Frontend
 * [[Snippets]]
-* [[Donations]]
+* [[Donate]]
 * Interesting/Remote [[Links]]
 * [Chan-SCCP developers](../blob/master/AUTHORS)
 
