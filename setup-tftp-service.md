@@ -1,6 +1,3 @@
-Setting up a TFTP Service
-=========================
-
 Following config examples use /data/tftpboot as their tftp root directory.
 
 atftpd
