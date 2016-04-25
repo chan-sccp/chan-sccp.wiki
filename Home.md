@@ -22,7 +22,7 @@ Welcome to the wiki for the chan_sccp Project. On these pages, you can find the 
 
 **Guidelines:**
 
-* [Discuss Issues](Discuss Issues)
+* [[Reporting Issues]]
 * [Reporting Bugs](Reporting Bugs)
 * [Developers Guide](Developers Guide)
 
