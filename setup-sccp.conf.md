@@ -3,7 +3,7 @@ Setup chan-sccp-b
 
 Pointers:
 
- * check the sccp.conf.* in the [conf](../blob/master/conf/] directory 
+ * check the sccp.conf.* in the [conf-directory](../blob/master/conf/)
  * Also try out 'gen_sccpconf' which can generate an sccp.conf for you
  * Start by using the sccp.conf.minimal and build from there, following the comments in [sccp.conf](../raw/master/conf/sccp.conf.annotated)
  * test the initial installation
