@@ -1,4 +1,0 @@
-Meet the Authors
-================
-
-[[members]]
