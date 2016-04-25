@@ -19,4 +19,4 @@
 
 * [[Reporting Issues]]
 * [[Reporting Bugs]]
-* [[Developers Guide]]
+* [[Becoming one of the Developers]]
