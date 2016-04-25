@@ -14,7 +14,7 @@ If you find yourself needing to change the software that comes with the system, 
 > Follow the instructions on [Update Compiler - Devtools on CentOS](Update Compiler - Devtools on CentOS)
 > If you skip this step, you will experience problems with both asterisk as well as chan-sccp-b !
 
-Chan-SCCP-B Specific Menuselect Options
+Chan-SCCP Specific Menuselect Options
 ---------------------------------------
 
 There are no "required" changes to menuselect for Chan-SCCP-B. If you are in menuselect and choosing options, there are a couple that can be helpful.  
@@ -39,9 +39,8 @@ Once you done, all you should need to do is "make" and "make install".
 
 After you create your new Asterisk version, you may get a warning that certain modules in the '/usr/lib/asterisk/modules" directory were not created with this version of the software. If you get a message and a list of modules that may be incompatible, you can selectively delete them from the modules directory, or just delete the contents of the directory and "make install" again.
 
-Chan-SCCP-B Install
-===================
-
+Chan-SCCP Installation
+======================
 The simplest way to install Chan-SCCP-B is to install it from source. The method couldn't be simpler.
 
 Download the latest version of the source from the SVN repository. Since version 4.1 of the SCCP software, the source correctly builds and connects to all Asterisk versions.
@@ -50,34 +49,28 @@ Download the latest version of the source from the SVN repository. Since version
 #!/bin/sh
 #
 cd /usr/src
-svn checkout svn://svn.code.sf.net/p/chan-sccp-b/code/trunk chan-sccp-b-trunk | grep 'Checked out revision' | sed 's/[^0-9]*//g' > version.tmp
-revision=`head -1 version.tmp`
-rm -f version.tmp
-mv chan-sccp-b-trunk chan-sccp-b-${revision}
-rm -f chan-sccp-b
-ln -sf chan-sccp-b-${revision} chan-sccp-b
+git clone https://github.com/chan-sccp/chan-sccp chan-sccp-master
 </pre>
 
 Once you have the source code unpacked, cd to the source code directory and type the following:
 
 <pre>
-cd /usr/src/chan-sccp-b
+cd /usr/src/chan-sccp-master
 make clean 
-./configure
-make
+./configure [.... the configure flags you want ...]             # (see ./configure --help)
+make -j2
 make install
+make reload
 </pre>
 
 The system now defaults to including debugging symbol tables, so you don't need to do anything to include these symbols.
 
 Module Configuration Changes
 ----------------------------
-
 At this point, it's usually a good idea to modify the file '/etc/asterisk/modules.conf'. In this file, we need to make sure that the 'chan_sccp' module gets loaded and the 'chan_skinny' module does not. There are stylistical different ways to accomplish this change, but they all boil down to changing the "load chan_skinny" directive to "noload chan_skinny" and adding "load chan_sccp". The location in the file for these two lines is entirely up to you.
 
 SCCP Setup
 ==========
-
 The simplest way to start is to use the sccp.freepbx.conf from the contrib directory in the source. This file has all of the options required for a working FreePBX installation. There are only two changes: the first is that you need to change the various context entries from "context = sccp" to "context = from-internal-xfer". If you use the "\*65 - report your extension" feature to work from the phones, you
 will need to choose "context = from-internal".
 
@@ -91,7 +84,6 @@ The entry marked "This device uses custom technology" should be filled in with "
 
 Dialplan
 ======== 
-
 Making dialplan changes to support SCCP is no different than making dialplan changes for any other type of phone.
 
 SCCP can use existing dialplan elements for functions that it needs. For example, you can use the default diaplan context "from-internal" and "from-internal-xfer" in the "sccp.conf" to make chan-sccp-b compatible with the default dialplan delivered with FreePBX based solutions. 
@@ -103,7 +95,6 @@ When hand-making updates to the dialplans, be sure to use the extensions\_custom
 An example of an SCCP specific element is the "Under Chin" paging macro for SCCP phones.
 
 <pre>
-
 ; Underchin paging for SCCP Phones
 [macro-underchin-paging-sccp]
 exten => s,1(check),ChanIsAvail(SCCP/${ARG1},sj)
@@ -378,23 +369,18 @@ Tips and Tricks
 
 Realtime Options
 ----------------
-
 To quickly change speeddials or other display elements on your SCCP connected phone, make
 your changes to the real-time database defined in sccp.conf. Update the tables identified in the sccp.conf file directives "devicetable=" and "linetable=". You can remove the entries from the files once they are documented the database, or you can back your changes up to the configuration file in /etc/asterisk/sccp*.conf.
 
 To add real-time options to your system, you will need to add an "\[asterisk\]" context to your res\*mysql\*conf file. Note that this filename varies based on the version of Asterisk you using. To be safe, modify all occurrences of the file. To make the other changes, use the following commands:
 
-<pre>
-vi /etc/asterisk/res*mysql*conf
-echo "sccpdevices => mysql,asterisk,sccpdevice >> /etc/asterisk/extconfig.conf
-echo "sccplines => mysql,asterisk,sccpline >> /etc/asterisk/extconfig.conf
-mysql -p asterisk < /usr/src/SCCP-V.../conf/mysql-v5.sql
-
-</pre>
+    vi /etc/asterisk/res*mysql*conf
+    echo "sccpdevices => mysql,asterisk,sccpdevice" \>\> /etc/asterisk/extconfig.conf
+    echo "sccplines => mysql,asterisk,sccpline" \>\> /etc/asterisk/extconfig.conf
+    mysql -p asterisk < /usr/src/chan-sccp-master/conf/mysql-v5.sql
 
 Contents of sample res_config_mysql.conf
 ----------------------------------------
-
 <pre>
 [general]
 dbhost = 127.0.0.1
@@ -415,7 +401,6 @@ Note the additional [asterisk] context. This conforms with the second argument i
 
 One-way audio after coming off hold
 -----------------------------------
-
 From time to time, people will experience a problem with one-way or no audio after coming back from "on-hold" or "in-queue". This problem can be traced to the fact that most sound files for Music On Hold and Announcements are stored as GSM files, but SCCP doesn't support GSM codecs natively. The solution to the problem is to transcode your sound files into the format(s) you use. For people in the US, the default should be "U-Law" and for everyone else, the default is "A-Law".
 
 <pre>
@@ -437,7 +422,6 @@ Note that production systems should always statically transcode their files (whe
 
 FreePBX Specifics
 =================
-
 There are some FreePBX "unique" elements that you need to be aware of.
 
 -- When using FreePBX, double check the context in which your phones will be installed. The normal context for chan-sccp-b is "default", which is equivalent to "from-internal" in FreePBX. Some users find that "from-internal-xfer" works better for them than the stock "from-internal". The "bad-numbers" context is not included in "from-internal-xfer", speeding up dialing in countries not having a fixed number phone template in the dialplan (most of Europe, for example).
@@ -446,3 +430,9 @@ There are some FreePBX "unique" elements that you need to be aware of.
 
 -- If the system has multiple NICs and only one is associated with PBX functionality, or if the system is dual-addressed, using the address of the interface that the SCCP phones connect to can minimize some network problems. For most installations, 0.0.0.0 should work fine - you should only do this is you are having one-way audio problems with JUST your SCCP phones.
 
+FreePBX Snippets
+-----------------
+* [[FreePBX]]
+* [[Intercom HOW-TO]]
+* [[Update Compiler - Devtools on CentOS]]
+* [Realtime DB](Realtime DB-FreePBX)
