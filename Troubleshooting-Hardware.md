@@ -1,7 +1,8 @@
 This section is meant to provide some helpful hints when troubleshooting a variety of software/hardware issues.
 
 - - -
-## SCCP Phone Is Unprovisioned or Is Unable to Obtain an IP Address ##
+SCCP Phone Is Unprovisioned or Is Unable to Obtain an IP Address
+-------
 To determine why a phone is unprovisioned or unable to obtain an IP address, perform the following tasks as necessary:
 
 * If you are using DHCP to configure the phone, verify that you are setting the "Next-Server" address correctly. This entry should point at your TFTP server for your phones, which may or may not be the same as the rest of your network devices. 
@@ -25,7 +26,8 @@ Troubleshooting using a pc as a standin replacement for a SCCP phone:
 * Use telnet ???.???.???.??? 2000 to connect to the asterisk server to verify connectivity to the PBX and the availability of the Chan-sccp-b module.
 
 - - -
-## Outbound Calls Cannot Be Placed from a SCCP Phone ##
+Outbound Calls Cannot Be Placed from a SCCP Phone
+-------
 If a call cannot be placed from a SCCP phone, perform the following tasks as necessary:
 
 * Verify that the SCCP phone network configuration IP address parameters have been correctly entered or received from a DHCP server.
@@ -36,7 +38,8 @@ If a call cannot be placed from a SCCP phone, perform the following tasks as nec
 * Set 'sccp debug core, pbx' and review the logging produced.
 
 - - -
-## Inbound Calls Cannot Be Received on a SCCP Phone ##
+Inbound Calls Cannot Be Received on a SCCP Phone
+-------
 If inbound calls cannot be received on a SCCP phone, perform the following tasks as necessary:
 
 * Verify that the extension is available in your dialplan
@@ -44,7 +47,8 @@ If inbound calls cannot be received on a SCCP phone, perform the following tasks
 * Verify that the phone is registered to the Asterisk PBX. During registration the server name is displayed on the LCD and you can check the Setting to make sure it is connected to the right PBX. If you have setup a hint for this extension, using the 'core show hints' command should show the device as 'Idle', instead of 'Unavailable'.
 
 - - -
-## Poor Voice Quality on the SCCP Phone ##
+Poor Voice Quality on the SCCP Phone
+-------
 If a call's voice quality is compromised on the SCCP phone, perform the following tasks as necessary:
 
 * Check the network path for errors, packet drops, loss, loops, and so forth.
@@ -56,7 +60,8 @@ If a call's voice quality is compromised on the SCCP phone, perform the followin
 * Start Collecting the [Call Quality Statistics] to get a better picture.
 
 - - -
-## DTMF Digits Do Not Function Properly ##
+DTMF Digits Do Not Function Properly
+-------
 If DTMF digits are not functioning properly, perform the following tasks as necessary:
 
 * If out-of-bound signalling through the Audio/Video Transport (AVT) tone method has been enabled (through the dtmfmode=outofband or dtmfmode=auto configuration file parameter), verify that the remote device supports AVT tones (as defined in RFC 2833). If AVT tones have been enabled and the remote device does not support AVT tones, check for packet loss in the end-to-end path.
@@ -64,7 +69,8 @@ If DTMF digits are not functioning properly, perform the following tasks as nece
 * Verify the length of the tones being created. The tone must have a minimum signal duration of 40 ms with signalling velocity (tone and pause) of no less than 93 ms (as defined in RFC 2833).
 
 - - -
-## SCCP Phones Do Not Work When Plugged into a POE Switch ##
+SCCP Phones Do Not Work When Plugged into a POE Switch
+-------
 If the SCCP phones do not work when plugged into a line-powered / POE switch, perform the following tasks:
 
 * Verify that the phone is running version 2.0 or higher firmware. (Line-powered/POE support was not available in version 1.0.)
@@ -72,7 +78,8 @@ If the SCCP phones do not work when plugged into a line-powered / POE switch, pe
 * Verify the type and voltage of the POE connection. Older Cisco phones (refered to as pre-standard) phones will only work with Cisco 'pre-standard' POE switches or power injectors. Also, different POE switches provide different power levels (48 volts and 12 volts being the most common). 
 
 - - -
-## Reset phone to Factory Settings ##
+Reset phone to Factory Settings
+-------
 * Native (CNU Based):
     * [[790X & 7912 Series]]
     * [[7940 & 7960 Series]]
@@ -82,7 +89,8 @@ If the SCCP phones do not work when plugged into a line-powered / POE switch, pe
     * [[SPA Series]]
 
 - - -
-## Using the Aux port for Terminal Access (Console Port) ##
+Using the Aux port for Terminal Access (Console Port)
+-------
 This last part is not for the faint of heart. For some in-depth debugging it is possible to gain direct access to debug output on the phone, using a custom RJ-11 to RJ-45 Cable.
 
 Excerpt:
@@ -180,5 +188,7 @@ Sources:
 http://www.hardwarebook.info/Cisco_Console_%289%29
 http://www.connectzone.com/cab-7960-cons.html
 
-## 7912G Rebooting aster Successfull Registration ##
+- - -
+7912G Rebooting aster Successfull Registration
+-------
 See [7912G Keeps Rebooting](Troubleshooting: 7912G Keeps Rebooting event after Successfull Registration) even after Successfull Registration.
