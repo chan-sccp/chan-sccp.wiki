@@ -3,8 +3,8 @@ Updating the firmware on Cisco phones is simple. They just need a tftp server to
 Without an auto-provisioned tftp server address, the phone will only complete half the upgrade and come up with an error message of “protocol application invalid.” This just means that the phone could not complete the second half of the upgrade and needs the tftp ip address to be specified. Only problem is since there is no application running, there is no place to specify the address! Thank goodness for DHCP option 150 which does this for us when the phone grabs an IP address after loading the bootloader.
 
 More information about: 
-[Setting up DHCP Server](setup dhcp service)
-[Setting up TFTP Server](setup tftp service)
+- [Setting up DHCP Server](setup dhcp service)
+- [Setting up TFTP Server](setup tftp service)
 
 Changing the firmware on a cisco phone is model specific. We assume you have already downloaded the necessary firmware version. For model specific installation instructions below:
 
@@ -18,7 +18,7 @@ In this section we use the 7960 phone as a template to show how the general firm
 
 2. The easiest way to get SIP on your phone is to install a universal application bootloader. I've found that SCCP version 8.0.9 (P00308000900) has the most compatible loader which easily allows swapping between current SIP and SCCP loads without a hitch. So the best thing to do is to upgrade your SCCP phone with a newer SCCP load before switching over to SIP. If you have a very old version of SCCP, you will find that you cannot immediately upgrade to this version. If that is the case, just load version 3 (P00303010102), then load to version 5 (P00305000500), then jump to version 8.0.9 (P00308000900). To do this you have to download those firmware versions and just extract them all into one directory. The above mentioned firmware versions are model specific, check below for per model version instructions.
 
-3. Now download the [XMLDefault.cnf.xml](https://sourceforge.net/p/chan-sccp-b/code/HEAD/tree/trunk/conf/tftp/XMLDefault.cnf.xml) file and place this file into your firmware directory. Check if your specific phone model is already in the file (and edit if necessary).
+3. Now download the [XMLDefault.cnf.xml](../blob/master/conf/tftp/XMLDefault.cnf.xml) file and place this file into your firmware directory. Check if your specific phone model is already in the file (and edit if necessary).
 After you have downloaded the file, edit the loadInformation tag within the XMLDefault.cnf.xml file with the firmware you want to install on your phone. Do not add the file name extension, just the name of the file (ig. <loadInformation>P00308000500</loadInformation>). Save and proceed to the next step.
 
 4.  Next plug in the phone by crossover cable or ethernet switch to the computer you are running this server from (make sure you disconnect any device attached to the network which resolves an ip through dhcp, as this will conflict with any other dhcp server on the network).
