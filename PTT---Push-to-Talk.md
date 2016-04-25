@@ -5,18 +5,14 @@ Here's a basic PTT script, please feel free to modify and expand.  I know it has
 
 To use the script you'll need PHP on a webserver accessible by the phones.  You'll need to add this to the <VendorConfig> section of your cnf.xml files as well
 
-~~~~~~
-::xml
-<PushToTalkURL>http://<webserver URI to ptt.php></PushToTalkURL>
-~~~~~~
+    <PushToTalkURL>http://<webserver URI to ptt.php></PushToTalkURL>
 
 Note:
 the <authenticationURL> in SEP<MAC>.cnf.xml has to be set and should return AUTHORIZED for the user/pwd defined in the script below 
 
 ptt.php
 
-~~~~~~
-::php
+~~~~
 <?php
 
 // Location of php files for phones
@@ -172,3 +168,4 @@ else {
 echo "</CiscoIPPhoneText>";
 
 ?>
+~~~~
