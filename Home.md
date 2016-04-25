@@ -1,5 +1,3 @@
-Chan-sccp Wiki
-====================================
 Welcome to the wiki for the chan_sccp Project. On these pages, you can find the support documentation, example setup, Q&A and more. By the way, all members of the chan-sccp project are invited to extend this wiki, update pages and add comments.
 
 **To get started, please have a look at the some of these pages:**
@@ -24,7 +22,7 @@ Welcome to the wiki for the chan_sccp Project. On these pages, you can find the 
 
 * [[Reporting Issues]]
 * [[Reporting Bugs]]
-* [[Developers Guide]]
+* [[Becoming one of the Developers]]
 
 Look [here](http://sourceforge.net/projects/chan-sccp-b/) for more information about the Chan_SCCP project. 
 
