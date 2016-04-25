@@ -13,6 +13,7 @@ Basic Setup
 * [setup dhcp service](setup dhcp service)
 * [setup tftp service](setup tftp service)
 * [setup tftpboot directory](setup tftpboot directory)
+* [setup http directory for provisioning Java Phones](Uploading-XML-files-to-telephones#http)
 * [setup asterisk](setup asterisk)
 * [setup sccp.conf](setup sccp.conf)
 * [Button Configuration](Button Configuration)
