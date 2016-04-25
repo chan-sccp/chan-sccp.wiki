@@ -8,6 +8,7 @@ Follow these links to find out more about these features:
 * [[Dialplan]]
 * [[Dialplan Functions]]
 * [[Device/Channel State]]
+* [[Call Quality Statistics]]
 * [[Digit timeout - Enbloc Dialing]]
 * [[Conferencing]]
 * [[Hotline]]
