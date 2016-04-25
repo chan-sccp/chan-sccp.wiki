@@ -10,7 +10,7 @@
 
 ***Chan-sccp-b***
 
-* [[7910 Button Mapping]]
+* [[7910 Button Mapping (Hack)]]
 
 ***FreePBX Section***
 
