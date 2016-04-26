@@ -4,6 +4,7 @@ FreePBX can be installed manually or as part of the pre-configured FreePBX Distr
 
 * [Installation](FreePBX_Installation)
 * [Setup](FreePBX_Setup)
+* [SCCP Modules](FreePBX_SCCP-modules)
 * [Dialplan](FreePBX_Dialplan)
 * [Management](FreePBX_Management)
 * [Tips and Tricks](FreePBX_Tips-and-Tricks)

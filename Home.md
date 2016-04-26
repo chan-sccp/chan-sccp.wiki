@@ -12,7 +12,8 @@ Welcome to the wiki for the chan_sccp Project. On these pages, you can find the 
     * [Hardware](Troubleshooting Hardware)
 * [[Cisco-XML]]
 * [[User Manuals]]
-* Using the [[FreePBX]] Frontend
+* GUI Frontend:
+    * [FreePBX](FreePBX)
 * [[Snippets]]
 * [[Donate]]
 * Interesting/Remote [[Links]]
