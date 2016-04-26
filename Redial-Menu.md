@@ -1,6 +1,4 @@
-Redial Menu
-===========
-By specifying redial_menu = yes in the device section, the "placed calls" list is shown when pressing the redial button, instead of calling the last dialed number. 
+By specifying redial_menu = yes in the device section, the "placed calls" list is shown when pressing the redial button, instead of immediately calling the last dialed number. 
 
 CallListStateUpdate
 -------------------
