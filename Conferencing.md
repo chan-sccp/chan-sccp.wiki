@@ -1,8 +1,3 @@
-Conferencing
-============
-
-[TOC]
-
 ## Conference Introduction ##
 The integrated conference solution build in chan-sccp-b is based on asterisk's ConfBridge functionality. In stead of having to memorize the confbridge voice menu and having to press DTMF keys to control your conference we have opted to include a visual [Cisco-XML](Cisco-XML) menu, which give you (the Moderator) the ability to Kick, Mute and Promote another user to become an additional Moderator.
 
@@ -31,7 +26,7 @@ If you do not already have these lines connected, that call some people first an
 ### Conference List (ConfList Softkey) ###
 When conf_show_conflist=yes or you press the ConfList Softkey, you will be presented with a [Cisco-XML](Cisco-XML) Menu, showing you all currently connected Participant. Something like this:
 
-[[img src=7970_Conference.png]]
+[![7970_Conference.png](images/7970_Conference.png)]
 
 You can use the Softkeys underneath the menu, for example:
 
