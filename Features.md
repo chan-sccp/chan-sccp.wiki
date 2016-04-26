@@ -14,7 +14,7 @@ What can chan-sccp-b do, what other skinny channel drivers cannot, for example:
 * [Different CallerID's per Shared Line](SubscriptionId)
 * [[Realtime Configuration]]
 * Fully integrated [[Conferencing]] Solution using [[Cisco-XML]] for Conference Management under the [[ConfList]] Softkey
-* Dynamic [[Module Reload](] which will only restart the devices that have major changes (requiring a restart).
+* Dynamic [[Module Reload]] which will only restart the devices that have major changes (requiring a restart).
 * Advanced Speeddial with [BLF](Busy Lamp Field)/[[Busy Lamp Field]] support (with [Advanced Presence](Busy Lamp Field))
 * [[Video Calls]]
 * Direct Media [[DirectRTP]] / In-direct Media [IndirectRTP](DirectRTP)
