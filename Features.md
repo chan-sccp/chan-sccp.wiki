@@ -1,6 +1,3 @@
-Features
-========
-
 What can chan-sccp-b do, what other skinny channel drivers cannot, for example:
 
 * [Asterisk](http://www.asterisk.org/)-1.6 - [Asterisk](http://www.asterisk.org/)-13 are supported using the same code base
