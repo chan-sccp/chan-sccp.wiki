@@ -9,7 +9,7 @@ What can chan-sccp-b do, what other skinny channel drivers cannot, for example:
 * Custom [SoftkeySets](Softkeys)
 * Read/Change Device/Line/Channel settings from the Dialplan using [[Dialplan Functions]]
 * Set [Device State](DeviceState) using a [Feature Button](Button Configuration)
-* Support for [[Distributed Device State]], aka [devstate](Distributed Device State)
+* Support for [Distributed Device State](DeviceState), aka [devstate](DeviceState)
 * [Simulated Enbloc Dialing](Digit timeout - Enbloc Dialing) for Older devices
 * [Hotline Functionality](Hotline) to a device
 * Adhoc Dialing of a number when picking up the receiver, a.k.a. [Private line automatic ringdown](AdHoc - Plar)
