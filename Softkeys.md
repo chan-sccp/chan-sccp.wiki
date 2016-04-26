@@ -1,5 +1,3 @@
-SoftkeySets
-===========
 You can create several softkeyset in you config for use on different devices. You can assign these softkeyset to a device using: softkeyset = name_of_softkeyset in the device section of the config. (softkey definitions/logo's)
 
 for example:
