@@ -1,4 +1,4 @@
-How to use the adhoc option (PLAR)
+How to use the AdHoc Dial feature, aka (PLAR)
 ----------------------------------
 Adhoc Number or Private-line automatic ringdown (PLAR): Adhoc/PLAR circuits have statically configured endpoints and do not require the user dialing to connect calls.
 
