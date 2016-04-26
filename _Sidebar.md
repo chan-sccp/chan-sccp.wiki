@@ -3,17 +3,18 @@
 * [[Features]]
 * [[Building and Installation Guide]]
 * [[How to setup the chan_sccp Module]]
-* [[Conferencing]]
 * [[Frequently Asked Questions]]
+* Features:
+    * [[Conferencing]]
 * Troubleshooting
     * [Software](Troubleshooting Software)
     * [Hardware](Troubleshooting Hardware)
-* [[Cisco-XML]]
-* [[User Manuals]]
 * GUI Frontend:
     * [FreePBX](FreePBX)
-* [[Snippets]]
-* [[Donate]]
+* Other:
+    * [[Snippets]]
+    * [[Cisco-XML]]
+    * [[User Manuals]]* [[Donate]]
 * Interesting/Remote [[Links]]
 * [Chan-SCCP developers](../blob/master/AUTHORS)
 
