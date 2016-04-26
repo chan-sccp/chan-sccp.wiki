@@ -41,8 +41,7 @@ Thats all there is to it, and now that the phone has a good universal applicatio
 
 7940/7960
 ---
-
-
+[See Here](7940-&-7960-Series)
 
 7941/7961
 ---
