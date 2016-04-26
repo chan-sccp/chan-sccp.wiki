@@ -16,7 +16,7 @@ Follow these links to find out more about these features:
 * [[Compilation]]
 * [[Troubleshooting]]
 
-If you have installed [[FreePBX]] and would like to know how to integrate chan-sccp and [[FreePBX]] to work together nicely, have a look here [[FreePBX]]
+If you have installed [[FreePBX/Index]] and would like to know how to integrate chan-sccp and [[FreePBX/Index]] to work together nicely, have a look here [[FreePBX/Index]]
 
 To Report a Bug please go to [[Reporting Issues]] page and file a bug reports. Please try to include as much information as possible.
 
