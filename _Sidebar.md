@@ -1,10 +1,9 @@
 [**Main Menu:**](Home)
 * [[What is chan-sccp-b]]
-* [[Features]]
 * [[Building and Installation Guide]]
 * [[How to setup the chan_sccp Module]]
 * [[Frequently Asked Questions]]
-* Features:
+* [[Features]]
     * [[Conferencing]]
 * Troubleshooting
     * [Software](Troubleshooting Software)
