@@ -1,6 +1,3 @@
-Dialing Extension
-=================
-
 Digit timeout
 -------------
 When you lift the receiver or press the new call button and start entering an number, the timeout before trying to reach the extension will be controlled by firstdigittimeout and digittimeout. To decrease the amount of time you need to wait before the extension is reached you can decrease digittimeout to a level you feel comfortable with, or press the character set in digittimeoutchar (most likely #).
