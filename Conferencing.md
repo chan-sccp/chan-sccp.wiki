@@ -26,7 +26,7 @@ If you do not already have these lines connected, that call some people first an
 ### Conference List (ConfList Softkey) ###
 When conf_show_conflist=yes or you press the ConfList Softkey, you will be presented with a [Cisco-XML](Cisco-XML) Menu, showing you all currently connected Participant. Something like this:
 
-[![7970_Conference.png](images/7970_Conference.png)]
+![7970_Conference.png](images/7970_Conference.png)
 
 You can use the Softkeys underneath the menu, for example:
 
