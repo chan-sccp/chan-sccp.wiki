@@ -1,6 +1,3 @@
-Cisco 7940 & 7960 Series IP Telephone Troubleshooting
------
-
 **Reset Procedures**
 
 * Performing a [[Basic Reset]]
