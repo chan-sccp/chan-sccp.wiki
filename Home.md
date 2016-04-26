@@ -3,11 +3,10 @@ Welcome to the wiki for the chan_sccp Project. On these pages, you can find the 
 **To get started, please have a look at the some of these pages:**
 
 * [[What is chan-sccp-b]]
-* [[Features]]
 * [[Building and Installation Guide]]
 * [[How to setup the chan_sccp Module]]
 * [[Frequently Asked Questions]]
-* Features:
+* [[Features]]
     * [[Conferencing]]
 * Troubleshooting
     * [Software](Troubleshooting Software)
