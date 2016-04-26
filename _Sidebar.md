@@ -3,6 +3,7 @@
 * [[Features]]
 * [[Building and Installation Guide]]
 * [[How to setup the chan_sccp Module]]
+* [[Conferencing]]
 * [[Frequently Asked Questions]]
 * Troubleshooting
     * [Software](Troubleshooting Software)
