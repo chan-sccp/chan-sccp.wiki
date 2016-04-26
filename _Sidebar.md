@@ -9,7 +9,8 @@
     * [Hardware](Troubleshooting Hardware)
 * [[Cisco-XML]]
 * [[User Manuals]]
-* Using the [FreePBX](FreePBX) Frontend
+* GUI Frontend:
+    * [FreePBX](FreePBX)
 * [[Snippets]]
 * [[Donate]]
 * Interesting/Remote [[Links]]
