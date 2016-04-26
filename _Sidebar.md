@@ -9,7 +9,7 @@
     * [Hardware](Troubleshooting Hardware)
 * [[Cisco-XML]]
 * [[User Manuals]]
-* Using the [[FreePBX/Index]] Frontend
+* Using the [FreePBX](FreePBX/Index) Frontend
 * [[Snippets]]
 * [[Donate]]
 * Interesting/Remote [[Links]]
