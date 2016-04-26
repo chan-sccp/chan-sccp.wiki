@@ -8,8 +8,6 @@ More information about:
 
 Changing the firmware on a cisco phone is model specific. We assume you have already downloaded the necessary firmware version. For model specific installation instructions below:
 
-[TOC]
-
 General instructions:
 ---
 In this section we use the 7960 phone as a template to show how the general firmware installation process on cisco phones works.
@@ -41,7 +39,7 @@ Thats all there is to it, and now that the phone has a good universal applicatio
 
 7940/7960
 ---
-[See Here](7940-&-7960-Series)
+See [[Cisco 7940 & 7960 Series IP Telephone Troubleshooting]]
 
 7941/7961
 ---
