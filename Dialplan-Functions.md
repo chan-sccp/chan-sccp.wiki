@@ -1,5 +1,3 @@
-Dialplan Functions
-==================
 We have added new dialplan function SCCPDEVICE, SCCPLINE and SCCPCHANNEL to provide the ability to ask information about sccp device, sccp lines and sccp channels.
 
 Previous dialplan functions SCCPSetCalledParty, SCCPSetMessage remain the same. SCCPSetCodec is now deprecated and should not be used anymore.
