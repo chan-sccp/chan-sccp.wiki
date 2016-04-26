@@ -1,6 +1,4 @@
-DeviceState
-===========
-You have the option to use configure directive –enable-devstate-feature. This will make chan-sccp-b report back the device_state back to asterisk, to be used by for example the Dialplan DEVICE_STATE function as such:
+You have the option to use configure directive –enable-devstate-feature. This will make chan-sccp report back the device_state back to asterisk, to be used by for example the Dialplan DEVICE_STATE function as such:
 
     exten => s,1,NoOp(My phone state is currently ${DEVICE_STATE(SCCP/98011)})
 
