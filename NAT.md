@@ -34,6 +34,7 @@ Example:
 
 Device SEP001122334455 and SEP002233445566 are in a remote office and are connected over NAT. SEP001122334455 uses automatic NAT detection (which is the default) once it registers it's nat status will be 'nat = yes (auto)'. SEP000000112222 is an internal HQ device (nat = auto, will result in 'nat=No (auto)' after registering.
 
-Troubleshooting NAT:
+More:
 --------
-[Trouble using VOIP and SCCP through a Firewall (NAT)]
+[[Trouble using VOIP and SCCP through a Firewall (NAT)]]
+[[DirecRTP]]
