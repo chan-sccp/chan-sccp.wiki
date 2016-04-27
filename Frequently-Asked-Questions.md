@@ -14,7 +14,8 @@ Follow these links to find out more about these features:
 * [[Hotline]]
 * [[AdHoc - Plar]]
 * [[Compilation]]
-* [[Troubleshooting]]
+* [[Troubleshooting Software]]
+* [[Troubleshooting Hardware]]
 
 If you have installed [FreePBX](FreePBX/Index) and would like to know how to integrate chan-sccp and [FreePBX](FreePBX/Index) to work together nicely, have a look here [FreePBX](FreePBX/Index)
 
