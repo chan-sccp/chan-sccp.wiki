@@ -102,3 +102,5 @@ Send a Message to the Calling Device (and remove after timeout, if timeout is om
 SCCPSetCodec
 ------------
 Is now deprecated. Please use asterisk's 'Set(CHANNEL(codec)=%s)' instead.
+
+Also See: [[Dialplan]]
