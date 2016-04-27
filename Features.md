@@ -21,6 +21,7 @@ Feature                              | Description
 [IPv4 and IPv6](IPv6 Configuration)  | We support both IPv4 and IPv6
 [[NAT]]                              | Nat is supported out of the box without the need for ICE or STUN
 [CallGroup / PickupGroup](Pickup and Gpickup) | Pickup and Pickup Group are supported (including Named Callgroup's and Named PickupGroup's)
+[[Transfer]]                         | Both Directed Transfer and blind Transfer are supported via SoftKeys
 [[CallListStateUpdate]]              | Show Asterisk HintState in Missed Calls / Received Calls / Placed Calls Menu's
 [[Call Quality Statistics]]          | After each call the audio quality statistics are gathered and processed
 [[CLI Functions]]                    | Extensive list of CLI Functions to manage the module/devices/lines/channels
