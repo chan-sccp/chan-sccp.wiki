@@ -1,6 +1,10 @@
-Since V4.1 we have added automatic NAT Detection which is the new default status. If you need to force NAT for a particular device, you can set:
+Since V4.1 we have added automatic NAT Detection which is the new default status. 
 
-    'nat=yes'
+    nat=auto                             # you can leave this out, because it is the default value.
+
+Only if you need to 'force' NAT for a particular device, you can set:
+
+    nat=yes
 
 Example:
 
