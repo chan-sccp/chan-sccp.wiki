@@ -6,6 +6,7 @@ This section of the Chan-SCCP-b Wiki will provide you with both basic and advanc
 Prerequisites
 -------------
 * [[File formats and headers]]
+* [[Cisco IP Phone Image]]
 * [[Uploading XML files to telephones]]
 
 Quick Access Buttons
