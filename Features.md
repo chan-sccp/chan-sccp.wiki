@@ -21,5 +21,6 @@ Feature                              | Description
 [[NAT]]                              | Nat is supported out of the box without the need for ICE or STUN
 [CallGroup / PickupGroup](Pickup and Gpickup) | Pickup and Pickup Group are supported (including Named Callgroup's and Named PickupGroup's)
 [[CallListStateUpdate]]              | Show Asterisk HintState in Missed Calls / Received Calls / Placed Calls Menu's
+[[Call Quality Statistics]]          | After each call the audio quality statistics are gathered and processed
 [[CLI Functions]]                    | Extensive list of CLI Functions to manage the module/devices/lines/channels
 [[AMI Functions]]                    | Extensive list of AMI Functions to control the module/devices/lines/channels
