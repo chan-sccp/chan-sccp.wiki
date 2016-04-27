@@ -6,7 +6,6 @@ This section of the Chan-SCCP-b Wiki will provide you with both basic and advanc
 Prerequisites
 -------------
 * [[File formats and headers]]
-* [[Cisco IP Phone Image]]
 * [[Uploading XML files to telephones]]
 
 Quick Access Buttons
@@ -24,6 +23,9 @@ Quick Access Buttons
 
 **SERVICES**
 
+General Cisco XML Example:
+-----------------
+* [[Cisco IP Phone Image]]
 
 Audio & Ringtones
 -----------------
