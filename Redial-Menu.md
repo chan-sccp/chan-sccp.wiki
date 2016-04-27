@@ -14,4 +14,5 @@ and you have added hints for your local extension in your dialplan, like:
     exten => _XX.,hint,SCCP/${EXTEN}
 
 Then the placed calls list will include the status of the remote extension, like this:
-![PlacedCalls](PlacedCalls.jpg)
+
+![PlacedCalls](images/PlacedCalls.jpg)
