@@ -22,4 +22,6 @@ From the console(CLI) this can be handled via:
 
 The new phones models with lighted buttons will nicely light up their buttons upon "INUSE".
 
+Example Use of Custom Device State:
+------------
 You can read more about custom device states [here](Monitor Incoming Calls via Speeddial Using Custom Devstate)
