@@ -5,6 +5,7 @@
 
 ***SCCP Phones***
 
+* [[Creating a custom phone book]]
 * [[Cisco-Linksys - MAC Codes]]
 * [Push to Talk Functionality (792x)](PTT - Push to Talk)
 
