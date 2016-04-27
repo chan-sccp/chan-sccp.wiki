@@ -25,3 +25,10 @@ Feature                              | Description
 [[Call Quality Statistics]]          | After each call the audio quality statistics are gathered and processed
 [[CLI Functions]]                    | Extensive list of CLI Functions to manage the module/devices/lines/channels
 [[AMI Functions]]                    | Extensive list of AMI Functions to control the module/devices/lines/channels
+
+Which Feature was introduced in what version
+------------------
+New Since:
+* [[New in V3]]
+* [[New in V4.1]]
+* [[New in V4.2]]
