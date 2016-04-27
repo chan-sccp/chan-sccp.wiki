@@ -14,7 +14,7 @@ The issue of NAT Traversal is a major problem for the widespread deployment of V
 * Put Asterisk on the Firewall and make it the go-between / proxy. See next point. (For SCCP: set directrtp=off in your config).
 * Use a Firewall Connection Tracking Plugin which records outgoing VOIP Connections and Maps there return RTP connections. For example for iptables this plugin is called: nf_nat_sip.ko or nf_nat_h323.ko. At this moment in time we do not have a version for sccp, yet. (But for SIP and H323 it works very well).
 
-Other works arounds:
+Other work-arounds:
 
 * Use static ip-address on your phones and creates forwards in your firewall for the SCCP port and a block of RTP ports for this phone.
 * Put a SIP-Proxy on the Firewall and reroute the packets. You could use for example : SER (Sip Express Router), SIPProxd or RTPProxy.
