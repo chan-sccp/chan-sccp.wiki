@@ -1,6 +1,4 @@
-Setting up Direct RTP
-----
-You can use [automatic nat detection] and directrtp (directmedia) to keep rtp traffic between phones on a remote site within the remote network. In that case it's not necessary to send the audio traffic back and forth to the pbx, the phones can be made to send the traffic directly between themselves, without the pbx being involved (in regard to media/rtp flow).
+You can use [automatic nat detection](NAT) and directrtp (directmedia) to keep rtp traffic between phones on a remote site within the remote network. In that case it's not necessary to send the audio traffic back and forth to the pbx, the phones can be made to send the traffic directly between themselves, without the pbx being involved (in regard to media/rtp flow).
 
 Example Setup:
 
