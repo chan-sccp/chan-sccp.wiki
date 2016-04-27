@@ -9,6 +9,7 @@ Feature                              | Description
 [Device State](DeviceState)          | Custom and [DeviceState] is supported
 [[Realtime Configuration]]           | Use realtime / database to provide device / line and button configuration
 [Feature Button](Button Configuration) | You can add multiple Feature Buttons via the device [[Button Configuration]]
+[Enbloc Dialing](Digit timeout - Enbloc Dialing) | We support standard enbloc dialing to speed up number resolving on (java) devices, which is the default dialing mode on these phones.
 [Simulated Enbloc Dialing](Digit timeout - Enbloc Dialing) | We support so called simulated enbloc dialing to speed up number resolving on (pre java) devices
 [Hotline Functionality](Hotline)     | Provision a device without an entry in the sccp.conf / realtime db
 [Private line automatic ringdown](AdHoc - Plar) | Adhoc dialing an extension by going offhook
