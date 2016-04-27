@@ -1,6 +1,3 @@
-Performing a Factory Reset
-==========================
-
 When you perform a factory reset of a Cisco Unified IP Phone, the following information is erased or reset to its default value:
 
 • User configuration settings reset to default value
