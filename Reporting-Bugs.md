@@ -11,6 +11,7 @@ When asking questions about config file issues, include an excerpt of the config
 When asking questions about dialplan issues, include an excerpt of the dial-plan function/macro in question (No not the whole dial-plan). BTW we are not in the habit of fixing general dialplan issues, only if they are related to chan-sccp-b. Meaning something needs to be altered in chan-sccp-b to make it work.
 
 Handling segfaults/coredumps and getting a backtrace:
+--------------
 
  * Before being able to use a core dump file you need to:
     * Make sure you have the asterisk-dbg / asterisk-debuginfo packages install / or if you compiled asterisk manually set DEBUG before compiling.
@@ -28,4 +29,4 @@ Read more about creating backtraces from asterisk [here](https://wiki.asterisk.o
 
 When reporting a segfault, follow the reporting and issue/bug guideline and include the steps leading up to the segfault in question.
 
-To Report a Bug you can also use [Tickets](https://sourceforge.net/p/chan-sccp-b/bugs/) page and file a bug reports. Please try to include as much information as possible.
+To Report a Bug you can also use [Github Issues](https://github.com/chan-sccp/chan-sccp/issues) page and file an Issue Report. Please try to include as much information as possible.
