@@ -13,8 +13,8 @@ Basic Setup
 * [setup http directory to provision Java Phones](Uploading-XML-files-to-telephones#http)
 * [setup asterisk](setup asterisk)
 * [setup sccp.conf](setup sccp.conf)
+* [[Dialplan]]
 * [button configuration](Button Configuration)
-* [asterisk dialplan](asterisk dialplan)
 
 Advanced Setup
 --------------
