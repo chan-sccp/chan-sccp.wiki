@@ -23,6 +23,18 @@ Set(other_button_config=${SCCPDEVICE(SEP001122334455,button_config)});
 
 to put the information of a/the device in a dialplan variable.
 
+You can also use the Asterisk Hash Functionality to retrieve multiple keys in one call to SCCPDevice(), like this:
+<pre>
+Set(HASH(_SCCP_DEVICE)=${SCCPDEVICE(current,id,description,ip,button_config,codecs,codec[2])});
+Noop(Keys: ${HASHKEYS(SCCP_DEVICE)});
+Noop(Id: ${HASH(SCCP_DEVICE,id)});
+Noop(Desc: ${HASH(SCCP_DEVICE,description)});
+Noop(Ip: ${HASH(SCCP_DEVICE,ip)});
+Noop(button_config: ${HASH(SCCP_DEVICE,button_config)});
+Noop(codecs: ${HASH(SCCP_DEVICE,codecs)});
+Noop(codec[2]: ${HASH(SCCP_DEVICE,codec[2])});
+</pre>
+
 SCCPLINE
 --------
 Usage: SCCPLINE(\[current|parent|linename\],\[option\]);
@@ -43,6 +55,8 @@ Set(other_line_devices=${SCCPLINE(98011,devices)});
 </pre>
 
 to put the information of a/the line in a dialplan variable.
+
+You can also use the Asterisk Hash Functionality to retrieve multiple keys in one call to SCCPLine(), see [above](#SCCPDEVICE) for an example.
 
 SCCPCHANNEL
 -----------
@@ -70,6 +84,8 @@ Set(other_channel_dialed_number=${SCCPCHANNEL(4,dialed_number)});
 </pre>
 
 to put the information of the/a channel in a dialplan variable.
+
+You can also use the Asterisk Hash Functionality to retrieve multiple keys in one call to SCCPLine(), see [above](#SCCPDEVICE) for an example.
 
 SCCPSetCalledParty
 ------------------
