@@ -36,5 +36,5 @@ Device SEP001122334455 and SEP002233445566 are in a remote office and are connec
 
 More:
 --------
-[[Trouble using VOIP and SCCP through a Firewall (NAT)]]
-[[DirecRTP]]
+* [[Trouble using VOIP and SCCP through a Firewall (NAT)]]
+* [[DirectRTP]]
