@@ -56,7 +56,7 @@ Set(other_line_devices=${SCCPLINE(98011,devices)});
 
 to put the information of a/the line in a dialplan variable.
 
-You can also use the Asterisk Hash Functionality to retrieve multiple keys in one call to SCCPLine(), see [above](#SCCPDEVICE) for an example.
+You can also use the Asterisk Hash Functionality to retrieve multiple keys in one call to SCCPLine(), see [above](#sccpdevice) for an example.
 
 SCCPCHANNEL
 -----------
@@ -85,7 +85,7 @@ Set(other_channel_dialed_number=${SCCPCHANNEL(4,dialed_number)});
 
 to put the information of the/a channel in a dialplan variable.
 
-You can also use the Asterisk Hash Functionality to retrieve multiple keys in one call to SCCPLine(), see [above](#SCCPDEVICE) for an example.
+You can also use the Asterisk Hash Functionality to retrieve multiple keys in one call to SCCPLine(), see [above](#sccpdevice) for an example.
 
 SCCPSetCalledParty
 ------------------
