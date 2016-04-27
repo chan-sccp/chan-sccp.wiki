@@ -6,3 +6,10 @@ Feature               | Configure Flag             | Description
 [[Redial Menu]]       | --enable-experimental-mdoe | instead of single number redial
 [[Video Calls]]       | --enable-video             | Support H264 Video Calls
 [Distributed Device State](DeviceState) | --enable-distributed-devicestate | Distributed Device State (clustering)
+
+Which Feature was introduced in what version
+------------------
+New Since:
+* [[New in V3]]
+* [[New in V4.1]]
+* [[New in V4.2]]
