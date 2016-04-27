@@ -1,6 +1,3 @@
-Troubles using VOIP and SCCP through a Firewall (NAT)
-=====================================================
-
 What is this NAT and why does this cause problems with VOIP, RTP and sound ?
 ----------------------------------------------------------------------------
 
