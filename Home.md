@@ -6,10 +6,8 @@ Welcome to the wiki for the chan_sccp Project. On these pages, you can find the 
 * [[Building and Installation Guide]]
 * [[How to setup the chan_sccp Module]]
 * [[Frequently Asked Questions]]
-* [[Features]], like:
-    * [[Shared Lines]]
-    * [[Conferencing]]
-    * [[Realtime Configuration]]
+* [[Features]]
+* [[Optional Features]]
 * Troubleshooting
     * [Software](Troubleshooting Software)
     * [Hardware](Troubleshooting Hardware)
