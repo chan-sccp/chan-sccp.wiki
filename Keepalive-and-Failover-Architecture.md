@@ -1,6 +1,6 @@
 CUCM IP Phone (SCCP) Keepalive and Failover Architecture
 -------------
-_(Copied from [CISCO DOC-19066](https://supportforums.cisco.com/docs/DOC-19066)_
+_(Copied from [CISCO DOC-19066](https://supportforums.cisco.com/docs/DOC-19066))_
 
 * [Purpose](Keepalive-and-Failover-Architecture#purpose)
 * [What is a keeplive and why do we use them?](Keepalive-and-Failover-Architecture#what-is-a-keeplive-and-why-do-we-use-them)
