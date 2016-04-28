@@ -4,8 +4,8 @@ Keepalive
 ---------
 The phone sends a KeepAlive message to the server with which it is currently registered. The interval between KeepAlive messages to the primary and secondary CallManager nodes is configurable via the Station KeepAlive Interval and Station and Backup Server KeepAlive Interval service parameters respectively (Service > Service Parameters > select a server > Cisco CallManager); the default interval is 30 seconds for the primary node and 60 seconds for the backup node. The phone detects connection problems with CallManager through KeepAlive or TCP/IP errors on call signaling traffic. If the phone cannot reestablish the connection to the primary CallManager node, the phone registers to the secondary CallManager (failover) and continues operation. The phone attempts to reconnect to the primary CallManager and if successful, the phone unregisters from the secondary CallManager and re-registers with the primary CallManager (fallback). This process is known as failover and fallback.
 
-[Read more about Keepalive Timeing](Keepalive and Failover Architecture)
-[Read more asterisk research into keepalive and skinny](https://wiki.asterisk.org/wiki/display/AST/Keepalives)
+* [Read more about Keepalive Timeing](Keepalive and Failover Architecture)
+* [Read more asterisk research into keepalive and skinny](https://wiki.asterisk.org/wiki/display/AST/Keepalives)
 
 SRST
 ----
