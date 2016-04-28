@@ -2,13 +2,13 @@ CUCM IP Phone (SCCP) Keepalive and Failover Architecture
 -------------
 _(CISCO DOC-19066)_
 
-* [Purpose](Keepalive-and-Failover-Architecture#Purpose)
-* [What is a keeplive and why do we use them?](Keepalive-and-Failover-Architecture#What is a keeplive and why do we use them?)
-* [Ok, so how does it work?](Keepalive-and-Failover-Architecture)
-* [So what happens when the keepalives don't get to where they need to go?](Keepalive-and-Failover-Architecture)
-* ["Delayed" failover for SCCP phones.](Keepalive-and-Failover-Architecture)
-* ["Normal" failover behavior (Geometric TCP Phone Failover).](Keepalive-and-Failover-Architecture)
-* [So why would I ever set my phones to Delayed?](Keepalive-and-Failover-Architecture)
+* [Purpose](Keepalive-and-Failover-Architecture#purpose)
+* [What is a keeplive and why do we use them?](Keepalive-and-Failover-Architecture#what-is-a-keeplive-and-why-do-we-use-them)
+* [Ok, so how does it work?](Keepalive-and-Failover-Architecture##ok-so-how-does-it-work)
+* [So what happens when the keepalives don't get to where they need to go?](Keepalive-and-Failover-Architecture#so-what-happens-when-the-keepalives-dont-get-to-where-they-need-to-go)
+* ["Delayed" failover for SCCP phones.](Keepalive-and-Failover-Architecture#delayed-failover-for-sccp-phones)
+* ["Normal" failover behavior (Geometric TCP Phone Failover).](Keepalive-and-Failover-Architecture#normal-failover-behavior-geometric-tcp-phone-failover)
+* [So why would I ever set my phones to Delayed?](Keepalive-and-Failover-Architecture#so-why-would-i-ever-set-my-phones-to-delayed)
  
 Purpose
 -------
