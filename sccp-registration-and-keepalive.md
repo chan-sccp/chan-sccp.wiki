@@ -9,3 +9,7 @@ SRST
 You can also configure a Cisco Survivable Remote Site Telephony (SRST) reference as the last device in the CallManager list. This proves especially useful in a remote site configuration where the phones and CallManager are connected over a WAN network. SRST provides users with fallback support for the IP phones that cannot access the primary, secondary, or tertiary CallManager in the CallManager because of CallManager failure or loss of connectivity across the WAN. For the remote sites attached to Cisco multiple-service routers across the WAN, SRST ensures that your remote users receive continuous (although minimal) service by providing call handling support directly from the SRST router.
 
 Using SRST requires that asterisk + chan-sccp is installed on that particular router. This can be done using newer openwrt installations for example. You could of course also route traffic through a linux pc and make it the default gateway for your phones, that would also make it a possible SRST candidate.
+
+Provisioning IP and TFTP
+--------
+The phone can use Domain Name Server (DNS) or Dynamic Host Configuration Protocol [DHCP](setup dhcp service) and Trivial File Transfer Protocol [TFTP](setup tftp service) to determine initially the IP address of the prioritized list of CallManager nodes to which the phone can register. Although each of these services can ease implementation, they are not all required.
