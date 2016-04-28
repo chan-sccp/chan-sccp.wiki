@@ -7,6 +7,7 @@ Basic Setup
 -----------
 
 * [install chan-sccp-b](Building and Installation Guide)
+* [[sccp registration and keepalive]]
 * [setup dhcp service](setup dhcp service)
 * [setup tftp service](setup tftp service)
 * [setup tftpboot directory](setup tftpboot directory)
