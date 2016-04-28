@@ -13,3 +13,7 @@ Using SRST requires that asterisk + chan-sccp is installed on that particular ro
 Provisioning IP and TFTP
 --------
 The phone can use Domain Name Server (DNS) or Dynamic Host Configuration Protocol [DHCP](setup dhcp service) and Trivial File Transfer Protocol [TFTP](setup tftp service) to determine initially the IP address of the prioritized list of CallManager nodes to which the phone can register. Although each of these services can ease implementation, they are not all required.
+
+DNS, for example, is not required if CallManager nodes use IP addresses as their names in the cnf.xml file; for networks not running DHCP, you can use static IP addressing. The figure below shows the interaction of the phone with DNS, DHCP, TFTP, and CallManager during the initial registration.
+
+![Cisco IP Phone Initialization](images/cisco-ip-phone-initialization.png)
