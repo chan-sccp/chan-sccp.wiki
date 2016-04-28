@@ -1,6 +1,6 @@
 CUCM IP Phone (SCCP) Keepalive and Failover Architecture
 -------------
-_(CISCO DOC-19066)_
+_(Copied from [CISCO DOC-19066](https://supportforums.cisco.com/docs/DOC-19066)_
 
 * [Purpose](Keepalive-and-Failover-Architecture#purpose)
 * [What is a keeplive and why do we use them?](Keepalive-and-Failover-Architecture#what-is-a-keeplive-and-why-do-we-use-them)
@@ -140,9 +140,11 @@ Here are two examples of ping tests from a CUCM server to a phone with two very 
 
 Related Defects
 ---
-CSCed01179 - AVVID: Phone TCP backoff algorithm slow to return to initial timeout
-CSCsm81227 - Allow Geometric TCP phone failover to be configurable
-CSCtc43246 - Disable fast TCP connection loss detection for wireless networks
-CSCtl03634 - Detect Connection Unified CM Failure DELAY does not work properly
+Issue      | Description
+---------- | ------------
+CSCed01179 | AVVID: Phone TCP backoff algorithm slow to return to initial timeout
+CSCsm81227 | Allow Geometric TCP phone failover to be configurable
+CSCtc43246 | Disable fast TCP connection loss detection for wireless networks
+CSCtl03634 | Detect Connection Unified CM Failure DELAY does not work properly
 
 Special thanks to Kenneth Russell, Wes Sisk, Ryan Ratliff and Jason Wiatr for helping me research this topic and providing me with information.
