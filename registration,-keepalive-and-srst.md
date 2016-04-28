@@ -17,11 +17,15 @@ Typically, it takes three times the [keepalive](registration,-keepalive-and-srst
 
 If a IP phone has multiple CM's in its Manager list, it progresses through its list of secondary and tertiary Asterisk Nodes before attempting to connect with its local SRST router. Therefore, the time that passes before the IP phone eventually establishes a connection with the SRST router increases with each attempt to contact to a CM. Assuming that each attempt to connect to a CM takes about 1 minute, the IP phone in question could remain offline for 3 minutes or more following a WAN link failure.
 
+> Adding the same fallback CM's multiple times will cause the device to loop between the two. This is not a good idea. If entering multiple CM entries in the Manager List, they should be different ones.
+
 While in Cisco Unified CM fallback mode, Cisco Unified IP phones periodically attempt to re-establish a connection with CM at the central office. Generally, the default time that IP phones wait before attempting to re-establish a connection to a remote CM is 120 seconds. The keep alive time can be changed in sccp.conf. A manual reboot can immediately reconnect IP phones to CM. Or you can send 'sccp tokenack SEPxxxxx ' on the cli to call a device over to another server.
 
 Using SRST requires that asterisk + chan-sccp is installed on that particular router. This can be done using newer openwrt installations for example. You could of course also route traffic through a linux pc and make it the default gateway for your phones, that would also make it a possible SRST candidate.
 
 > You will either have to do some script to cache a local copy of the SRST adapted sccp.conf to your SRST router, or use a readonly database clone on the SRST router, which mirrors you central database in case the connection is lost. 
+
+> Do not add the same SRST router multiple times, that will cause extra wait time, and does not serve any purpose.
 
 Provisioning IP and TFTP
 --------
