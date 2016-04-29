@@ -14,6 +14,8 @@
     * [[Snippets]]
     * [[Cisco-XML]]
     * [[User Manuals]]* [[Donate]]
+* Sample device configs
+  * [[Sample Configuration - Cisco-7970-7971]]
 * Interesting/Remote [[Links]]
 * [Chan-SCCP developers](../blob/master/AUTHORS)
 
