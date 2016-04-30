@@ -1,10 +1,10 @@
 It can be made two type of transfers from the own phone:
 
 - Attended transfer:
-1º) We need to establish a call with a remote party (we can be the called or the calling party)
-2º) We need to press the TRANSFER button. In this moment the remote party will listen the music on hold.
-3º) We need to dial the extension number to which we want to make the transfer.
-4º) Once the new called party answer the call we need to press the TRANSFER button again and then the communication will be established between the remote party and the called party. 
++ We need to establish a call with a remote party (we can be the called or the calling party)
++ We need to press the TRANSFER button. In this moment the remote party will listen the music on hold.
++ We need to dial the extension number to which we want to make the transfer.
++ Once the new called party answer the call we need to press the TRANSFER button again and then the communication will be established between the remote party and the called party. 
 
 - Blind transfer:
 1º) We need to establish a call with a remote party (we can be the called or the calling party)
