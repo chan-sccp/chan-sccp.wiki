@@ -1,3 +1,5 @@
-#New Features in Version 4.3 (In-progress)
+> (Work In Progress)
 
-* Visual Parking Lot
+* Revised Pickup and GPickup + callerid exchange
+* Revised Hint States
+* Visual Parking Lot (experimental)
