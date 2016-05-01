@@ -1,6 +1,6 @@
 ***SCCP and Dialplan***
 
-* [[Monitor Incoming Calls via Speeddial Using Custom Devstate ]]
+* [[Monitor and Pickup Incoming Calls via Speeddial Using Custom Devstate]]
 * [[Multicast-Paging]]
 
 ***SCCP Phones***
