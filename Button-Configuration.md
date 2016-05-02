@@ -24,7 +24,7 @@ Currently available combinations:
 * DND,busy = Do-not-disturb, return Busy signal to Caller
 * DND,silent = Do-not-disturb, return nothing to caller
 * monitor = Record Calls using AutoMon (asterisk 1.6.x only)
-* devstate,custom_devstate = Device State Feature Button (since asterisk 1.6.1). custom_devstate is the name of the custom devicestate to be toggled, See [DeviceState] for more information.
+* devstate,custom_devstate = Device State Feature Button (since asterisk 1.6.1). custom_devstate is the name of the custom devicestate to be toggled, See [[DeviceState]] for more information.
 * parkinglot, parkinglot-name = shows all the currently occupied slots in the parkinglot
 
 Future possibilities that could be added:
