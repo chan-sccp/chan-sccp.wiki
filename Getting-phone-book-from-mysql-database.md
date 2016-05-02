@@ -47,116 +47,116 @@ The search.php: File
 ----------------------
 Create this file using the following format (remember to change the IP address):
 
-<?php
-header ("content-type: text/xml"); 
-// Created by Astiostech 
-// with credit to JOYCE CR, s.r.o. http://www.joyce.cz/produkt-soubory/searching_remote_phonebook_manual.pdf 
-// Make sure you configure the allowable settings only 
-// This script directly integrates with FreePBX and picksup the asterisk.users table 
-// Should work for both device-user mode or extensions mode 
-// Works by searching from anywhere of the person's name 
-// feedback to sanjay@astiostech.com
-// Change here to match the webaddress absolute path 
-$URL = 'http://your_web_server_ip/cisco/';
-// Choose how many results to return if search term produces a lot of output 
-$per_page = '100'; 
-// Change here to match your own passwords 
-$mysql_conn = mysql_connect('localhost', 'yourdbuser', 'yourdbpassword');
-// Dont change anything from here unless you know what you are doing 
-mysql_select_db('asterisk', $mysql_conn );
-$NAME=$_GET["sn"]; 
-$FROM=$_GET["FROM"]; 
-$TO=$_GET["TO"]; 
-if ( ($FROM=='') and ($TO=='') ) 
-{ 
-   //check to see how many 
-   $result= mysql_query("SELECT count(users.name) as total 
-                         FROM users 
-                         WHERE users.name LIKE '%$NAME%' ", $mysql_conn); 
-   $howmany = mysql_fetch_row($result);
-   if ($howmany[0] > $per_page) 
-   { 
-    $start = 0; 
-    $index = 0; 
-    $total = $howmany[0]; 
-    $remain = $per_page; 
-    print("\n"); 
-    print("<CiscoIPPhoneDirectory>\n");  
-   
-    while ($start < ($total + 1)) 
+    <?php
+    header ("content-type: text/xml"); 
+    // Created by Astiostech 
+    // with credit to JOYCE CR, s.r.o. http://www.joyce.cz/produkt-soubory/searching_remote_phonebook_manual.pdf 
+    // Make sure you configure the allowable settings only 
+    // This script directly integrates with FreePBX and picksup the asterisk.users table 
+    // Should work for both device-user mode or extensions mode 
+    // Works by searching from anywhere of the person's name 
+    // feedback to sanjay@astiostech.com
+    // Change here to match the webaddress absolute path 
+    $URL = 'http://your_web_server_ip/cisco/';
+    // Choose how many results to return if search term produces a lot of output 
+    $per_page = '100'; 
+    // Change here to match your own passwords 
+    $mysql_conn = mysql_connect('localhost', 'yourdbuser', 'yourdbpassword');
+    // Dont change anything from here unless you know what you are doing 
+    mysql_select_db('asterisk', $mysql_conn );
+    $NAME=$_GET["sn"]; 
+    $FROM=$_GET["FROM"]; 
+    $TO=$_GET["TO"]; 
+    if ( ($FROM=='') and ($TO=='') ) 
     { 
-      $limitstart = 'LIMIT '.$start.','.$per_page; 
-      $result = mysql_query("SELECT name,extension 
+       //check to see how many 
+       $result= mysql_query("SELECT count(users.name) as total 
                              FROM users 
-                             WHERE name LIKE '%$NAME%' ORDER BY name $limitstart", $mysql_conn); 
-      $row = mysql_fetch_row($result); 
-      $from = $row[0]; 
-      if (($total - $start) < $per_page) { $remain = $total - $start; } 
-      for ($i = 1; $i < $remain; ++$i) { $row = mysql_fetch_row($result); } 
-      $to = $row[0]; 
+                             WHERE users.name LIKE '%$NAME%' ", $mysql_conn); 
+       $howmany = mysql_fetch_row($result);
+       if ($howmany[0] > $per_page) 
+       { 
+        $start = 0; 
+        $index = 0; 
+        $total = $howmany[0]; 
+        $remain = $per_page; 
+        print("\n"); 
+        print("<CiscoIPPhoneDirectory>\n");  
+       
+        while ($start < ($total + 1)) 
+        { 
+          $limitstart = 'LIMIT '.$start.','.$per_page; 
+          $result = mysql_query("SELECT name,extension 
+                                  FROM users 
+                                  WHERE name LIKE '%$NAME%' ORDER BY name $limitstart", $mysql_conn); 
+          $row = mysql_fetch_row($result); 
+          $from = $row[0]; 
+          if (($total - $start) < $per_page) { $remain = $total - $start; } 
+          for ($i = 1; $i < $remain; ++$i) { $row = mysql_fetch_row($result); } 
+          $to = $row[0]; 
     
-      print("<SoftKeyItem>\n"); 
-      print("\t<Name>"); 
-      print($index); 
-      print("</Name>\n"); 
-      print("\t<URL>"); 
-      print($URL."search.php?FROM=".$from."&TO=".$to); 
-      print("</URL>\n"); 
-      print("</SoftKeyItem>\n");
-      $start = $start + $per_page; 
-      $index = $index+1;
+          print("<SoftKeyItem>\n"); 
+          print("\t<Name>"); 
+          print($index); 
+          print("</Name>\n"); 
+          print("\t<URL>"); 
+          print($URL."search.php?FROM=".$from."&TO=".$to); 
+          print("</URL>\n"); 
+          print("</SoftKeyItem>\n");
+          $start = $start + $per_page; 
+          $index = $index+1;
 
-    } 
-    print("</CiscoIPPhoneDirectory>\n"); 
-   } else { 
-	$result = mysql_query("SELECT name,extension,extension 
-                           FROM users 
-                           WHERE users.name LIKE '%$NAME%' 
-                           ORDER BY name ", $mysql_conn); 
-    print("\n"); 
-    print("<CiscoIPPhoneDirectory>\n");  
-    while($row = mysql_fetch_row($result)) 
-    { 
+        } 
+        print("</CiscoIPPhoneDirectory>\n"); 
+       } else { 
+	    $result = mysql_query("SELECT name,extension,extension 
+                               FROM users 
+                               WHERE users.name LIKE '%$NAME%' 
+                               ORDER BY name ", $mysql_conn); 
+        print("\n"); 
+        print("<CiscoIPPhoneDirectory>\n");  
+        while($row = mysql_fetch_row($result)) 
+        { 
       
       
-      print("<DirectoryEntry>\n"); 
-      print("\t<Name>"); 
-      print($row[0]."- ".$row[1] ); 
-      print("</Name>\n"); 
-      print("\t<Telephone>"); 
-      print($row[2]); 
-      print("</Telephone>\n"); 
-      print("</DirectoryEntry>\n"); 
-    } 
-    print("</CiscoIPPhoneDirectory>\n"); 
-   } 
+          print("<DirectoryEntry>\n"); 
+          print("\t<Name>"); 
+          print($row[0]."- ".$row[1] ); 
+          print("</Name>\n"); 
+          print("\t<Telephone>"); 
+          print($row[2]); 
+          print("</Telephone>\n"); 
+          print("</DirectoryEntry>\n"); 
+        } 
+        print("</CiscoIPPhoneDirectory>\n"); 
+       } 
    
    
-} else {
-  $result = mysql_query("SELECT name,extension,extension 
-                         FROM users 
-                         WHERE name>='$FROM' AND name<='$TO' 
-                         ORDER BY name", $mysql_conn); 
-   print("\n"); 
-   print("<CiscoIPPhoneDirectory>\n"); 
-   print("<Title>Directorio FSM</Title>\n"); 
-   print("<Prompt>Directorio FSM</Prompt>\n"); 
+    } else {
+      $result = mysql_query("SELECT name,extension,extension 
+                             FROM users 
+                             WHERE name>='$FROM' AND name<='$TO' 
+                             ORDER BY name", $mysql_conn); 
+       print("\n"); 
+       print("<CiscoIPPhoneDirectory>\n"); 
+       print("<Title>Directory XYZ</Title>\n"); 
+       print("<Prompt>Directory XYZ</Prompt>\n"); 
    
-   while($row = mysql_fetch_row($result)) 
-   { 
-     print("<DirectoryEntry>\n"); 
-     print("\t<Name>"); 
-     print($row[0]."- ".$row[1] ); 
-     print("</Name>\n"); 
-     print("\t<Telephone>"); 
-     print($row[2]); 
-     print("</Telephone>\n"); 
-     print("</DirectoryEntry>\n"); 
-   } 
-   print("</CiscoIPPhoneDirectory>\n"); 
-}
+       while($row = mysql_fetch_row($result)) 
+       { 
+         print("<DirectoryEntry>\n"); 
+         print("\t<Name>"); 
+         print($row[0]."- ".$row[1] ); 
+         print("</Name>\n"); 
+         print("\t<Telephone>"); 
+         print($row[2]); 
+         print("</Telephone>\n"); 
+         print("</DirectoryEntry>\n"); 
+       } 
+       print("</CiscoIPPhoneDirectory>\n"); 
+    }
 
-?>
+    ?>
 
 Updating the SEPxxxxxxxxxx.cnf.xml -or- XMLDefault.xnf.xml file
 ---------------------------------------------------------------
