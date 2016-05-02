@@ -1,5 +1,6 @@
 ***SCCP and Dialplan***
 
+* [[Show remote extension state while dialing onhook]], aka CallListStateUpdate.
 * [[Monitor and Pickup Incoming Calls via Speeddial Using Custom Devstate]]
 * [[Multicast-Paging]]
 
