@@ -24,4 +24,4 @@ The new phones models with lighted buttons will nicely light up their buttons up
 
 Example Use of Custom Device State:
 ------------
-You can read more about custom device states [here](Monitor Incoming Calls via Speeddial Using Custom Devstate)
+[[Monitor and Pickup Incoming Calls via Speeddial Using Custom Devstate]] shows an example of using the Custom Devstate.
