@@ -4,6 +4,8 @@ When dialing 'onhook', it is possible to retrieve the remote extension state and
 
 ![ExtensionStateDuringNumberCompletion](images/ExtensionStateDuringNumberCompletion.png)
 
+Note that the 98011 extension is currently 'InUse'.
+
 You need to add/set:
 ~~~~
 <commonProfile>
