@@ -1,8 +1,7 @@
 (Java Phones Only)
 
-When dialing 'onhook', it is possible to retrieve the remote extension state and show that information during number completion.
+When dialing 'onhook', it is possible to retrieve the remote extension state and show that information during number completion. It would look something like this:
 
-This looks like:
 ![ExtensionStateDuringNumberCompletion](images/ExtensionStateDuringNumberCompletion.png)
 
 You need to add/set:
