@@ -18,29 +18,29 @@ The menu.xml File
 ----------------------
 Create this file using the following format(remember to change the IP address):
 
-<CiscoIPPhoneMenu> 
-  <Prompt>Asterisk Directory</Prompt> 
-  <MenuItem> 
-    <Name>Search person..</Name> 
-    <URL>http://your_web_server_ip/cisco/menu2.xml</URL>
-  </MenuItem> 
-</CiscoIPPhoneMenu>
+    <CiscoIPPhoneMenu> 
+      <Prompt>Asterisk Directory</Prompt> 
+        <MenuItem> 
+          <Name>Search person..</Name> 
+          <URL>http://your_web_server_ip/cisco/menu2.xml</URL>
+        </MenuItem> 
+    </CiscoIPPhoneMenu>
 
 
 The menu2.xml File
 ----------------------
 Create this file using the following format (remember to change the IP address):
 
-<CiscoIPPhoneInput>
-   <Title>Corporative Directory</Title>
-   <Prompt>Search by name</Prompt>
-   <URL>http://your_web_server_ip/cisco/search.php</URL>
-   <InputItem>
-    <DisplayName>Name</DisplayName>
-    <QueryStringParam>sn</QueryStringParam>
-    <InputFlags>U</InputFlags>
-   </InputItem>
- </CiscoIPPhoneInput>
+    <CiscoIPPhoneInput>
+       <Title>Corporative Directory</Title>
+       <Prompt>Search by name</Prompt>
+       <URL>http://your_web_server_ip/cisco/search.php</URL>
+       <InputItem>
+        <DisplayName>Name</DisplayName>
+        <QueryStringParam>sn</QueryStringParam>
+        <InputFlags>U</InputFlags>
+       </InputItem>
+    </CiscoIPPhoneInput>
 
 
 The search.php: File
