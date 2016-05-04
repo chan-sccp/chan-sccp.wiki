@@ -22,9 +22,6 @@ If transfer_on_hangup=no:
 
 4º) We need to press the TRANSFER button again before the called party answer the call. From that moment the remote party will listen the progress tone again and the called party phone should be start to ring.
 
-
-
-
 If transfer_on_hangup=yes:
 
 **- Attended transfer:**
