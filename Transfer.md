@@ -1,6 +1,6 @@
 It can be made two type of transfers from the own phone:
 
-If **transfer_on_hangup=no**:
+If transfer_on_hangup=no:
 
 **- Attended transfer:**
 
@@ -23,7 +23,7 @@ If **transfer_on_hangup=no**:
 4º) We need to press the TRANSFER button again before the called party answer the call. From that moment the remote party will listen the progress tone again and the called party phone should be start to ring.
 
 
-If **transfer_on_hangup=yes**:
+If transfer_on_hangup=yes:
 
 **- Attended transfer:**
 1º) We need to establish a call with a remote party (we can be the called or the calling party)
