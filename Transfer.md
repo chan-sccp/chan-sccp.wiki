@@ -1,6 +1,6 @@
 It can be made two type of transfers from the own phone:
 
-- Attended transfer:
+**- Attended transfer:**
 
 1º) We need to establish a call with a remote party (we can be the called or the calling party)
 
@@ -10,7 +10,7 @@ It can be made two type of transfers from the own phone:
 
 4º) Once the new called party answer the call we need to press the TRANSFER button again and then the communication will be established between the remote party and the called party. 
 
-- Blind transfer:
+**- Blind transfer:**
 
 1º) We need to establish a call with a remote party (we can be the called or the calling party)
 
