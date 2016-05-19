@@ -5,7 +5,7 @@ transfer_on_hangup. This parameter can be set in the [general] or per [device]
 
 This is the normal/default behaviour of modern PBX's to handle transfer. It does however require pressing the transfer softkey twice, once to initialize transfer and once to complete.
 
-***- Attended transfer:***
+***Attended transfer:***
 
 * We (the transferer) need to have an establish call with a remote party (we can be the called or the calling party)
 * We need to press the TRANSFER softkey. In this moment the remote party (the transferee) will hear the music on hold.
@@ -14,7 +14,7 @@ This is the normal/default behaviour of modern PBX's to handle transfer. It does
    1. If the called party accepts the receipt of the transferee, we press the TRANSFER softkey again, and then the communication will be established between the transferee and the called party. 
    2. If the called party declines the receipt of the transferee, we can simple hangup on the called party, and press resume on the call to the transferee, to tell them the bad news.
 
-***- Blind transfer:***
+***Blind transfer:***
 
 * We (the transferer) need to have an establish call with a remote party (we can be the called or the calling party)
 * We need to press the TRANSFER softkey. In this moment the remote party (the transferee) will hear the music on hold.
@@ -25,7 +25,7 @@ This is the normal/default behaviour of modern PBX's to handle transfer. It does
 
 This resembles the way older/analog PBX's handle transfer more closely. It does reduce the amount of button-presses to deal with a transfer, it does have a small caveat, see below.
 
-***- Attended transfer:***
+***Attended transfer:***
 
 * We (the transferer) need to have an establish call with a remote party (we can be the called or the calling party)
 * We need to press the TRANSFER softkey. In this moment the remote party (the transferee) will hear the music on hold.
@@ -36,7 +36,7 @@ This resembles the way older/analog PBX's handle transfer more closely. It does 
 
 Caveat: Cancelling a transfer when transfer_on_hangup is active, will require a little bit of instruction.
 
-***- Blind transfer:***
+***Blind transfer:***
 
 * We (the transferer) need to have an establish call with a remote party (we can be the called or the calling party)
 * We need to press the TRANSFER softkey. In this moment the remote party (the transferee) will hear the music on hold.
