@@ -1,45 +1,44 @@
-It can be made two type of transfers from the own phone:
+There are two methods of using transfer, depending on the sccp.conf parameter
+transfer_on_hangup. This parameter can be set in the [general] or per [device]
 
-If transfer_on_hangup=no:
+**sccp:conf transfer_on_hangup=no (this is the default)**
 
-**- Attended transfer:**
+This is the normal/default behaviour of modern PBX's to handle transfer. It does however require pressing the transfer softkey twice, once to initialize transfer and once to complete.
 
-1º) We need to establish a call with a remote party (we can be the called or the calling party)
+***- Attended transfer:***
 
-2º) We need to press the TRANSFER button. In this moment the remote party will listen the music on hold.
+* We (the transferer) need to have an establish call with a remote party (we can be the called or the calling party)
+* We need to press the TRANSFER softkey. In this moment the remote party (the transferee) will hear the music on hold.
+* We need to enter the extension to which we want to transfer the transferee.
+* Once the new called party answers the call, we have two options:
+   1. If the called party accepts the receipt of the transferee, we press the TRANSFER softkey again, and then the communication will be established between the transferee and the called party. 
+   2. If the called party declines the receipt of the transferee, we can simple hangup on the called party, and press resume on the call to the transferee, to tell them the bad news.
 
-3º) We need to dial the extension number to which we want to make the transfer.
+***- Blind transfer:***
 
-4º) Once the new called party answer the call we need to press the TRANSFER button again and then the communication will be established between the remote party and the called party. 
+* We (the transferer) need to have an establish call with a remote party (we can be the called or the calling party)
+* We need to press the TRANSFER softkey. In this moment the remote party (the transferee) will hear the music on hold.
+* We need to enter the extension to which we want to transfer the transferee.
+* While the remote end is ringing, we can press the TRANSFER softkey again. From that moment the trasnferee will hear the ringout tone again and the called party phone continues to ring.
 
-**- Blind transfer:**
+**sccp.conf:transfer_on_hangup=yes**
 
-1º) We need to establish a call with a remote party (we can be the called or the calling party)
+This resembles the way older/analog PBX's handle transfer more closely. It does reduce the amount of button-presses to deal with a transfer, it does have a small caveat, see below.
 
-2º) We need to press the TRANSFER button. In this moment the remote party will listen the music on hold.
+***- Attended transfer:***
 
-3º) We need to dial the extension number to which we want to make the transfer.
+* We (the transferer) need to have an establish call with a remote party (we can be the called or the calling party)
+* We need to press the TRANSFER softkey. In this moment the remote party (the transferee) will hear the music on hold.
+* We need to enter the extension to which we want to transfer the transferee.
+* Once the new called party answers the call, we have two options:
+   1. If the called party accepts the receipt of the transferee, we can simply hangup, and then the communication will be established between the transferee and the called party. 
+   2. If the called party declines the receipt of the transferee, we can need to resume the call to the transferee or wait for the called party to hangup, so that we can resume talking to the transferee
 
-4º) We need to press the TRANSFER button again before the called party answer the call. From that moment the remote party will listen the progress tone again and the called party phone should be start to ring.
+Caveat: Cancelling a transfer when transfer_on_hangup is active, will require a little bit of instruction.
 
-If transfer_on_hangup=yes:
+***- Blind transfer:***
 
-**- Attended transfer:**
-1º) We need to establish a call with a remote party (we can be the called or the calling party)
-
-2º) We need to press the TRANSFER button. In this moment the remote party will listen the music on hold.
-
-3º) We need to dial the extension number to which we want to make the transfer.
-
-4º) Once the new called party answer the call we need to hangup and then the communication will be established between the remote party and the called party. If you do not want to make the transfer after talking to the second party, you need to take back the call (so don't hangup on them). You can use resume on the first transfer party or wait for them to hangup and then press resume.
-
-
-**- Blind transfer:**
-
-1º) We need to establish a call with a remote party (we can be the called or the calling party)
-
-2º) We need to press the TRANSFER button. In this moment the remote party will listen the music on hold.
-
-3º) We need to dial the extension number to which we want to make the transfer.
-
-4º) We need to hangup before the called party answer the call. From that moment the remote party will listen the progress tone again and the called party phone should be start to ring.
+* We (the transferer) need to have an establish call with a remote party (we can be the called or the calling party)
+* We need to press the TRANSFER softkey. In this moment the remote party (the transferee) will hear the music on hold.
+* We need to enter the extension to which we want to transfer the transferee.
+* While the remote end is ringing, we can simple hangup. From that moment the trasnferee will hear the ringout tone again and the called party phone continues to ring.
