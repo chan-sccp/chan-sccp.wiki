@@ -7,6 +7,14 @@ The installation of Chan-SCCP from source has been simplified to the point that 
 > Follow the instructions on [Update Compiler - Devtools on CentOS](Update Compiler - Devtools on CentOS)
 > If you skip this step, you will experience problems with both asterisk as well as chan-sccp-b !
 
+Requirements
+------------
+To be able to compile a new module like chan-sccp against asterisk, we require that the asterisk header files are installed you your system. These header files can be found in a package called 'asterisk-devel' or 'asterisk-dev'. You need to your your platforms package manager to install these files. On Centos this would look like:
+~~~~~
+yum update
+yum install asterisk-devel
+~~~~~
+
 Source Based Installation
 -------------------------
 The first step in the source install is downloading the source for the latest stable release or from SVN.
@@ -29,12 +37,20 @@ cd chan-sccp_develop
 git checkout develop
 ~~~~
 
-Other than that, follow the "Quick Installation" instructions below.  You may also want to recompile the Asterisk sources from time to time to make sure that the libraries associated with the Asterisk source are maintained.
+Note: Once you have done the initial git clone, you can use 'git pull' later on, to get the latest updates/revisions.
+
+Other than that, continue the "Quick Installation" from point 3 instructions below, to configure and compile.  You may also want to recompile the Asterisk sources from time to time to make sure that the libraries associated with the Asterisk source are maintained (This is required when the asterisk source files have changed).
 
 Quick Installation
 ------------------
 Installing Chan-SCCP on FreePBX derivative systems is quite simple.  The general instructions are:
-- download the source for chan-sccp-b that corresponds to your version of Asterisk, un-tar it, 
-- 'cd' into the source directory, then run 'make clean; ./configure; make ; make install'.  
-- edit the /etc/asterisk/modules.conf file.  Add 'noload chan_skinny' and 'load chan_sccp'.
-- build a sccp.conf config file.
+1. download the source for chan-sccp-b that corresponds to your version of Asterisk, un-tar it, 
+2. 'cd' into the source directory
+3. execute:
+~~~~
+./configure --enable-conference        # check './configure --help' for more options
+make -j2
+make install
+~~~~
+4. edit the /etc/asterisk/modules.conf file.  Add 'noload chan_skinny' and 'load chan_sccp'.
+5. build a sccp.conf config file (look in the conf/ directory for examples).
