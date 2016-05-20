@@ -32,9 +32,8 @@ cd chan-sccp_master
 or current development (mostly stable):
 ~~~~
 cd /usr/src
-git clone https://github.com/chan-sccp/chan-sccp chan-sccp_develop
+git clone -b develop https://github.com/chan-sccp/chan-sccp chan-sccp_develop
 cd chan-sccp_develop
-git checkout develop
 ~~~~
 
 Note: Once you have done the initial git clone, you can use 'git pull' later on, to get the latest updates/revisions.
