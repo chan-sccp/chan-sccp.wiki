@@ -51,5 +51,14 @@ Installing Chan-SCCP on FreePBX derivative systems is quite simple.  The general
 make -j2
 make install
 ~~~~
-4. edit the /etc/asterisk/modules.conf file.  Add 'noload chan_skinny' and 'load chan_sccp'.
-5. build a sccp.conf config file (look in the conf/ directory for examples).
+4. edit the /etc/asterisk/modules.conf file. Add: 
+~~~~
+noload => chan_skinny.so
+load => chan_sccp.so
+~~~~
+5. build a sccp.conf config file (look in the conf/ directory for examples). For example you could use the freepbx examples by doing this:
+~~~~
+cp conf/sccp.conf.freepbx /etc/asterisk/sccp.conf
+cp conf/sccp_extensions.conf.freepbx /etc/asterisk/sccp_extensions.conf
+cp conf/sccp_hardware.conf.freepbx /etc/asterisk/sccp_hardware.conf
+~~~~
