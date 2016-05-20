@@ -12,14 +12,22 @@ Source Based Installation
 The first step in the source install is downloading the source for the latest stable release or from SVN.
 Get the tar file or Git files you need and place them in the source directory with the root of the Asterisk source directory.
 For most installations, the base directory for installation will be /usr/src. 
-The script below will help you by downloading the most recent GIT source tree and copying it into the /usr/src directory.
+Perform the actions below, which download the initial GIT source tree and copying it into the /usr/src directory.
 
-<pre>
-#!/bin/sh
+Latest Stable:
+~~~~
 cd /usr/src
-echo "Git Checkout of Master"
-git clone https://github.com/chan-sccp/chan-sccp chan-sccp-master
-</pre>
+git clone https://github.com/chan-sccp/chan-sccp chan-sccp_master
+cd chan-sccp_master
+~~~~
+
+or current development (mostly stable):
+~~~~
+cd /usr/src
+git clone https://github.com/chan-sccp/chan-sccp chan-sccp_develop
+cd chan-sccp_develop
+git checkout develop
+~~~~
 
 Other than that, follow the "Quick Installation" instructions below.  You may also want to recompile the Asterisk sources from time to time to make sure that the libraries associated with the Asterisk source are maintained.
 
