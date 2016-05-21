@@ -1,8 +1,4 @@
-Sample Configuration - 7970/7971
-================================
-
 This may be more than you need, but it works for me.
-
 
     <?xml version="1.0" encoding="UTF-8"?>
     <device xsi:type="axl:XIPPhone">
@@ -27,7 +23,6 @@ This may be more than you need, but it works for me.
       <executiveOverridePreemptable>false</executiveOverridePreemptable>
       <devicePool>
         <revertPriority>0</revertPriority>
-        <name>SST</name>
         <dateTimeSetting>
           <name>Eastern</name>
           <dateTemplate>M/D/YA</dateTemplate>
@@ -41,7 +36,6 @@ This may be more than you need, but it works for me.
          </ntps>
         </dateTimeSetting>
         <callManagerGroup>
-          <name>Pub-Sub</name>
           <tftpDefault>true</tftpDefault>
           <members>
             <member priority="0">
