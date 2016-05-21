@@ -1,6 +1,6 @@
 # Visual Parking Lot
 
-The visual parking lot feature allows a line button to be assigned to open a visual representation of the calls in a parking lot.
+The visual parking lot feature allows a feature button to be assigned which opens a visual representation of the calls in a parking lot (if there are any). When one or more parking slots are occupied the button lamp (BLF) will light up to indicate the parkinglot being used.
 
 <center>![Parking Lot Screenshot](images/visualParkingLot.png)</center>
 
