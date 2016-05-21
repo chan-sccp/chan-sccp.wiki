@@ -11,8 +11,8 @@ This defines a parking lot button to display "Parking Lot" and assigns the defau
 
 When pressed, a menu with a list of all parked calls will appear.
 
-### Single Parked Call
-To configure the button to directly retrieve a single parked call and show a menu when there are multiple parked calls:
+### Automatically Retrieve a Single Parked Call
+When there is only one parked call, you can have the parking lot button retrieve that call immediately, bypassing the menu:
 
     button=feature,Parking Lot, ParkingLot, default, RetrieveSingle
 
