@@ -2,6 +2,8 @@
 
 The visual parking lot feature allows a line button to be assigned to open a visual representation of the calls in a parking lot.
 
+![Parking Lot Screenshot](images/visualParkingLot.png)
+
 ### Basic Configuration
 In sccp_hardware.conf, define a button:
 
