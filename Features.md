@@ -26,6 +26,7 @@ Feature                              | Description
 [[Call Quality Statistics]]          | After each call the audio quality statistics are gathered and processed
 [[CLI Functions]]                    | Extensive list of CLI Functions to manage the module/devices/lines/channels
 [[AMI Functions]]                    | Extensive list of AMI Functions to control the module/devices/lines/channels
+[[Visual-Parking-Lot]]               | Feature button with attached Visual Representation for all the parked calls
 
 Which Feature was introduced in what version
 ------------------
