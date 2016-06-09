@@ -13,3 +13,13 @@ To enable support for the G722 codec on Jave phones, update the SEP...cnf.xml or
   ...
 </device>
 ~~~~
+
+In addition put the following in the General section of the SCCP.conf file so the codecs are used:
+~~~~~
+disallow=all
+allow=g722
+allow=alaw
+allow=ulaw
+allow=g729
+~~~~~
+Putting g722 first means it will try g722 first then work down through the list.  This allows me to make SCCP to SIP calls using g722 as the default codec.
