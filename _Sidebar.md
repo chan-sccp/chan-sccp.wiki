@@ -13,7 +13,8 @@
 * Other:
     * [[Snippets]]
     * [[Cisco-XML]]
-    * [[User Manuals]]* [[Donate]]
+    * [[User Manuals]]
+    * [[Donate]]
 * Sample device configs
   * [7970/7971](Sample Configuration - Cisco-7970-7971)
 * Interesting/Remote [[Links]]
