@@ -1,4 +1,5 @@
 The 7916 sidecar has 2 pages of 12 buttons together with a large LCD.
+It works with the 7962G, 7965G, and 7975G phones only.  Others can use the monochrome 7915 sidecar. 
 
 ### Firmware and XML File config
 Download the latest firmware for the side car from the Cisco Website - get the ZIP file version and extract the file to our TFTP directory.   B016-1-0-4.SBN is the latest available vaersion at this time.
