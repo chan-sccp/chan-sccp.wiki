@@ -93,16 +93,7 @@ if ( ($page=='') )
 	print("<Title>Directorio FSM</Title>\n"); 
     print("<Prompt>Directorio FSM</Prompt>\n");
 	print("<DirectoryEntry>\n");
-	print("<Name>Num.coincidencias > 32 </Name>\n");
-	print("</DirectoryEntry>\n");
-    print("<DirectoryEntry>\n");
-	print("<Name>Desplacese por las casillas</Name>\n");
-	print("</DirectoryEntry>\n");
-	print("<DirectoryEntry>\n");
-	print("<Name>inferiores para encontrar al</Name>\n");
-	print("</DirectoryEntry>\n");
-	print("<DirectoryEntry>\n");
-	print("<Name>contacto deseado</Name>\n");
+	print("<Name>Num.coincidences > 32 </Name>\n");
 	print("</DirectoryEntry>\n");
 
     while ($start < ($total + 1)) 
