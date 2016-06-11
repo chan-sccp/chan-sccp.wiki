@@ -17,6 +17,7 @@
     * [[Donate]]
 * Sample device configs
   * [7970/7971](Sample Configuration - Cisco-7970-7971)
+* [[Configuration Hints and Tips]]
 * Interesting/Remote [[Links]]
 * [Chan-SCCP developers](../blob/master/AUTHORS)
 
