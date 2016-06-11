@@ -4,6 +4,12 @@ Most Cisco phones have an integrated screenshot function. You can get the screen
 
 Screenshots are at http://phone-ip/CGI/Screenshot  
 
+If you get the following error:
+~~~~~
+<CiscoIPPhoneError Number="0"/>
+~~~~~
+then authentication is not enabled on the phone. _(need to add information on how to enable this)_
+
 The phone will return a CiscoIPPhoneImage object with the screenshot in CIP format. With cip2gif.exe from the Cisco IP phone services SDK you can convert this into a gif-file.
 
 Screenshots of phones might come in handy when debugging stuff!
