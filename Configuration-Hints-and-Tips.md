@@ -7,6 +7,8 @@ Here you will find links to useful hints and tips for setting up the Cisco SCCP 
 [[Adding the 7916 Sidecar|7916-Sidecar-configuration]]  
 [[Setting up the phone buttons|Button-Configuration]]  
 [[7910 Button setup|7910-Button-Mapping-(Hack)]]  
+[[Taking a screenshot|Taking-a-screenshot]]
+
 [[Transfer Options|Transfer]]  
 [[Using a visual Parking Lot|Visual Parking Lot]]  
 [[Adding Custom Background Options|Adding-custom-background-images]]  
