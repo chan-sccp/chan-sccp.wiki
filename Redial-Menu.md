@@ -1,4 +1,4 @@
-When you have added --enable-experimental-mode to the ./configure flags you can specifying 'redial_menu = yes' in the sccp.conf device section. It will cause the "placed calls" list is shown when pressing the redial button, instead of immediately calling the last dialed number.
+When you have added --enable-experimental-mode to the ./configure flags you can specifying 'useRedialMenu = yes' in the sccp.conf device section. It will cause the "placed calls" list is shown when pressing the redial button, instead of immediately calling the last dialed number.
 
 CallListStateUpdate (java phones)
 -------------------
