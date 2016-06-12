@@ -2,7 +2,7 @@ When configuring phones for use with Cisco Call Manager, the CUCM creates XML-ba
 
 These XML-files can be created manually to configure the phone for use in asterisk using the chan-sccp module
 
-The commonly known and used configuration options for Java-based phones are explained here:
+The commonly known and used configuration options for Java-based phones are explained here. Please note that not all explained functions currently work with asterisk or chan-sccp:
 
 ~~~~~~
 <?xml version="1.0" encoding="UTF-8"?>
@@ -349,11 +349,13 @@ The phones will pick-up the language files from the respective directory (German
 ~~~~~~
 The URL options for directory, services, etc. can be used to link XML- or PHP-based services. An alternate approach is to use the <phoneService> section to provide the function for the various phone buttons.  
 - `authenticationURL`: when using some tweaks like Screenshots, the phone looks for a file to authenticate the user. This file should provide the information echo "AUTHORIZED"
-- `transportLayerProtocol`: Connection protocol - 4=default / 2=UDP / 1=TCP
+- `transportLayerProtocol`: Connection protocol - 4=TCP or UDP (default, depending on phone) / 2=UDP / 1=TCP
 - `dndCallAlert`: how the phone displays an incoming call when DND is enabled - 1=Disable / 2=Flash Only / 5=Beep Only
 - `dndReminderTimer`: Beep on every x minutes when DND is active
 - `phonePersonalization`: enable chan-sccp to send XML to the phone to set ring tone or background - 1=enabled / 0=disabled
 - `autoCallPickupEnable`: call is directly picked-up when pressing Pick-Up (only on Cisco) - true or false
+- `blfAudibleAlertSettingOfIdleStation`: play a beep tone when extension monitored by a BLF line key becomes idle - 1=enabled / 0=disabled
+- `blfAudibleAlertSettingOfBusyStation`: play a beep tone when extension monitored by a BLF line key becomes idle - 1=enabled / 0=disabled
 - `advertiseG722Codec`: G722 Codec Availability - 1=enabled / 0=disabled
 - `phoneServices` - `provisioning`: configure the phone to use the phoneServices or the .....URL parameters or both - 0:	Use \<phoneServices/\> only / 1:Use \<servicesURL/>, \<directoryURL/> and \<messagesURL/> only / 2 Use both
 - `phoneService type`: type = 0 -> applicaton menu / type = 1 -> contacts menu / type = 2 -> messages menu
