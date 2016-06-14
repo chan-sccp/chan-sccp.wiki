@@ -1,10 +1,10 @@
-The 7916 sidecar has 2 pages of 12 buttons together with a large LCD.
-It works with the 7962G, 7965G, and 7975G phones only.  Others can use the monochrome 7915 sidecar. 
+The 7916 sidecar has 2 pages of 12 buttons together with a large central LCD display.
+It works with the 7962G, 7965G, and 7975G phones only.  Other 79xx series can use the monochrome 7915 sidecar. 
 
 ### Firmware and XML File config
-Download the latest firmware for the side car from the Cisco Website - get the ZIP file version and extract the file to our TFTP directory.   B016-1-0-4.SBN is the latest available vaersion at this time.
+Download the latest firmware for the side car from the Cisco Website - get the ZIP file version and extract the file to your TFTP directory.   B016-1-0-4.SBN is the latest available version at this time.
 
-I had to add the following to the SEPXXXXXXXX.CFG.XML file to make the phone notice it had the side car connected and also to push it to the latest firmware.
+Add the following to the SEPXXXXXXXX.CFG.XML file to make the phone notice it has the side car connected and also to push it to the latest firmware.
 
 ~~~~~
 ....
@@ -18,8 +18,8 @@ I had to add the following to the SEPXXXXXXXX.CFG.XML file to make the phone not
 If you have more than 1 side car you can define an additional one with idx="2".
 
 ### Adding button definitions to sccp.conf
-in sccp.conf you can add blank lines to the phone definition until you use up all the phone slots (6 on the 7965).
-I then added the keys I wanted and they appear on the sidecar.
+In sccp.conf you can add blank lines to the phone definition until you use up all the phone slots (6 on the 7965).
+In the example below I added blank lines to the phone to push the lines to the sidecar.
 ~~~~~
 [SEPE80462134E73]
 description = Phone Three
@@ -48,4 +48,11 @@ button= feature,Record calls,monitor				;record calls using automon (asterisk >=
 ~~~~~
 
 ### Powering the Sidecar
-Make sure you use an external Power Supply with the Sidecar as if your phone is PoE powered as PoE can not power the phone AND the sidecar.  You can either connect the PWR-CUBE-3 to the sidecar DC jack, or if you connect it to the socket on the phone it will power both the phone AND the sidecar.
+PoE cannot power both the phone AND the additional sidecar.
+You can either connect a Cisco PWR-CUBE-2 or PWR-CUBE-3 DC power supply to the sidecar DC jack, or if you connect it to the socket on the phone it will power both the phone AND the sidecar and the PoE power will not be used.
+
+### Issues seen under firmware B016-1-0-4
+The feature monitor button image when idle is a light blue square, rather than the red squares seen on the phone.  In the active state the image is correct.  There may be other image related issues.
+_I will add additional issues as I find them._
+
+It may be possible to roll back the firmware a version to remove this, but it will require testing.
