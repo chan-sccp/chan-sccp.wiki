@@ -6,7 +6,7 @@ When connecting a line on multiple devices (a.k.a. Shared Line), they will be as
 ### Dialing a specific shared line member
 When you know the subscriptionId of one of the members of a shared line, you can call that particular device by including the subscriptionId when dialing the number, for example the first device on line 111:
 
-    DIAL(111@01);
+    DIAL(SCCP/111@01);
 
 ### Manual Assignment:
 
