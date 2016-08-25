@@ -4,7 +4,7 @@ Since V4.1 we have added automatic NAT Detection which is the new default status
 
 Only if you need to 'force' NAT for a particular device, you can set:
 
-    nat=yes
+    nat=on
 
 Example:
 
@@ -30,7 +30,7 @@ Example:
     ...
     deny = 0.0.0.0/255.255.255.0
     permit = 172.20.0.0/255.255.255.0
-    nat = yes                              # Force NAT to 'on', only do this when absolutely necessary.
+    nat = on                              # Force NAT to 'on', only do this when absolutely necessary.
 
 Device SEP001122334455 and SEP002233445566 are in a remote office and are connected over NAT. SEP001122334455 uses automatic NAT detection (which is the default) once it registers it's nat status will be 'nat = yes (auto)'. SEP000000112222 is an internal HQ device (nat = auto, will result in 'nat=No (auto)' after registering.
 
