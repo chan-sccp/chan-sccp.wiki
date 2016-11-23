@@ -25,3 +25,4 @@ The new phones models with lighted buttons will nicely light up their buttons up
 Example Use of Custom Device State:
 ------------
 [[Monitor and Pickup Incoming Calls via Speeddial Using Custom Devstate]] shows an example of using the Custom Devstate.
+[[Sign In/Out of Queue using BLF. Monitor Queue using BLF, allow pickup]] also uses DEVICE_STATE updaes
