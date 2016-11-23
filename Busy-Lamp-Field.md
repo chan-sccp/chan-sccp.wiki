@@ -40,3 +40,6 @@ And add a new BLF speeddial to our phone (sccp.conf)
 button = speeddial, ITQueue, **8501, 8501@trusted
 ```
 Calls come in through trusted context, hint is set for the queue (apparently that was added in asterisk-1.8). Call is routed to the it-queue context using goto. For the queue is entered we set a pickupmark, to make it easier to the call up. A speeddial is added to the phone, which monitors the hint for the queue. When pressing the speeddial it calls **8501, which forces the pickup using the pickupmark set before.
+
+You can further extend this by adding Queue Sign-in/Sign-out, see:
+[[Sign In/Out of Queue using BLF. Monitor Queue using BLF, allow pickup]]
