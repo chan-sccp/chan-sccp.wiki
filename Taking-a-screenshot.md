@@ -1,5 +1,5 @@
 ## Screenshot Utility
-Before you can use phone_screenshot, you will need to setup [phone authorization](../Setup-phone-authorization).
+Before you can use phone_screenshot, you will need to [[Setup phone authorization]].
 
 After that has been done, and the phone has been reinitialized. 
 
@@ -26,7 +26,7 @@ If you get the following error:
 ~~~~~
 <CiscoIPPhoneError Number="0"/>
 ~~~~~
-then authentication is not enabled on the phone. Follow this like to setup [phone authorization](../Setup-phone-authorization)
+then authentication is not enabled on the phone. Follow this like to [[Setup phone authorization]].
 
 The phone will return a CiscoIPPhoneImage object with the screenshot in CIP format. With cip2gif.exe from the Cisco IP phone services SDK you can convert this into a gif-file.
 
