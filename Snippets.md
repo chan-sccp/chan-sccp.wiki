@@ -11,6 +11,8 @@
 * [[Getting phone book from mysql database]]
 * [[Cisco-Linksys - MAC Codes]]
 * [Push to Talk Functionality (792x)](PTT - Push to Talk)
+* [[Taking a screenshot]]
+* [[Setup phone authorization]]
 
 ***Chan-sccp-b***
 
