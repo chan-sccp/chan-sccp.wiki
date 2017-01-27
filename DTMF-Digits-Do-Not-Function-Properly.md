@@ -1,0 +1,5 @@
+If DTMF digits are not functioning properly, perform the following tasks as necessary:
+
+* If out-of-bound signalling through the Audio/Video Transport (AVT) tone method has been enabled (through the dtmfmode=outofband or dtmfmode=auto configuration file parameter), verify that the remote device supports AVT tones (as defined in RFC 2833). If AVT tones have been enabled and the remote device does not support AVT tones, check for packet loss in the end-to-end path.
+* Find out which codec is being used. Lower bandwidth codecs yield poorer results if AVT tones are not supported because the DTMF digits are carried in audio. Try switching to dtmfmode=out-of-band or rather dtmfmode=auto if possible.
+* Verify the length of the tones being created. The tone must have a minimum signal duration of 40 ms with signalling velocity (tone and pause) of no less than 93 ms (as defined in RFC 2833).
