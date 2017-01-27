@@ -27,6 +27,6 @@ Advanced Setup
 * [advanced features](advanced features)
 * [automatic provisioning](automatic provisioning)
 * [Troubles using VOIP and SCCP through a Firewall (NAT)](Troubles using VOIP and SCCP through a Firewall (NAT))
-* (Unregister / Re-Registering / Keepalive issues)
+* [[Unregister, ReRegistering, Keepalive issues]]
 * [cluster setup](cluster setup)
 * [vg224 / vg248 / Analog Gateways](vg224_vg248_chan-sccp-b)
