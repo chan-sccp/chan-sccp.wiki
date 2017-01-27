@@ -1,6 +1,6 @@
 If you experience random phone sending an Unregister at random moments during the day, you might have a slight issue with packet timing on your network. 
 
-The cisco phones keep track of the amount of time it takes the server to respond to a KeepAlive. When they notice a higher level of fluctuation between these responds time they will send an Unregister and Register shortly after, you can read more about it [here](http://www.cisco.com/c/en/us/support/docs/collaboration-endpoints/unified-ip-phone-7900-series/200410-Troubleshoot-IP-Phone-Unregistration-A.html).
+The cisco phones keep track of the amount of time it takes the server to respond to a KeepAlive. When they notice a higher level of fluctuation between these responds time they will send an Unregister and Register shortly after, you can read more about it [in this paper](http://www.cisco.com/c/en/us/support/docs/collaboration-endpoints/unified-ip-phone-7900-series/200410-Troubleshoot-IP-Phone-Unregistration-A.html).
 
 You can switch on 'Delayed Failover' behaviour in SEPXXXXXXXXXX.cnf.xml:
 ```
