@@ -9,5 +9,5 @@ This section is meant to provide some helpful hints when troubleshooting a varie
 * [[Reset phone to Factory Settings]]
 * [[Using the Aux port for Terminal Access (Console Port)]]
 * [[Troubleshooting: 7912G Keeps Rebooting event after Successfull Registration]]
-* [7912G Keeps Rebooting event after Successfull Registration](Troubleshooting: 7912G Keeps Rebooting event after Successfull Registration)
+* [Registration](Troubleshooting: 7912G Keeps Rebooting event after Successfull Registration)
 * [[Unregister, ReRegistering, Keepalive issues]]
