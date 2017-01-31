@@ -26,10 +26,11 @@ Create this file using the following format(remember to change the IP address):
   <Title>Asterisk Directory</Title>
   <MenuItem>
       <Name>Search person..</Name>
-      <URL>http://your_web_server_ip/cisco/menu2.xml</URL>
+      <URL>http://[your_web_server_ip]/cisco/menu2.xml</URL>
   </MenuItem>
 </CiscoIPPhoneMenu>
 ```
+Note: This Menu will be added to the phonebook (Missed/ReceivedCalls/Placed Calls) menu already present in the phone.
 
 The menu2.xml File
 ----------------------
@@ -39,7 +40,7 @@ Create this file using the following format (remember to change the IP address):
 <CiscoIPPhoneInput>
   <Title>Corporative Directory</Title>
   <Prompt>Search by name</Prompt>
-  <URL>http://your_web_server_ip/cisco/search.php</URL>
+  <URL>http://[your_web_server_ip]/cisco/search.php</URL>
   <InputItem>
     <DisplayName>Name</DisplayName>
     <QueryStringParam>sn</QueryStringParam>
@@ -58,7 +59,7 @@ header ("content-type: text/xml");
 // Created by Astiostech and modified by Christian Gutierrez
 // with credit to JOYCE CR, s.r.o. http://www.joyce.cz/produkt-soubory/searching_remote_phonebook_manual.pdf
 // Make sure you configure the allowable settings only
-// This script directly integrates with FreePBX and picksup the asterisk.users table
+// This script directly integrates with FreePBX and picks up the asterisk.users table
 // Should work for both device-user mode or extensions mode
 // Works by searching from anywhere of the person's name
 // feedback to sanjay@astiostech.com
@@ -170,7 +171,7 @@ Updating the SEPxxxxxxxxxx.cnf.xml -or- XMLDefault.xnf.xml file
 In order for the telephone to configure its menu system to use the new directory, you must make sure you update the <DirectoryURL> tag in this file.  The following is an example (remember to change the IP address):
 
 ```xml
-<directoryURL>http://your_web_server_ip/cisco/menu.xml</directoryURL>
+<directoryURL>http://[your_web_server_ip]/cisco/menu.xml</directoryURL>
 ```
 
 Finished!
