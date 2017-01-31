@@ -2,11 +2,10 @@ Setup chan-sccp-b
 =================
 
 Pointers:
-
  * check the sccp.conf.* in the [conf-directory](../blob/master/conf/)
- * Also try out 'gen_sccpconf' which can generate an sccp.conf for you
+ * Also try out 'contrib/gen_sccpconf/gen_sccpconf' which can generate an sccp.conf for you
  * Start by using the [sccp.conf.minimal](../raw/master/conf/sccp.conf.minimal) and build from there, following the comments in [sccp.conf.annotated](../raw/master/conf/sccp.conf.annotated)
- * test the initial installation
+ * test your initial installation
  * checkout how templated configuration files work [here](../blob/master/conf/sccp_templated.conf)
  * Note that you can also include configuration files to create a hierarchie [see](../blob/master/conf/sccp.conf.freepbx)
  * checkout [[Realtime Configuration]]
@@ -14,7 +13,8 @@ Pointers:
 
 Examples:
 - basic [sccp.conf](../raw/master/conf/sccp.conf)
-- extended [sccp.conf.annotated](../raw/master/conf/sccp.conf.annotated) with all possible parameters
+- minimal [sccp.conf](../raw/master/conf/sccp.conf.minimal)
+- extended [sccp.conf](../raw/master/conf/sccp.conf.annotated) with all possible parameters
 
 These parameters/options are defined directly in the sources [here](../raw/master/src/sccp_config_entries.hh)
 
