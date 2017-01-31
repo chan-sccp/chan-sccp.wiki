@@ -9,8 +9,8 @@ Pointers:
  * test the initial installation
  * checkout how templated configuration files work [here](../blob/master/conf/sccp_templated.conf)
  * Note that you can also include configuration files to create a hierarchie [see](../blob/master/conf/sccp.conf.freepbx)
- * checkout [Realtime Configuration]
- * make sure you uderstand [Button Configuration]
+ * checkout [[Realtime Configuration]]
+ * make sure you uderstand [[Button Configuration]]
 
 Examples:
 - basic [sccp.conf](../raw/master/conf/sccp.conf)
