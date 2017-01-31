@@ -6,19 +6,22 @@ Once you complete these steps and configure the telephone via its **SEPxxxxxxxxx
 
 The following will guide you step-by-step to getting phone book from mysql database.
 
-
 Files Required
 --------------
-For this example, you will require 3 files:  **menu.xml**, **menu2.xml** and **search.php** .  These three files need to be stored on a web server accessible by your telephones (not necessarily the public/WAN).
+For this example, you will require 3 files:  
+* menu.xml
+* menu2.xml
+* search.php
+
+These three files need to be stored on a web server accessible by your telephones (not necessarily the public/WAN).
 
 For this purposes of this simple How-To, just follow these steps:
-
 
 The menu.xml File
 ----------------------
 Create this file using the following format(remember to change the IP address):
 
-~~~~
+```xml
 <CiscoIPPhoneMenu>
   <Title>Asterisk Directory</Title>
   <MenuItem>
@@ -26,13 +29,13 @@ Create this file using the following format(remember to change the IP address):
       <URL>http://your_web_server_ip/cisco/menu2.xml</URL>
   </MenuItem>
 </CiscoIPPhoneMenu>
-~~~~
+```
 
 The menu2.xml File
 ----------------------
 Create this file using the following format (remember to change the IP address):
 
-~~~~
+```xml
 <CiscoIPPhoneInput>
   <Title>Corporative Directory</Title>
   <Prompt>Search by name</Prompt>
@@ -43,13 +46,13 @@ Create this file using the following format (remember to change the IP address):
     <InputFlags>U</InputFlags>
   </InputItem>
 </CiscoIPPhoneInput>
-~~~~
+```
 
 The search.php: File
 ----------------------
 Create this file using the following format (remember to change the IP address):
 
-~~~~
+```php
 <?php
 header ("content-type: text/xml");
 // Created by Astiostech and modified by Christian Gutierrez
@@ -84,47 +87,70 @@ if ( ($page=='') )
    $howmany = mysql_fetch_row($result);
    if ($howmany[0] > $per_page) 
    { 
-    $start = 0; 
-    $index = 0; 
-    $total = $howmany[0]; 
-    $remain = $per_page; 
-    print("\n"); 
-    print("<CiscoIPPhoneDirectory>\n");
-	print("<Title>Directorio FSM</Title>\n"); 
-    print("<Prompt>Directorio FSM</Prompt>\n");
-	print("<DirectoryEntry>\n");
-	print("<Name>Num.coincidences > 32 </Name>\n");
-	print("</DirectoryEntry>\n");
-
-    while ($start < ($total + 1)) 
-    { 
-      print("<SoftKeyItem>\n"); 
-      print("\t<Name>"); 
-      print($index); 
-      print("</Name>\n"); 
-      print("\t<URL>"); 
-	  print($URL."search.php?page=".$index."&amp;sn=".$NAME);
-      print("</URL>\n"); 
-	  print("<Position>");
-	  print($index+1);
-	  print("</Position>");
-      print("</SoftKeyItem>\n");
-      $start = $start + $per_page; 
-      $index = $index+1;
-    } 
-    print("</CiscoIPPhoneDirectory>\n"); 
-	
-   } else { 
-	$result = mysql_query("SELECT name,extension,extension 
-                           FROM users 
-                           WHERE users.name LIKE '%$NAME%' 
-                           ORDER BY name ", $mysql_conn); 
-    print("\n"); 
-    print("<CiscoIPPhoneDirectory>\n");
-    print("<Title>Directorio FSM</Title>\n"); 
-    print("<Prompt>Directorio FSM</Prompt>\n");	
-    while($row = mysql_fetch_row($result)) 
-    { 
+      $start = 0; 
+      $index = 0; 
+      $total = $howmany[0]; 
+      $remain = $per_page; 
+      print("\n"); 
+      print("<CiscoIPPhoneDirectory>\n");
+      print("<Title>Directorio FSM</Title>\n"); 
+      print("<Prompt>Directorio FSM</Prompt>\n");
+      print("<DirectoryEntry>\n");
+      print("<Name>Num.coincidences > 32 </Name>\n");
+      print("</DirectoryEntry>\n");
+      while ($start < ($total + 1)) 
+      { 
+         print("<SoftKeyItem>\n"); 
+         print("\t<Name>"); 
+         print($index); 
+         print("</Name>\n"); 
+         print("\t<URL>"); 
+         print($URL."search.php?page=".$index."&amp;sn=".$NAME);
+         print("</URL>\n"); 
+         print("<Position>");
+         print($index+1);
+         print("</Position>");
+         print("</SoftKeyItem>\n");
+         $start = $start + $per_page; 
+         $index = $index+1;
+      } 
+      print("</CiscoIPPhoneDirectory>\n"); 
+   } else {
+      $result = mysql_query("SELECT name,extension,extension 
+                             FROM users 
+                             WHERE users.name LIKE '%$NAME%' 
+                             ORDER BY name ", $mysql_conn); 
+      print("\n"); 
+      print("<CiscoIPPhoneDirectory>\n");
+      print("<Title>Directorio FSM</Title>\n"); 
+      print("<Prompt>Directorio FSM</Prompt>\n");	
+      while($row = mysql_fetch_row($result)) 
+      { 
+         print("<DirectoryEntry>\n"); 
+         print("\t<Name>"); 
+         print($row[0]."- ".$row[1] ); 
+         print("</Name>\n"); 
+         print("\t<Telephone>"); 
+         print($row[2]); 
+         print("</Telephone>\n"); 
+         print("</DirectoryEntry>\n"); 
+      } 
+      print("</CiscoIPPhoneDirectory>\n"); 
+   }
+} else {
+   $OFFSET = $page * $per_page;
+   $sql = "SELECT name,extension,extension 
+           FROM users 
+           WHERE name LIKE '%$NAME%' 
+           ORDER BY name
+           LIMIT $OFFSET, $per_page";
+   $result = mysql_query($sql, $mysql_conn); 
+   print("\n"); 
+   print("<CiscoIPPhoneDirectory>\n"); 
+   print("<Title>Directorio FSM</Title>\n"); 
+   print("<Prompt>Directorio FSM</Prompt>\n");
+   while($row = mysql_fetch_row($result)) 
+   { 
       print("<DirectoryEntry>\n"); 
       print("\t<Name>"); 
       print($row[0]."- ".$row[1] ); 
@@ -133,49 +159,20 @@ if ( ($page=='') )
       print($row[2]); 
       print("</Telephone>\n"); 
       print("</DirectoryEntry>\n"); 
-    } 
-    print("</CiscoIPPhoneDirectory>\n"); 
-   } 
-   
-   
-} else {
-	$OFFSET = $page * 32;
-	$sql = "SELECT name,extension,extension 
-                         FROM users 
-                         WHERE name LIKE '%$NAME%' 
-						 ORDER BY name
-						 LIMIT $OFFSET,32";
-  $result = mysql_query($sql, $mysql_conn); 
-   print("\n"); 
-   print("<CiscoIPPhoneDirectory>\n"); 
-   print("<Title>Directorio FSM</Title>\n"); 
-   print("<Prompt>Directorio FSM</Prompt>\n");
-   
-   while($row = mysql_fetch_row($result)) 
-   { 
-     print("<DirectoryEntry>\n"); 
-     print("\t<Name>"); 
-     print($row[0]."- ".$row[1] ); 
-     print("</Name>\n"); 
-     print("\t<Telephone>"); 
-     print($row[2]); 
-     print("</Telephone>\n"); 
-     print("</DirectoryEntry>\n"); 
    } 
    print("</CiscoIPPhoneDirectory>\n"); 
 }
-
 ?>
-~~~~
+```
 
 Updating the SEPxxxxxxxxxx.cnf.xml -or- XMLDefault.xnf.xml file
 ---------------------------------------------------------------
 In order for the telephone to configure its menu system to use the new directory, you must make sure you update the <DirectoryURL> tag in this file.  The following is an example (remember to change the IP address):
 
-~~~~
+```xml
 <directoryURL>http://your_web_server_ip/cisco/menu.xml</directoryURL>
-~~~~
+```
 
 Finished!
 ---------
-That's all there is to it. At this point, you should do a [Basic Reset] or [Factory Reset] on the telephone to allow it to configure itself with the new Directory entries.  You should also be able to view these files via your Internet browser if you want to make sure they are indeed accessible.
+That's all there is to it. At this point, you should do a [[Basic Reset]] on the telephone to allow it to configure itself with the new Directory entries.  You should also be able to view these files via your Internet browser if you want to make sure they are indeed accessible.
