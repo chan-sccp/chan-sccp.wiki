@@ -14,4 +14,4 @@ Here you will find links to useful hints and tips for setting up the Cisco SCCP 
 * [[Adding custom ringtones|Adding-custom-ringtones]]
 * [[Shared-Lines]]
 * [[PTT---Push-to-Talk]]
-* [[Ringer / RingType / Alert_Info]]
+* [[Ringer-RingType-Alert_Info]]
