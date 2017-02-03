@@ -12,10 +12,11 @@ The webservice we are going to use is YOUR_PHONE_IP/CGI/Execute, and we use HTTP
 
 ```xml
 <CiscoIPPhoneExecute>
-  <ExecuteItem Priority="0" URL="Dial:301"/>
+  <ExecuteItem Priority="1" URL="Play:Beep"/>
+  <ExecuteItem Priority="2" URL="Dial:301"/>
 </CiscoIPPhoneExecute>
 ```
-
+Note: Up to 5 Execute items can be sent to a phone, in one request.
 Note: Priority 0 means "Execute Immediately", 1 is "Execute when idle" and 2 is "Execute if idle".
 
 Let's have a look at what this looks like as a "HTTP POST" packet:
@@ -31,7 +32,7 @@ Content-Length: 119
 XML=%3CCiscoIPPhoneExecute%3E%3CExecuteItem+Priority%3D%220%22+URL%3D%22Dial%3A301....
 ```
 
-Notice the lack of proper XML tags, instead "XML=" is used as the identifier. While if we look at the response below it has a proper XML structure.
+Notice that the XML content is urlencoded instead of plain XML tags. 
 
 ```
 HTTP/1.1 200 OK
