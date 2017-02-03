@@ -12,7 +12,7 @@
 * [[Cisco-Linksys - MAC Codes]]
 * [Push to Talk Functionality (792x)](PTT - Push to Talk)
 * [[Taking a screenshot]]
-* [[Push CiscoIPPhone XML to phone]]
+* [[Push CiscoIPPhoneExecute Commands to Phonee]]
 * [[Setup phone authorization]]
 
 ***Chan-sccp-b***
