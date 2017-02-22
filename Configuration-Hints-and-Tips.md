@@ -15,3 +15,4 @@ Here you will find links to useful hints and tips for setting up the Cisco SCCP 
 * [[Shared-Lines]]
 * [[PTT---Push-to-Talk]]
 * [[Ringer-RingType-Alert_Info]]
+* [[registration, keepalive and srst]]
