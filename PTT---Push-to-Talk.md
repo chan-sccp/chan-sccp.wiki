@@ -22,7 +22,7 @@ To use the script you'll need PHP on a webserver accessible by the phones.  You'
 Note:
 the <authenticationURL> in SEP<MAC>.cnf.xml has to be set and should return AUTHORIZED for the user/pwd defined in the script below (see: [[Setup phone authorization]]). 
 
-ptt.php
+ptt.php see [push2talk](https://github.com/chan-sccp/ptt/)
 ```php
 <?php
 
@@ -62,11 +62,11 @@ function push2phone($ip, $uri, $uid, $pwd, $priority = 0)
         
         // Build a <ExecuteItem> for each supplied URI
         foreach($uris as $item) {
-            $executeItems .= "<ExecuteItem Priority\"{$priority}\" URL=\"{$item}\"/>";
+            $executeItems .= "<ExecuteItem Priority=\"{$priority}\" URL=\"{$item}\"/>";
         }
     }
     // Nope, take it as it is
-    else $executeItems = "<ExecuteIem Priority\"{$priority}\" URL=\"{$item}\"/>";
+    else $executeItems = "<ExecuteIem Priority=\"{$priority}\" URL=\"{$item}\"/>";
 
     $xml = "<CiscoIPPhoneExecute>$executeItems</CiscoIPPhoneExecute>";
     $xml = "XML=".urlencode($xml);
