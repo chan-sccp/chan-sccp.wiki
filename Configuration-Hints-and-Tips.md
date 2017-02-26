@@ -13,6 +13,6 @@ Here you will find links to useful hints and tips for setting up the Cisco SCCP 
 * [[Adding Custom Background Options|Adding-custom-background-images]]
 * [[Adding custom ringtones|Adding-custom-ringtones]]
 * [[Shared-Lines]]
-* [[PTT---Push-to-Talk]]
+* [PTT - Push-to-Talk](https://github.com/chan-sccp/ptt)
 * [[Ringer-RingType-Alert_Info]]
 * [[registration, keepalive and srst]]
