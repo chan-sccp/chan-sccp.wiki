@@ -5,7 +5,17 @@ Here's a basic PTT script, please feel free to modify and expand.  I know it has
 
 To use the script you'll need PHP on a webserver accessible by the phones.  You'll need to add this to the <VendorConfig> section of your cnf.xml files as well
 
-    <PushToTalkURL>http://<webserver URI to ptt.php></PushToTalkURL>
+```xml
+<device>
+...
+   <vendorConfig>
+   ...
+   <PushToTalkURL>http://<webserver URI to ptt.php></PushToTalkURL>
+   ...
+   </vendorConfig>
+...
+</device>
+```
 
 Note:
 the <authenticationURL> in SEP<MAC>.cnf.xml has to be set and should return AUTHORIZED for the user/pwd defined in the script below 
