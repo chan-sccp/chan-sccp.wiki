@@ -23,8 +23,7 @@ Note:
 the <authenticationURL> in SEP<MAC>.cnf.xml has to be set and should return AUTHORIZED for the user/pwd defined in the script below (see: [[Setup phone authorization]]). 
 
 ptt.php
-
-~~~~
+```php
 <?php
 
 // Location of php files for phones (change the webserver/path to resemble your webserver)
@@ -182,4 +181,4 @@ else {
 echo "</CiscoIPPhoneText>";
 
 ?>
-~~~~
+```
