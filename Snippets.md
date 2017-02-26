@@ -10,7 +10,7 @@
 * [[Creating a custom phone book]]
 * [[Getting phone book from mysql database]]
 * [[Cisco-Linksys - MAC Codes]]
-* [Push to Talk Functionality (792x)](PTT - Push to Talk)
+* [Push to Talk Functionality (792x)](https://github.com/chan-sccp/ptt)
 * [[Taking a screenshot]]
 * [[Push CiscoIPPhoneExecute Commands to Phone]]
 * [[Setup phone authorization]]
