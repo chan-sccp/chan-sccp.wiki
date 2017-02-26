@@ -10,23 +10,25 @@ To use the script you'll need PHP on a webserver accessible by the phones.  You'
 ...
    <vendorConfig>
    ...
+   <webAccess>0</webAccess>
    <PushToTalkURL>http://webserver/path/ptt.php</PushToTalkURL>
    ...
    </vendorConfig>
 ...
 </device>
+<authenticationURL>http://webserver/path/authorize.php</authenticationURL>
 ```
 
 Note:
-the <authenticationURL> in SEP<MAC>.cnf.xml has to be set and should return AUTHORIZED for the user/pwd defined in the script below 
+the <authenticationURL> in SEP<MAC>.cnf.xml has to be set and should return AUTHORIZED for the user/pwd defined in the script below (see: [[Setup phone authorization]]). 
 
 ptt.php
 
 ~~~~
 <?php
 
-// Location of php files for phones
-$URLBase = "http://192.168.0.9/PhoneUI/";
+// Location of php files for phones (change the webserver/path to resemble your webserver)
+$URLBase = "http://webserver/path/";
 
 // Multicast address and port
 $MCAddress = "225.3.15.13";
@@ -34,10 +36,13 @@ $MCPort = "16384";
 
 // Phone user/pass to be checked by the script defined in the authenticationURL 
 // the authentication script should return AUTHORIZED when login is successfull
-$user = "root";
-$pwd = "root";
+// see: https://github.com/chan-sccp/chan-sccp/wiki/Setup-phone-authorization
+// If you are using a flat file returning 'AUTHORIZED', without checking then the 
+// user/pwd setting does not matter, but you still need to set it to something.
+$user = "cisco";
+$pwd = "cisco";
 
-// Used to PUSH commands to specified phones
+// Used to PUSH commands to participating phones
 $phones = array('10.0.2.225', '10.0.2.227');
 
 // Function thanks to Diederik, modified to allow for
@@ -111,7 +116,6 @@ if (isset($_GET['close'])) {
 	foreach($phones as $phone) {
 		push2phone($phone, "RTPRx:Stop,RTPTx:Stop,SoftKey:Exit", $user, $pwd);
 	}
-	
 	die();
 }
 
