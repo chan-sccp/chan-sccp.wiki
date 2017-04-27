@@ -1,4 +1,4 @@
-In the source, you will find a 'contrib/' directory. In there, you will find a file called 'sccp.freepbx.conf'. Use this as a starting point. 
+In the source, you will find a 'conf/' directory. In there, you will find a file called 'sccp.freepbx.conf'. Use this as a starting point. 
 - Copy this file using "cp sccp.freepbx.conf /etc/asterisk/sccp.conf". 
 - Change the lines with "context = sccp" in sccp.conf with "context = from-internal-xfer".  
 - If you use "*65 - report your extension" from the phones, you will need to choose "context = from-internal".
