@@ -6,8 +6,8 @@
 * [[Features]]
 * [[Optional Features]]
 * Troubleshooting
-    * [Software](Troubleshooting Software)
-    * [Hardware](Troubleshooting Hardware)
+    * [Software](Troubleshooting-Software)
+    * [Hardware](Troubleshooting-Hardware)
 * GUI Frontend:
     * [FreePBX](FreePBX)
 * Other:
