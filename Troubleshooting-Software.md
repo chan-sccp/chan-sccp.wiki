@@ -29,5 +29,5 @@ Also See: [DirectRTP]
 ----
 *A*. in your cnf.xml file, add '<g722CodecSupport>2</g722CodecSupport>' to the vendorConfig, commonConfig or enterpriseConfig sections. And set/add '<advertiseG722Codec>1</advertiseG722Codec>' to the device section. See: [[G722 Codec]]
 
-[Troubleshooting Hardware](Troubleshooting Hardware)
+[Troubleshooting Hardware](Troubleshooting-Hardware)
 ===============

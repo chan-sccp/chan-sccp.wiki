@@ -34,7 +34,7 @@ In the packet capture (pcap) below, you can see an example of the keepalive tran
     Frame 3237 - Phone (14.106.2.80) sends a SCCP KeepAliveMessage to it's secondary CUCM server (10.86.76.86).
     Frame 3238 - CUCM (10.86.76.86) responds with a TCP ACK to the  phone, but notice that the SCCP aspect is missing from the TCP frame as the secondary CUCM does not ACK a SCCP connection, only the TCP connection to maintain a failover connection to this node if needed.
 
-![PCAP Keepalive1](PCAP Keepalive1.png)
+![PCAP Keepalive1](PCAP-Keepalive1.png)
 
 From a CUCM perspective, when keepalive tracing is enabled, this is what would be seen in the CCM SDI traces as an example of inbound SCCP keepalive messages to CUCM:
 
@@ -68,7 +68,7 @@ First, let's review the traditional functionality, or the "Normal" setting, for 
 
 This, as you can calculate, can lead to a minimum time frame of over 35 seconds simply to declare the connection to be link-dead. Add to this 35 seconds the amount of time required to re-register to the secondary node and the worst case scenario of the link loss occurring immediately after the last successful keepalive ACK from CUCM (giving an additional 30 seconds until the next keepalive is sent from the phone) and you can understand why this is now referred to as "Delayed" behavior. See the image below for an example pcap for a Delayed failover scenario.
 
-![PCAP Lab Failover Delayed](PCAP Lab Failover Delayed.png)
+![PCAP Lab Failover Delayed](PCAP-Lab-Failover-Delayed.png)
  
 "Normal" failover behavior (Geometric TCP Phone Failover).
 ----
@@ -76,7 +76,7 @@ Given the above example of the initial failover timing and behavior of Cisco SCC
 
 The Normal setting for "Detect Unified CM Connection Failure" implements an algorithm that monitors each keepalive response from the CUCM to the phone and measures the transit times to create a baseline, expected transit time to which it will compare all future keepalive attempts. A very basic example of this would be that if the phone has received 10,000 keepalive ACK messages and the expected transit time is X, the algorithm will then determine a retransmit time based upon X and then retransmit the keepalive messages accordingly. Generally speaking, the retransmit time under the Normal setting is much faster and at shorter intervals between retransmission than under the Delayed setting. Additionally, the Normal setting will only allow for six missed keepalive ACKs before the connection is reset. As is expected, this drastically reduces the failover time for phones from what could be as much as minutes to as little as seconds in the event of a network outage, between the phones and their primary CUCM server. See the image below for an example pcap for a Normal failover scenario.
 
-![PCAP Lab Failover Normal](PCAP Lab Failover Normal.png)
+![PCAP Lab Failover Normal](PCAP-Lab-Failover-Normal.png)
  
 So why would I ever set my phones to Delayed??
 ----

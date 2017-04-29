@@ -1,4 +1,4 @@
-Also see [Button Configuration](Button Configuration) for the general configuration of a button including BLF speeddial.
+Also see [Button Configuration](Button-Configuration) for the general configuration of a button including BLF speeddial.
 
 ## Advanced Examples:
 ### Monitoring a Queue using a BLF Speeddial and Pickup from the queue on press 

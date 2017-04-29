@@ -73,4 +73,4 @@ Push an XML Message to the phones that want to start listening:
 
 Dial extension 500 
 
-See: [Multicast-Paging](Multicast Paging) for Working Script
+See: [Multicast-Paging](Multicast-Paging) for Working Script

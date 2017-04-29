@@ -10,7 +10,7 @@ contents of /tftpboot
     XMLDefault.cnf.xml
     Latest SCCP Firmware Files
 
-Check these pages about setting up [ringtone](Adding custom ringtones) and [backgrounds](Adding custom background images)
+Check these pages about setting up [ringtone](Adding-custom-ringtones) and [backgrounds](Adding-custom-background-images)
 
 SEP<mac_of_sccp_phone>.cnf.xml
 (Look in ./conf/tftp/ for more examples)

@@ -52,5 +52,5 @@ xinetd & in.tftpd
 
 Read more about Provisioning / TFTP and XML files here:
 - [Provisioning via http(6970)](Uploading-XML-files-to-telephones#http)
-- [Uploading XML files to telephones](Uploading XML files to telephones)
-- [setup tftpboot directory](setup tftpboot directory)
+- [Uploading XML files to telephones](Uploading-XML-files-to-telephones)
+- [setup tftpboot directory](setup-tftpboot-directory)

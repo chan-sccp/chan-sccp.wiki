@@ -4,7 +4,7 @@ The installation of Chan-SCCP from source has been simplified to the point that 
 > 
 > - - - 
 > You have to update the compiler suite on your system before compiling chan-sccp-b. Gcc >= 4.4 is required. 
-> Follow the instructions on [Update Compiler - Devtools on CentOS](Update Compiler - Devtools on CentOS)
+> Follow the instructions on [Update Compiler - Devtools on CentOS](Update-Compiler---Devtools-on-CentOS)
 > If you skip this step, you will experience problems with both asterisk as well as chan-sccp-b !
 
 Requirements

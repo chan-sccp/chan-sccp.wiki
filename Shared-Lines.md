@@ -2,4 +2,4 @@ Shared lines is simple, and is activated readily by registering multiple phones 
 
 Earlier, without shared lines, registering multiple phones on the same line lead to an error that the line was already in use. Now, you simply get a shared line. 
 
-Look at [button configuration](Button Configuration), if you would like to know how to connect one or more Device(s) to a Line. Also check out [SubscriptionId's](SubscriptionId).
+Look at [button configuration](Button-Configuration), if you would like to know how to connect one or more Device(s) to a Line. Also check out [SubscriptionId's](SubscriptionId).

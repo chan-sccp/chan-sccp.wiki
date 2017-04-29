@@ -23,4 +23,4 @@ To Report a Bug please go to [[Reporting Issues]] page and file a bug reports. P
 
 If you would like to ask a question or discuss some feature, then subscribe to our [mailing-list](https://lists.sourceforge.net/lists/listinfo/chan-sccp-b-discussion). The mailing-list is our primary communication channel.
 
-If you would like to see a new feature in one of the coming releases, then visit the [New Feautes](Reporting Issues).
+If you would like to see a new feature in one of the coming releases, then visit the [New Feautes](Reporting-Issues).

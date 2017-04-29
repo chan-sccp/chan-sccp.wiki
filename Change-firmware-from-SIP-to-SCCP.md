@@ -3,8 +3,8 @@ Updating the firmware on Cisco phones is simple. They just need a tftp server to
 Without an auto-provisioned tftp server address, the phone will only complete half the upgrade and come up with an error message of “protocol application invalid.” This just means that the phone could not complete the second half of the upgrade and needs the tftp ip address to be specified. Only problem is since there is no application running, there is no place to specify the address! Thank goodness for DHCP option 150 which does this for us when the phone grabs an IP address after loading the bootloader.
 
 More information about: 
-- [Setting up DHCP Server](setup dhcp service)
-- [Setting up TFTP Server](setup tftp service)
+- [Setting up DHCP Server](setup-dhcp-service)
+- [Setting up TFTP Server](setup-tftp-service)
 
 Changing the firmware on a cisco phone is model specific. We assume you have already downloaded the necessary firmware version. For model specific installation instructions below:
 

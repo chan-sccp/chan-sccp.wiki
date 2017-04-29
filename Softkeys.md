@@ -148,9 +148,9 @@ Using the Meetme Button makes it possible to set up a Simple Three Way Conferenc
 Pickup Softkey
 --------------
 Using the Pickup Button Makes it possible to Pickup a Parked Call from the Parking Lot This is equivalent to using the keys defined in features.conf under pickupexten
-More about [Pickup](Pickup and Gpickup)
+More about [Pickup](Pickup-and-Gpickup)
 
 Group Pickup Softkey
 --------------------
 Using the GroupPickup Button Makes it possible to Pickup a Ringing Line in defined in your PickupGroup This is equivalent to using the keys defined in features.conf under pickupexten
-More about [GPickup](Pickup and Gpickup)
+More about [GPickup](Pickup-and-Gpickup)

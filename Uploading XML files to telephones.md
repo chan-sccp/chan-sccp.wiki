@@ -16,7 +16,7 @@ The **T**rivial **F**ile **T**ransfer **P**rotocol is used by most phone models 
 * Enter TFTP-Server 1 address below and save again
 
 Upon restart, the phone will then try to pull its configuration file from the TFTP server address you entered before.
-Details for configuring TFTP services can be found on the page [setup tftpboot directory](setup tftpboot directory)
+Details for configuring TFTP services can be found on the page [setup tftpboot directory](setup-tftpboot-directory)
 
 HTTP
 ---
