@@ -9,8 +9,8 @@ Welcome to the wiki for the chan_sccp Project. On these pages, you can find the 
 * [[Features]]
 * [[Optional Features]]
 * Troubleshooting
-    * [Software](Troubleshooting Software)
-    * [Hardware](Troubleshooting Hardware)
+    * [Software](Troubleshooting-Software)
+    * [Hardware](Troubleshooting-Hardware)
 * GUI Frontend:
     * [FreePBX](FreePBX)
 * Other:
