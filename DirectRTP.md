@@ -16,12 +16,12 @@ nat = auto
 
 [SEP00LOCAL1]
 ...                                   ; deny/permit inherited from general section
-direcrtp = on
+directrtp = on
 nat = auto
 
 [SEP00LOCAL2]
 ...                                   ; deny/permit inherited from general section
-direcrtp = on
+directrtp = on
 nat = auto
 
 [SEP00REMOTE1]
@@ -37,7 +37,7 @@ nat = auto
 deny = 0.0.0.0/0.0.0.0                                      ; resets inheritance
 permit = 90.10.10.92/255.255.255.255
 permit = 192.168.2.0/255.255.255.0
-direcrtp = on
+directrtp = on
 nat = auto
 ~~~~
 
