@@ -16,6 +16,13 @@ yum upgrade
 yum install asterisk-devel
 ~~~~~
 
+> ***Why is this necessary, you might ask?***
+Both these rpm's have to be build at the exact same time. Not two seperate runs. That will not work. During compilation asterisk puts a RANDOM value in their binaries, and this RANDOM value has to be the same for all modules.
+> So the chan-sccp also has to copy this 'RANDOM' value from the asterisk-devel package, while compiling for the module to be allowed to load. Maybe this helps clarify things
+> If the RANDOM value does not match, asterisk will complain and fail when loading the chan-sccp module.
+
+
+
 Source Based Installation
 -------------------------
 The first step in the source install is downloading the source for the latest stable release or from SVN.
