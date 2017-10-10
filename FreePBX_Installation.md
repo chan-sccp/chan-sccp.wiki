@@ -66,8 +66,8 @@ make install
 ~~~~
 4. edit the /etc/asterisk/modules.conf file. Add: 
 ~~~~
-noload => chan_skinny.so
-load => chan_sccp.so
+noload = chan_skinny.so
+load = chan_sccp.so
 ~~~~
 5. build a sccp.conf config file (look in the conf/ directory for examples). For example you could use the freepbx examples by doing this:
 ~~~~
