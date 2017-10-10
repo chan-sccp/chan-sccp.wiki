@@ -12,6 +12,7 @@ Requirements
 To be able to compile a new module like chan-sccp against asterisk, we require that the asterisk header files are installed you your system. These header files can be found in a package called 'asterisk-devel' or 'asterisk-dev'. You need to your your platforms package manager to install these files. On Centos this would look like:
 ~~~~~
 yum update
+yum upgrade
 yum install asterisk-devel
 ~~~~~
 
