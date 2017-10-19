@@ -28,7 +28,7 @@ Referring to the entries in /etc/asterisk/extconfig.conf, not the actual table n
 DB Specific Setup
 -----------------
 
-###Postgresql
+### Postgresql
 (Also check ./conf/postgresql.sql)
 
 Edit /etc/asterisk/res_pgsql.conf
@@ -72,7 +72,7 @@ Edit /etc/asterisk/extconfig.conf so that it will contain these entries:
 
 Notice that sccpdevice is connected to the sccpdeviceconfig view, not the sccpdevice table. This view returns the aggregate of sccpdevice and buttonconfig. 
 
-###Mysql
+### Mysql
 Depending on your asterisk version you will have to edit 
 /etc/asterisk/res_config_mysql.conf(ast1.8+) or /etc/asterisk/res_mysql.conf(ast1.6):
 
@@ -90,30 +90,9 @@ Depending on your asterisk version you will have to edit
     dbuser = asterisk
     dbpass = asterisk_password
 
-
-####Mysql 4.x
-(Also check./conf/mysql-v4.sql)
-Read ./conf/mysql-v4.sql into your pre-created mysql 4.x database
-
-    mysql -p asterisk < ./conf/mysql-v4.sql
-
-Which will result in 3 tables:
-
-* sccpdevice
-* sccpline
-
-Edit /etc/asterisk/extconfig.conf so that it will contain these entries:
-
-    sccpdevice => mysql,asterisk,sccpdevice
-    sccpline => mysql,asterisk,sccpline
-
-(To upgrade from a previous database version checkout ./conf/database_updates)
-
-####Mysql 5.x
-(Also check ./conf/mysql-v5.sql)
 Read ./conf/mysql-v5.sql into your pre-created mysql 5.x database
 
-    mysql -p asterisk < ./conf/mysql-v5.sql
+    mysql -p asterisk < ./conf/mysql-v5_enum.sql
 
 Which will result in 3 tables:
 
@@ -134,9 +113,9 @@ Notice that sccpdevice is connected to the sccpdeviceconfig view, not the sccpde
 
 Important: if you change anything in the structure of the sccpdevice or buttonconfig table, that view needs to be updated by recreating it.
 
-(To upgrade from a previous database version checkout ./conf/database_updates)
+(To upgrade from a previous database version checkout ./conf/database_updates directory)
 
-###Sqlite
+### Sqlite
 (Also check ./conf/sqlite3.sql)
 
 Edit /etc/asterisk/res_config_sqlite3.conf
@@ -167,7 +146,7 @@ Edit /etc/asterisk/extconfig.conf so that it will contain these entries:
 
 Notice that sccpdevice is connected to the sccpdeviceconfig view, not the sccpdevice table. This view returns the aggregate of sccpdevice and buttonconfig. 
 
-###Checking Realtime
+### Checking Realtime
 You can check if realtime is setup correctly and working using the asterisk-cli command line with commands like:
 
     realtime load sccpdevice name SEP001122334455
