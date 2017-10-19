@@ -1,23 +1,5 @@
-MySQL < 4.0
+MySQL
 -----------
-
-Asterisk setup (Up till Asterisk 1.6)
-
-/etc/asterisk/res_mysql.conf or /etc/asterisk/res_config_mysql.conf:
-
-    [general]                                               ; use general in extconfig.conf and the database name
-    ;dbhost = 10.11.12.13
-    ;dbport = 3306
-    dbsock = /var/lib/mysql/mysql.sock                      ; Either use dbsock or dbhost/dbport combination. 
-                                                            ; dbsock is preferred when the database is on the local machine
-                                                            ; The location of mysql.sock may vary from system to system (please check)
-    [asterisk]
-    dbname = asterisk
-    dbuser = asterisk
-    dbpass = asterisk_password
-
-From Asterisk 1.8 and up
-
 /etc/asterisk/res_config_mysql.conf:
 
     [general]
@@ -26,28 +8,15 @@ From Asterisk 1.8 and up
     dbsock = /var/lib/mysql/mysql.sock                      ; Either use dbsock or dbhost/dbport combination. 
                                                             ; dbsock is preferred when the database is on the local machine
                                                             ; The location of mysql.sock may vary from system to system (please check)
-    requirements=warn                                       ; Needs to be specified since asterisk 1.8, cannot be left out
+    requirements = warn                                       ; Needs to be specified since asterisk 1.8, cannot be left out
     [asterisk]
     dbname = asterisk
     dbuser = asterisk
     dbpass = asterisk_password
 
-MySQL 4.0
----------
-
-Read [conf/mysql-v4.sql](mysql-v4.sql) into your mysql 4.0 database:
-
-mysql -p asterisk < [conf/mysql-v4.sql](mysql-v4.sql)
-
-*Note: To upgrade from a previous database version checkout trunk/conf/database_updates*
-
-MySQL 5.0
----------
-
-Starting with mysql version 5.0 you should use [conf/mysql-v5.sql](mysql-v5.sql) instead. 
-
 To load the sample database schema into the database do:
-mysql -p asterisk < [conf/mysql-v5.sql](mysql-v5.sql)
+
+    mysql -p asterisk < [conf/mysql-v5_enum.sql](mysql-v5_enum.sql)
 
 *Note: To upgrade from a previous database version checkout trunk/conf/database_updates*
 *Note: Buttondefinitions are now stored in a seperate table called 'buttonconfig'*
@@ -55,30 +24,30 @@ mysql -p asterisk < [conf/mysql-v5.sql](mysql-v5.sql)
 PostgreSQL
 ----------
 
-Asterisk setup
+/etc/asterisk/res_pgsql.conf:
 
     [general]
-    ;dbhost=10.11.12.13
-    ;dbport=5432
+    ;dbhost = 10.11.12.13
+    ;dbport = 5432
     dbsock = /tmp                                   ; Either use dbsock or dbhost/dbport combination. 
                                                     ; dbsock is preferred when the database is on the local machine
                                                     ; The location of postgresql socket may vary from system to system (please check)
-    requirements=warn                                       ; Needs to be specified since asterisk 1.8, cannot be left out
+    requirements = warn                                       ; Needs to be specified since asterisk 1.8, cannot be left out
     [asterisk]
-    dbname=asterisk
-    dbuser=asterisk
-    dbpass=password
+    dbname = asterisk
+    dbuser = asterisk
+    dbpass = password
 
 To load the sample database schema into the database do:
-postgresql asterisk < [conf/postgresql.sql](postgresql.sql)
+
+    postgresql asterisk < [conf/postgresql.sql](postgresql.sql)
 
 *Note: Buttondefinitions are now stored in a seperate table called 'buttonconfig'.*
 
 SQLite3 (Supported by asterisk >= 11)
 -------
 
-Asterisk setup
-
+/etc/asterisk/res_config_sqlite3.conf:
     [general]
     dbfile => /var/lib/asterisk/realtime.sqlite3
     debug = yes
@@ -86,21 +55,20 @@ Asterisk setup
     requirements = warn
 
 To load the sample database schema into the database do:
-sqlite3 /var/lib/asterisk/realtime.sqlite3 < [conf/sqlite3.sql](sqlite3.sql)
+
+    sqlite3 /var/lib/asterisk/realtime.sqlite3 < [conf/sqlite3.sql](sqlite3.sql)
 
 *Note: Buttondefinitions are now stored in a seperate table called 'buttonconfig'*
+
+Table Extensibility
+-------------
+The sql files used above contain a possible sample database that you can use. You are however free to add/remove fields that exist in sccp.conf.annotated. Any of them are potential candidates to be included in the sccpdevice and sccpline tables.
 
 Asterisk Configuration for Realtime
 ------------------------------------
 
 /etc/asterisk/extconfig.conf: 
-**for mysql v4:**
-
-    [settings]
-    sccpdevice => mysql,asterisk,sccpdevices
-    sccpline => mysql,asterisk,sccplines
-
-**for mysql v5:**
+**for mysql:**
 
     [settings]
     sccpdevice => mysql,asterisk,sccpdeviceconfig     ; note: using sccpdeviceconfig view instead of sccpdevice
@@ -133,7 +101,8 @@ Loading information into the tables
 Connect to your database (Please adapt to the database being used):
 
     insert into sccpdevices (type,description,tzoffset,mwilamp,mwioncall,pickupexten,pickupmodeanswer,privacy,name) values ("7975","My 1st Phone",0,"outofband","on","on","on","on","full","SEP010102030404");
-    insert into sccplines (id,pin,label,description,context,incominglimit,transfer,mailbox,vmnum,cid_name,cid_num,trnsfvm,secondary_dialtone_digits,secondary_dialtone_tone,musicclass,language,accountcode,audio_tos,audio_cos,video_tos,video_cos,echocancel,silencesuppression,callgroup,pickupgroup,amaflags,setvar,name) VALUES(121,212,"Line 121","Line 121",internal,2,on,121,88121,"My Name",121,89121,10,"0x22","default","en",121,"0xB8",6,"0x88",5,"on","off","1,3-5","3-5","","",121);
+
+    insert into sccplines (pin,label,description,context,incominglimit,transfer,mailbox,vmnum,cid_name,cid_num,trnsfvm,secondary_dialtone_digits,secondary_dialtone_tone,musicclass,language,accountcode,audio_tos,audio_cos,video_tos,video_cos,echocancel,silencesuppression,callgroup,pickupgroup,amaflags,setvar,name) VALUES("212", "Line 121", "Line 121", "internal", 2, "on", "121", "88121", "My Name", "121", "89121", "10", "0x22", "default", "en", 121, "0xB8", 6, "0x88", 5, "on", "off", "1,3-5", "3-5", "", "", "121");
 
     insert into buttonconfig (device,instance,type,name,options) VALUES("SEP010102030404",0,"line",121,'121-linelabel');  
     -- buttonconfig.device='SEP010102030404' points at sccpdevice.name='SEP010102030404'
@@ -144,8 +113,6 @@ Connect to your database (Please adapt to the database being used):
     insert into buttonconfig (device,instance,type,name,options) VALUES("SEP010102030404",1,"speeddial","friend","122,122@hints");
     insert into buttonconfig (device,instance,type,name,options) VALUES("SEP010102030404",2,"feature","dnd","busy");
     insert into buttonconfig (device,instance,type,name,options) VALUES("SEP010102030404",3,"feature","cfwdbusy","122");
-
-
 
 Using Realtime Database
 -----------------------
