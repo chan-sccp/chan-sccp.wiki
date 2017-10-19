@@ -16,7 +16,7 @@ MySQL
 
 To load the sample database schema into the database do:
 
-    mysql -p asterisk < [conf/mysql-v5_enum.sql](mysql-v5_enum.sql)
+mysql -p asterisk < [conf/mysql-v5_enum.sql](../../blob/develop/conf/mysql-v5_enum.sql)
 
 *Note: To upgrade from a previous database version checkout trunk/conf/database_updates*
 *Note: Buttondefinitions are now stored in a seperate table called 'buttonconfig'*
@@ -40,8 +40,9 @@ PostgreSQL
 
 To load the sample database schema into the database do:
 
-    postgresql asterisk < [conf/postgresql.sql](postgresql.sql)
+postgresql asterisk < [conf/postgresql.sql](../../blob/develop/conf/postgresql.sql)
 
+*Note: To upgrade from a previous database version checkout trunk/conf/database_updates*
 *Note: Buttondefinitions are now stored in a seperate table called 'buttonconfig'.*
 
 SQLite3 (Supported by asterisk >= 11)
@@ -56,7 +57,7 @@ SQLite3 (Supported by asterisk >= 11)
 
 To load the sample database schema into the database do:
 
-    sqlite3 /var/lib/asterisk/realtime.sqlite3 < [conf/sqlite3.sql](sqlite3.sql)
+ sqlite3 /var/lib/asterisk/realtime.sqlite3 < [conf/sqlite3.sql](../../blob/develop/conf/sqlite3.sql)
 
 *Note: Buttondefinitions are now stored in a seperate table called 'buttonconfig'*
 
