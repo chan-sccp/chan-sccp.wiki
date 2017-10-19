@@ -51,6 +51,7 @@ SQLite3 (Supported by asterisk >= 11)
 -------
 
 /etc/asterisk/res_config_sqlite3.conf:
+
     [general]
     dbfile => /var/lib/asterisk/realtime.sqlite3
     debug = yes
