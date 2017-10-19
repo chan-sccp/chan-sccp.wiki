@@ -29,7 +29,6 @@ DB Specific Setup
 -----------------
 
 ### Postgresql
-(Also check ./conf/postgresql.sql)
 
 Edit /etc/asterisk/res_pgsql.conf
 
@@ -40,16 +39,16 @@ Edit /etc/asterisk/res_pgsql.conf
     ;dbhost=10.11.12.13
     ;dbport=5432
     dbsock = /tmp 
-    requirements=warn ; Needs to be specified since asterisk 1.8, cannot be left out
+    requirements = warn ; Needs to be specified since asterisk 1.8, cannot be left out
     
     [asterisk]
-    dbname=asterisk
-    dbuser=asterisk
-    dbpass=password
+    dbname = asterisk
+    dbuser = asterisk
+    dbpass = password
 
 Read ./conf/postgresql.sql into your pre-created postgresql database
 
-    postgresql asterisk < conf/postgresql.sql
+psql asterisk < [conf/postgres.sql](../blob/develop/conf/postgres.sql)
 
 Which will result in 3 tables:
 
@@ -67,10 +66,11 @@ You will need to check and update the permissions to read / update tables if you
 
 Edit /etc/asterisk/extconfig.conf so that it will contain these entries:
 
-    sccpdevice => pgsql,asterisk,sccpdeviceconfig
+    ; [alias] => [driver],[dbsection],[dbtablename]
+    sccpdevice => pgsql,asterisk,sccpdeviceconfig               ; Please note use the '=>' instead of '='
     sccpline => pgsql,asterisk,sccpline
 
-Notice that sccpdevice is connected to the sccpdeviceconfig view, not the sccpdevice table. This view returns the aggregate of sccpdevice and buttonconfig. 
+Notice that sccpdevice is connected to the sccpdeviceconfig view, not the sccpdevice table. This view returns the aggregate of sccpdevice and buttonconfig.
 
 ### Mysql
 Depending on your asterisk version you will have to edit 
@@ -92,7 +92,7 @@ Depending on your asterisk version you will have to edit
 
 Read ./conf/mysql-v5.sql into your pre-created mysql 5.x database
 
-    mysql -p asterisk < ./conf/mysql-v5_enum.sql
+mysql -p asterisk < [conf/mysql-v5_enum.sql](../blob/develop/conf/mysql-v5_enum.sql)
 
 Which will result in 3 tables:
 
@@ -106,7 +106,8 @@ And and view called:
 
 Edit /etc/asterisk/extconfig.conf so that it will contain these entries:
 
-    sccpdevice => mysql,asterisk,sccpdeviceconfig
+    ; [alias] => [driver],[dbsection],[dbtablename]
+    sccpdevice => mysql,asterisk,sccpdeviceconfig                  ; Please note use the '=>' instead of '='
     sccpline => mysql,asterisk,sccpline
 
 Notice that sccpdevice is connected to the sccpdeviceconfig view, not the sccpdevice table. This view returns the aggregate of sccpdevice and buttonconfig. 
@@ -121,13 +122,12 @@ Important: if you change anything in the structure of the sccpdevice or buttonco
 Edit /etc/asterisk/res_config_sqlite3.conf
 
     [asterisk]
-    dbfile => /var/lib/asterisk/realtime.sqlite3
+    dbfile => /var/lib/asterisk/realtime.sqlite3                 ; Please note use the '=>' to indicate a path
     batch = 1000
 
 Read ./conf/sqlite3.sql into your sqlite 3.x database
 
-    cd /var/lib/asterisk/
-    sqlite3 realtime.sqlite3 < ./conf/sqlite3.sql
+sqlite3 /var/lib/asterisk/realtime.sqlite3 < [conf/sqlite3.sql](../blob/develop/conf/sqlite3.sql)
 
 If this database did not already exist, it will be created on the fly. This will result in 3 tables:
 
@@ -141,7 +141,8 @@ And and view called:
 
 Edit /etc/asterisk/extconfig.conf so that it will contain these entries:
 
-    sccpdevice => sqlite3,asterisk,sccpdeviceconfig
+    ; [alias] => [driver],[dbsection],[dbtablename]
+    sccpdevice => sqlite3,asterisk,sccpdeviceconfig             ; Please note use the '=>' instead of '='
     sccpline => sqlite3,asterisk,sccpline
 
 Notice that sccpdevice is connected to the sccpdeviceconfig view, not the sccpdevice table. This view returns the aggregate of sccpdevice and buttonconfig. 
