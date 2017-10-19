@@ -74,20 +74,29 @@ Asterisk Configuration for Realtime
 **for mysql:**
 
     [settings]
+    ; [alias] => [driver],[dbsection],[dbtablename]   ; note: we need to use '=>' instead of '='
     sccpdevice => mysql,asterisk,sccpdeviceconfig     ; note: using sccpdeviceconfig view instead of sccpdevice
     sccpline => mysql,asterisk,sccpline
 
 **for postgresql:**
 
     [settings]
+    ; [alias] => [driver],[dbsection],[dbtablename]   ; note: we need to use '=>' instead of '='
     sccpdevice => pgsql,asterisk,sccpdeviceconfig     ; note: using sccpdeviceconfig view instead of sccpdevice
     sccpline => pgsql,asterisk,sccplines
 
 **for sqlite3:**
 
     [settings]
-    sccpdevice => sqlite3,asterisk,sccpdeviceconfig     ; note: using sccpdeviceconfig view instead of sccpdevice
+    ; [alias] => [driver],[dbsection],[dbtablename]    ; note: we need to use '=>' instead of '='
+    sccpdevice => sqlite3,asterisk,sccpdeviceconfig    ; note: using sccpdeviceconfig view instead of sccpdevice
     sccpline => sqlite3,asterisk,sccplines
+
+Clarification:
+- The 'alias' above is what chan-sccp (sccp.conf) used to look up where to find the realtime table.
+- The 'driver' tells asterisk (extconfig) which driver should be used to access the database. This also determines which res_config_xxxx file is used.
+- The 'dbsection' refers to the section name withing the res_config_xxxx file.
+- The 'dbtablename' is the name within the database that should be associated with this alias.
 
 Chan-sccp-b Configuration for Realtime
 ------------------------------------
