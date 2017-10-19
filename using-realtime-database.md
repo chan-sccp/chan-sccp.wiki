@@ -40,7 +40,7 @@ PostgreSQL
 
 To load the sample database schema into the database do:
 
-postgresql asterisk < [conf/postgresql.sql](../../blob/develop/conf/postgresql.sql)
+postgresql asterisk < [conf/postgres.sql](../../blob/develop/conf/postgres.sql)
 
 *Note: To upgrade from a previous database version checkout trunk/conf/database_updates*
 *Note: Buttondefinitions are now stored in a seperate table called 'buttonconfig'.*
