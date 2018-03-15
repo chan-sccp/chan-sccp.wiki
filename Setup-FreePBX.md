@@ -1,3 +1,9 @@
+!! This page is here for historical reference !!
+
+**Please use [This FreepBX page](https://github.com/chan-sccp/chan-sccp/wiki/FreePBX) instead.**
+
+!! This page is here for historical reference !!
+
 Installation of FreePBX
 =======================
 
