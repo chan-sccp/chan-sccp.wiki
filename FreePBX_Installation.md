@@ -35,18 +35,10 @@ Get the tar file or Git files you need and place them in the source directory wi
 For most installations, the base directory for installation will be /usr/src. 
 Perform the actions below, which download the initial GIT source tree and copying it into the /usr/src directory.
 
-Latest Stable:
 ~~~~
 cd /usr/src
-git clone https://github.com/chan-sccp/chan-sccp chan-sccp_master
-cd chan-sccp_master
-~~~~
-
-or current development (mostly stable):
-~~~~
-cd /usr/src
-git clone -b develop https://github.com/chan-sccp/chan-sccp chan-sccp_develop
-cd chan-sccp_develop
+git clone https://github.com/chan-sccp/chan-sccp chan-sccp
+cd chan-sccp
 ~~~~
 
 Note: Once you have done the initial git clone, you can use 'git pull' later on, to get the latest updates/revisions.
