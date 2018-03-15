@@ -56,6 +56,9 @@ Installing Chan-SCCP on FreePBX derivative systems is quite simple.  The general
 make -j2
 make install
 ~~~~
+
+It you are running into and error/warning stating **_'astmoddir could not be found'_** then please check [this page](https://github.com/chan-sccp/chan-sccp/wiki/astmoddir-could-not-be-found), to resolve the issue.
+
 4. edit the /etc/asterisk/modules.conf file. Add: 
 ~~~~
 noload = chan_skinny.so
