@@ -36,6 +36,6 @@ astsbindir => /usr/sbin
 ```
 Do not copy and paste this, but manually replace the '=' with '=>' only for the directory entries. You don't want to copy/paste because the path names could be different.
 
-If you compile asterisk from source, you can copy the asterisk.conf file from /usr/src/asterisk-xxxxx/configs/samples/asterisk.conf to rectify the issue. If not, and you notice that some of the entries above are missing from your file, then please add them and check the paths.
+If you compiled asterisk from source, you can copy the asterisk.conf file from /usr/src/asterisk-xxxxx/configs/samples/asterisk.conf to rectify the issue. If not, and you notice that some of the entries above are missing from your file, then please add them and check the paths.
 
 After this rerun ./configure.
