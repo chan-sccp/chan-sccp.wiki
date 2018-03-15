@@ -79,12 +79,13 @@ Building and Installation
         > git pull
 
     * To get started with configure please run (run "./configure --help" to get a list of all the possible configure flags)
-    * Note: Some of the configure switches have changed during the latest development, please check before running configure (./configure --help)
-
-        > ./configure [....any configure flags you like, see below....]
-        > make            # or 'make -j2' to use 2 cpu's 
-        > make install
-        > make reload     # unload and load a previously installed chan-sccp module
+    * Note: Some of the configure switches have changed during the latest development, please check before running configure (./configure --help).
+      ```
+      ./configure [....any configure flags you like, see below....]
+      make            # or 'make -j2' to use 2 cpu's 
+      make install
+      make reload     # unload and load a previously installed chan-sccp module
+      ```
 
 For source code maintainers it is important to know that when you change something in one of the Makefile.am files or configure.ac you should run ./tools/bootstrap.sh before commiting to the repository. 
 
