@@ -1,7 +1,8 @@
 In the source, you will find a 'conf/' directory. In there, you will find a file called 'sccp.freepbx.conf'. Use this as a starting point. 
 - Copy this file using "cp sccp.freepbx.conf /etc/asterisk/sccp.conf". 
-- Change the lines with "context = sccp" in sccp.conf with "context = from-internal-xfer".  
+- Change the lines with "context = sccp" in sccp.conf to "context = from-internal" or  "context = from-internal-xfer". 
 - If you use "*65 - report your extension" from the phones, you will need to choose "context = from-internal".
+- You can set "vmnum = *97" to have the voicemail button on the phone dial the voicemail menu.
 
 In addition to changing the context in the sccp.conf file, you need to add the extensions you will be using FreePBX.  First, log into the adminstration page in FreePBX and go to the "extensions" page.
 
