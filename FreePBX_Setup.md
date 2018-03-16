@@ -1,3 +1,5 @@
+> _**Note: This page could do with a couple of screen shots !**_
+
 In the source, you will find a 'conf/' directory. In there, you will find a file called 'sccp.freepbx.conf'. Use this as a starting point. 
 - Copy this file using "cp sccp.freepbx.conf /etc/asterisk/sccp.conf". 
 - Change the lines with "context = sccp" in sccp.conf to "context = from-internal" or  "context = from-internal-xfer". 
