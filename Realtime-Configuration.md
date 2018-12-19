@@ -68,6 +68,8 @@ You will need to check and update the permissions to read / update tables if you
 Edit /etc/asterisk/extconfig.conf so that it will contain these entries:
 
     [settings]
+    ;
+    ;
     ; [alias] => [driver],[dbsection],[dbtablename]
     sccpdevice => pgsql,asterisk,sccpdeviceconfig               ; Please note use the '=>' instead of '='
     sccpline => pgsql,asterisk,sccpline
@@ -108,6 +110,9 @@ And and view called:
 
 Edit /etc/asterisk/extconfig.conf so that it will contain these entries:
 
+    [settings]
+    ;
+    ;
     ; [alias] => [driver],[dbsection],[dbtablename]
     sccpdevice => mysql,asterisk,sccpdeviceconfig                  ; Please note use the '=>' instead of '='
     sccpline => mysql,asterisk,sccpline
@@ -144,6 +149,8 @@ And and view called:
 Edit /etc/asterisk/extconfig.conf so that it will contain these entries:
 
     [settings]
+    ;
+    ;
     ; [alias] => [driver],[dbsection],[dbtablename]
     sccpdevice => sqlite3,asterisk,sccpdeviceconfig             ; Please note use the '=>' instead of '='
     sccpline => sqlite3,asterisk,sccpline
