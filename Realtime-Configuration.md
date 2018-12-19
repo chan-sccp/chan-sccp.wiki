@@ -20,6 +20,7 @@ Before following the information below, do check out the ./conf directory in the
 
 To use realtime entries the only thing you need in the sccp.conf \[general\] sections is:
 
+    [settings]
     devicetable=sccpdevice 
     linetable=sccpline     
 
@@ -66,6 +67,7 @@ You will need to check and update the permissions to read / update tables if you
 
 Edit /etc/asterisk/extconfig.conf so that it will contain these entries:
 
+    [settings]
     ; [alias] => [driver],[dbsection],[dbtablename]
     sccpdevice => pgsql,asterisk,sccpdeviceconfig               ; Please note use the '=>' instead of '='
     sccpline => pgsql,asterisk,sccpline
@@ -141,6 +143,7 @@ And and view called:
 
 Edit /etc/asterisk/extconfig.conf so that it will contain these entries:
 
+    [settings]
     ; [alias] => [driver],[dbsection],[dbtablename]
     sccpdevice => sqlite3,asterisk,sccpdeviceconfig             ; Please note use the '=>' instead of '='
     sccpline => sqlite3,asterisk,sccpline
@@ -151,6 +154,6 @@ Notice that sccpdevice is connected to the sccpdeviceconfig view, not the sccpde
 You can check if realtime is setup correctly and working using the asterisk-cli command line with commands like:
 
     realtime load sccpdevice name SEP001122334455
-    realtime load sccpline name 1234
+    realtime load sccpline id 1234
 
 If both of these queries reflect  the sccpdeviceconfig and sccpline views/tables from the database, then you a ready to check if an sccpdevice can register with the chan_sccp module.
