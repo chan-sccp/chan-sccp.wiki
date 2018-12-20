@@ -164,3 +164,5 @@ You can check if realtime is setup correctly and working using the asterisk-cli 
     realtime load sccpline id 1234
 
 If both of these queries reflect  the sccpdeviceconfig and sccpline views/tables from the database, then you a ready to check if an sccpdevice can register with the chan_sccp module.
+
+> **Please Note** : That only Registered devices and it's lines will show up in CLI commands like 'sccp show devices', 'sccp show lines' etc. So you will have to hookup a device to test your realtime configuration.
