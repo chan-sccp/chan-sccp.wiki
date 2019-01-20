@@ -44,33 +44,16 @@ Building and Installation
 > Note: When installing prebuild binaries please include debuginfo / symbol packages as well, which will allow debugging using gdb possible at a later stage.
 
 * Source Based:
-    * Using the Repository (preferred)
-        * Git Master (current stable repository):
-
+    * From our Git Repository (preferred)
             <pre>
-            git clone https://github.com/chan-sccp/chan-sccp chan-sccp_master
-            cd chan-sccp_master
-            git checkout master
+            git clone https://github.com/chan-sccp/chan-sccp chan-sccp
+            cd chan-sccp
             </pre>
-         * Or get a [master-tarball](https://github.com/chan-sccp/chan-sccp/archive/master.tar.gz) directly from the Repository
-        * Git Develop (current development repository):
-
+     * Updating to the latest revision:
             <pre>
-            git clone https://github.com/chan-sccp/chan-sccp chan-sccp_develop
-            cd chan-sccp_develop
-            git checkout develop
+            cd chan-sccp
+            git pull
             </pre>
-        * Or get a [develop-tarball directly](https://github.com/chan-sccp/chan-sccp/archive/master.tar.gz) from the Repository
-    * Releases
-        * Git:
-
-            <pre>
-            git clone https://github.com/chan-sccp/chan-sccp chan-sccp_release
-            cd chan-sccp_release
-            git branch -a               #show all the branch and pick one
-            git checkout vx.x
-            </pre>
-    * Pick a [Release Tarball](https://github.com/chan-sccp/chan-sccp/releases)
 
 * Compiling:
     * Extract the source tree to a clean directory.
@@ -96,8 +79,8 @@ flag                               | description
 ---------------------------------- | -------------------
 *--enable-devdoc*                  | enable developer documentation
 *--enable-doxygen-pdf*             | generate doxygen PDF documentation
-*--enable-optimization*           | no detection or tuning flags for cpu version
-*--disable-debug*                   | enable debug information
+*--enable-optimization*            | no detection or tuning flags for cpu version
+*--disable-debug*                  | enable debug information
 *--enable-refcount-debug*          | enable refcount debug
 *--enable-conference*              | enable conference
 *--enable-indications*             | enable debug indications
