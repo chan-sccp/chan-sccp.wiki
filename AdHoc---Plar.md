@@ -12,15 +12,22 @@ Will automatically dial 818 as soon as the Receiver is picked up or the new call
 
 Example of emergency phone in an elevator:
 ```
-[SEP000006901]
+[SEP00ABC0006901]
 type=device
 ...
 button=line,emergency
+setvar=elevator_no=1    ; this variable will be available in the dialplan, so we know which elevator car we are dealing with.
 
-[emergency]`
-type=line`
-cid_name=elevator_16
-cid_number=1116`
-adhocNumber=211          ; this is the extension that will be dialed when you go offhook. You can dial other extensions by entering the number (onhook) first and then go offhook.
+[SEP00ABC0006902]
+type=device
 ...
+button=line,emergency
+setvar=elevator_no=2    ; this variable will be available in the dialplan, so we know which elevator car we are dealing with.
+
+[emergency]
+type=line
+cid_name=elevator
+cid_number=61112
+...
+adhocNumber=211         ; this is the extension that will be dialed when you go offhook. You can dial other extensions by entering the number (onhook) first and then go offhook.
 ```
