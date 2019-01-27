@@ -29,7 +29,7 @@ type=line
 cid_name=elevator
 cid_number=61112
 ...
-adhocNumber=211        ; this is the extension that will be dialed when you go offhook. You can dial other extensions by entering the number (onhook) first and then go offhook.
+adhocNumber=211        ; this is the extension that will be dialed when you go offhook.
 ...
 setvar=emergencyline=yes
 setvar=priority=high
