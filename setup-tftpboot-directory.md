@@ -19,6 +19,7 @@ Examples:
 - 7960: [conf/tftp/SEP0000000000.cnf.xml_796x_template](../raw/master/conf/tftp/SEP0000000000.cnf.xml_796x_template)
 - 7970: [conf/tftp/SEP0000000000.cnf.xml_797x_template](../raw/master/conf/tftp/SEP0000000000.cnf.xml_797x_template)
 - XMLDefault.cnf.xml: [conf/tftp/XMLDefault.cnf.xml](../raw/master/conf/tftp/XMLDefault.cnf.xml)
+- See: [[Cisco phone configuration files SEPXXXXXXXXX.cnf.xml]]
 
 Tip:
 To reduce the amount of work when setting up new phone, instead of copying SEP...cnf.xml file, you can just create a small number of template files per type and softlink directly to them (reduce diskspace / work).
