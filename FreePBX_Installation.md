@@ -64,6 +64,10 @@ noload = chan_skinny.so
 load = chan_sccp.so
 ~~~~
 4b. (FreePBX >= 12) Via the FreePBX GUI navigate to Admin->Asterisk Modules, under Excluded Modules add chan_skinny.so and under Manually Loaded Modules add chan_sccp.so
+<br/>
+<a href="https://raw.githubusercontent.com/wiki/chan-sccp/chan-sccp/images/FreePBX-Excluded-Modules.PNG"><img src="https://raw.githubusercontent.com/wiki/chan-sccp/chan-sccp/images/FreePBX-Excluded-Modules.PNG" alt="FreePBX Excluded Modules" width="49%"/></a>
+<a href="https://raw.githubusercontent.com/wiki/chan-sccp/chan-sccp/images/FreePBX-Manually-Loaded-Modules.PNG"><img src="https://raw.githubusercontent.com/wiki/chan-sccp/chan-sccp/images/FreePBX-Manually-Loaded-Modules.PNG" alt="FreePBX Manually Loaded Modules" width="49%"/></a>
+<br/>
 
 5. build a sccp.conf config file (look in the conf/ directory for examples). For example you could use the freepbx examples by doing this:
 ~~~~
