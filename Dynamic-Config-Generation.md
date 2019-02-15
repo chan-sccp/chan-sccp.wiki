@@ -1,8 +1,8 @@
 I wrote this script simply so I didn't have to make config files for all our phones :)
 
-The files are available here
+The files are available [here](https://github.com/chan-sccp/chan-sccp/wiki/files/dynamicSEPconfig.tar.bz2)
 
-I use hooktftp available [here](https://github.com/tftp-go-team/hooktftp) as a go between TFTP and my web server, I've successfully used Apache2 and lighttpd on the web server side, the script will also take SEP<MAC> as a command line parameter for shell execution.
+I use hooktftp available [here](https://github.com/tftp-go-team/hooktftp) as a go between TFTP and my web server, I've successfully used Apache2 and lighttpd on the web server side, the script will also take SEP\<MAC> as a command line parameter for shell execution.
 
 First disable whatever your using for a TFTP server.
 
