@@ -22,14 +22,14 @@ One big caveat I didn't think of so I'll put it up here at the top.  If your PBX
 #!/usr/bin/php
 <?php
 declare(ticks=1);
+
 require('log4php/Logger.php');
 require("PAMI-1.72.phar");
+
 use PAMI\Client\Impl\ClientImpl as PamiClient;
 use PAMI\Message\Event\EventMessage;
-//use PAMI\Message\Event\UnknownEvent;
 use PAMI\Message\Action\ActionMessage;
 use PAMI\Listener\IEventListener;
-
 
 date_default_timezone_set('UTC');
 
@@ -56,17 +56,13 @@ $pamiClientOptions = array(
     'scheme' => 'tcp://',
     'port' => 5038,
     'username' => 'admin',
-    #'secret' => '<password>',
-    'secret' => 'secret',
+    'secret' => '<password>',
     'connect_timeout' => 10000,
     'read_timeout' => 10000
 );
 
 class SCCPShowDevicesEvent extends EventMessage
 {
-	/*public function getDeviceMac() {
-		$this->getKey['mac'];
-	}*/
 	public function getAddress() {
 		$this->getKey['address'];
 	}
@@ -133,20 +129,19 @@ try {
 
 	// Setup a event listener
 	$pamiClient->registerEventListener(function (EventMessage $event) {
-		// If it's a device entry push it to the buffer
-		var_dump($event);
-		
+		global $EventBuffer;
+		global $running;
+
+		// If it's a device entry push it to the buffer		
 		if ($event->getName() == "SCCPDeviceEntry") {
 			echo "SCCPDeviceEntry\n";
 			
-			global $EventBuffer;
 			array_push($EventBuffer, $event);
 		}
 
 		// If table end break out of the main loop
 		if ($event->getName() == "TableEnd") {
 			echo "SCCPDeviceEntry\n";
-			global $running;
 			$running = false;
 		}
 	});
