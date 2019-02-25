@@ -11,6 +11,17 @@ To make sure that the chan_sccp.so module can be loaded you have to make sure th
 
 Without this entry both modules will get loaded and you will receive an error message in the message log, stating that chan_sccp.so has failed to load.
 
+Also make sure you have these asterisk modules loaded:
+ - app_voicemail
+ - bridge_simple
+ - bridge_native_rtp
+ - bridge_softmix
+ - bridge_holding
+ - res_stasis
+ - res_stasis_device_state
+
+These are required for the chan_sccp to load correctly. This can be achieved by depending on `autoload=yes` or adding the required modules manually using a `load => xxxx.so`-entry.
+
 Pointers to write about
 --------
 
