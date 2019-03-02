@@ -1,6 +1,6 @@
 The installation of Chan-SCCP from source has been simplified to the point that the preferred method is always installation from source. Chan-SCCP Versions since 4.1 automatically take into account the various versions of Asterisk and install correctly based on that.
 
-> ***Note: Centos 5 / 6***
+> ***Note: Centos 5 / 6 Only***
 > 
 > - - - 
 > You have to update the compiler suite on your system before compiling chan-sccp-b. Gcc >= 4.4 is required. 
@@ -13,17 +13,18 @@ To be able to compile a new module like chan-sccp against asterisk, we require t
 ~~~~~
 yum update
 yum upgrade
-yum install asterisk-devel
+yum install git asterisk-devel
 ~~~~~
 or when running a specific asterisk version, like asterisk-13  (check with `rpm -qa | grep asterisk`)
 ~~~~~
 yum update
 yum upgrade
-yum install asterisk13-devel
+yum install git asterisk13-devel
 ~~~~~
 
 > ***Why is this necessary, you might ask?***
-Both these rpm's have to be build at the exact same time. Not two seperate runs. That will not work. During compilation asterisk puts a RANDOM value in their binaries, and this RANDOM value has to be the same for all modules.
+First, you need to install 'git' so that you can download the source from GitHub. You will need the -devel package to match the Asterisk RANDOM key value so that your compiled channel driver will be loadable. 
+Both these rpm's have to be build at the exact same time. Not two separate runs. That will not work. During compilation asterisk puts a RANDOM value in their binaries, and this RANDOM value has to be the same for all modules.
 > So the chan-sccp also has to copy this 'RANDOM' value from the asterisk-devel package, while compiling for the module to be allowed to load. Maybe this helps clarify things
 > If the RANDOM value does not match, asterisk will complain and fail when loading the chan-sccp module.
 > So do make sure that your asterisk??.rpm and asterisk??-devel.rpm are from the same repository and build. `rpm -qa |grep asterisk` should tell you which asterisk version is installed.
@@ -56,8 +57,9 @@ Installing Chan-SCCP on FreePBX derivative systems is quite simple.  The general
 make -j2
 make install
 ~~~~
-If you are running into and error/warning stating **_'astmoddir could not be found'_** then please check [this page](https://github.com/chan-sccp/chan-sccp/wiki/astmoddir-could-not-be-found), to resolve the issue.
+If you are running into an error/warning stating **_'astmoddir could not be found'_** then please check [this page](https://github.com/chan-sccp/chan-sccp/wiki/astmoddir-could-not-be-found), to resolve the issue.
 
+4. UPDATE YOUR SYSTEM MODULES.
 4a. (FreePBX <= 2.11) edit the /etc/asterisk/modules.conf file. Add: 
 ~~~~
 noload = chan_skinny.so
