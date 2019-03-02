@@ -1,4 +1,4 @@
-There is now a management page for SCCP phones. Check the FreePBX "contrib" directory. It is still "in Alpha" and may not be complete. but there is a page. The software updates both the configuration files and the real-time database.
+There is now a management page for SCCP phones. The SCCP Manager page is maintained at https://github.com/PhantomVl/sccp_manager and supports current versions of both Asterisk and FreePBX. The software updates both the configuration files and the real-time database.
 
 The sccp.conf file follows the standard Asterisk semantics, so you can split the sccp.conf file into "logical" pieces, but there is little pressure to do that at this time. The only advantage of dividing the files is to separate "device" configuration information from "line" configuration information.
 
@@ -137,7 +137,7 @@ For an empty line button, simply include "button=empty" for the button line.  No
 
 The entries "directrtp=" and "earlyrtp=" should be looked at if you run into problems with one-way audio.  Of course, there are a lot of other places that you need to inspect as well, but if you are only having RTP problems with your SCCP phones, these entries may be changed.
 
-The following options all pertain to the operation of the specific line, regardless of the device they will be used on.  This last piece, called "sccp_lines.conf" (in our three piece example) includes the operational line definition of the channel SCCP/510. Note that this file contains the defintions for the extensions in the."SCCP Setup" section above. 
+The following options all pertain to the operation of the specific line, regardless of the device they will be used on.  This last piece, called "sccp_lines.conf" (in our three piece example) includes the operational line definition of the channel SCCP/510. Note that this file contains the definitions for the extensions in the."SCCP Setup" section above. 
 
 <pre>
 [510]
@@ -167,7 +167,7 @@ silencesuppression=off
 The sccp.conf file (or fileset) also supports templating.  If you have several devices or lines that are almost identical, you can use the standard Asterisk templating syntax.
 
 <pre>
-[79xx](!)             ; this is a template defintion for the 79xx series phone.
+[79xx](!)             ; this is a template definition for the 79xx series phone.
 type=device
 keepalive=60
 tzoffset=+0
