@@ -53,7 +53,7 @@ Installing Chan-SCCP on FreePBX derivative systems is quite simple.  The general
 2. 'cd' into the source directory
 3. execute:
 ~~~~
-./configure --enable-conference        # check './configure --help' for more options
+./configure --enable-conference --enable-advanced-functions --enable-distributed-devicestate # check './configure --help' for more options
 make -j2
 make install
 ~~~~
