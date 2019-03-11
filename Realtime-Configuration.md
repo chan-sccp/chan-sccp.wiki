@@ -42,7 +42,7 @@ Edit /etc/asterisk/res_pgsql.conf
     dbsock = /tmp 
     requirements = warn ; Needs to be specified since asterisk 1.8, cannot be left out
     
-    [asterisk]
+    [myastdb]
     dbname = asterisk
     dbuser = asterisk
     dbpass = password
@@ -71,8 +71,8 @@ Edit /etc/asterisk/extconfig.conf so that it will contain these entries:
     ;
     ;
     ; [alias] => [driver],[dbsection],[dbtablename]
-    sccpdevice => pgsql,asterisk,sccpdeviceconfig               ; Please note use the '=>' instead of '='
-    sccpline => pgsql,asterisk,sccpline
+    sccpdevice => pgsql,myastdb,sccpdeviceconfig               ; Please note use the '=>' instead of '='
+    sccpline => pgsql,myastdb,sccpline
 
 Notice that sccpdevice is connected to the sccpdeviceconfig view, not the sccpdevice table. This view returns the aggregate of sccpdevice and buttonconfig.
 
@@ -89,7 +89,7 @@ Depending on your asterisk version you will have to edit
     ;dbport = 3306
     dbsock = /var/lib/mysql/mysql.sock 
     
-    [asterisk]
+    [myastdb]
     dbname = asterisk
     dbuser = asterisk
     dbpass = asterisk_password
@@ -114,8 +114,8 @@ Edit /etc/asterisk/extconfig.conf so that it will contain these entries:
     ;
     ;
     ; [alias] => [driver],[dbsection],[dbtablename]
-    sccpdevice => mysql,asterisk,sccpdeviceconfig                  ; Please note use the '=>' instead of '='
-    sccpline => mysql,asterisk,sccpline
+    sccpdevice => mysql,myastdb,sccpdeviceconfig                  ; Please note use the '=>' instead of '='
+    sccpline => mysql,myastdb,sccpline
 
 Notice that sccpdevice is connected to the sccpdeviceconfig view, not the sccpdevice table. This view returns the aggregate of sccpdevice and buttonconfig. 
 
@@ -128,7 +128,7 @@ Important: if you change anything in the structure of the sccpdevice or buttonco
 
 Edit /etc/asterisk/res_config_sqlite3.conf
 
-    [asterisk]
+    [myastdb]
     dbfile => /var/lib/asterisk/realtime.sqlite3                 ; Please note use the '=>' to indicate a path
     batch = 1000
 
@@ -152,8 +152,8 @@ Edit /etc/asterisk/extconfig.conf so that it will contain these entries:
     ;
     ;
     ; [alias] => [driver],[dbsection],[dbtablename]
-    sccpdevice => sqlite3,asterisk,sccpdeviceconfig             ; Please note use the '=>' instead of '='
-    sccpline => sqlite3,asterisk,sccpline
+    sccpdevice => sqlite3,myastdb,sccpdeviceconfig             ; Please note use the '=>' instead of '='
+    sccpline => sqlite3,myastdb,sccpline
 
 Notice that sccpdevice is connected to the sccpdeviceconfig view, not the sccpdevice table. This view returns the aggregate of sccpdevice and buttonconfig. 
 
