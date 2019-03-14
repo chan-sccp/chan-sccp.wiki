@@ -52,5 +52,5 @@ button = feature, "Record Calls", monitor
 button = feature, "parkslots", parkinglot, default
 </pre>
 
-Go to [[setup hints]], to find out more about hints and how they are used.
+Go to [[set-up-hints]], to find out more about hints and how they are used.
 Also visit [[Shared Lines]] and [[SubscriptionId]] to find out the more advanced options for line configuration.
