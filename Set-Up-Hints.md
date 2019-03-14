@@ -28,4 +28,4 @@ insert into buttonconfig (device,instance,type,name,options) VALUES("SEP00112233
 ```
 
 Note: In the SpeedDial button definition the hint is referred to using 'Extension@DialplanContext'. 
-Note: If you hints and device were to live the same context, you can simply use 'Extension' instead.
+Note: If your hints and device were to live the same context, you can simply use 'Extension' instead.
