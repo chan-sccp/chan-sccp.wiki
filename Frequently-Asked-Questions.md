@@ -3,6 +3,7 @@ Follow these links to find out more about these features:
 * [[Shared Lines]]
 * [[Dynamic Speeddials]]
 * [[Button Configuration]]
+* [[Set-Up-Hints]]
 * [[Softkeys]]
 * [[Module Reload]]
 * [[Dialplan]]
