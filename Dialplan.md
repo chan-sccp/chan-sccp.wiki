@@ -74,7 +74,7 @@ How to to use Hints
 
 `extension.conf`:
 
-    [hints]
+    [foobar]
          exten => 101,hint,SCCP/101
          exten => 102,hint,SCCP/102
          exten => 103,hint,SCCP/103
@@ -86,7 +86,7 @@ or
 
 `extension.ael` (in `AEL2` format):
 
-    context hints {
+    context foobar {
          hint(SCCP/101) _101 => NoOp(hint);
          hint(SCCP/102) _102 => NoOp(hint);
          hint(SCCP/103) _103 => NoOp(hint);
@@ -97,4 +97,6 @@ or
 
 Once these hints have been configured you can use them in a speedial entry in your `sccp.conf` like:
 
-    button = speeddial, "Secretaries", 200, 200@hints
+    button = speeddial, "Secretaries", 200, 200@foobar
+
+For more details checkout: [Set-Up-Hints](Set-Up-Hints)
