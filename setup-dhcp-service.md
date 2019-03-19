@@ -41,7 +41,7 @@ subnet 192.168.100.0 netmask 255.255.255.0 {
     option domain-name-servers 192.168.100.2;
     option routers 192.168.100.1;
     option cisco-tftp 192.168.100.2;
-    next-server 192.168.100.2;                     # this is the 66 option
+    next-server 192.168.100.2;                      # this is the 66 option
 }
 host phone1 {
     hardware ethernet 00:0c:ce:3a:88:ca;
