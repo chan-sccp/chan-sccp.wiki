@@ -26,7 +26,13 @@ Dhcpd example
 dhcpd.conf:
 
 <pre>
-option cisco-tftp code 150 = array of ip-address;    # the option code 150 has to be added manually, before it can be used below.
+# Option 66 is build in and pointed to using next-server
+# By using next-server it will be used for 
+# both tftp and http on port 6970
+
+# the option code 150 has to be added manually
+# before it can be used/referred to below.
+option cisco-tftp code 150 = array of ip-address;
 
 subnet 192.168.100.0 netmask 255.255.255.0 {
     range 192.168.100.128 192.168.100.200;
@@ -35,7 +41,7 @@ subnet 192.168.100.0 netmask 255.255.255.0 {
     option domain-name-servers 192.168.100.2;
     option routers 192.168.100.1;
     option cisco-tftp 192.168.100.2;
-    next-serverr 192.168.100.2;                     # this is the 66 option
+    next-server 192.168.100.2;                     # this is the 66 option
 }
 host phone1 {
     hardware ethernet 00:0c:ce:3a:88:ca;
