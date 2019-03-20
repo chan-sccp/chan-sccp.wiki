@@ -4,6 +4,7 @@
 * [[Monitor and Pickup Incoming Calls via Speeddial Using Custom Devstate]]
 * [[Sign In/Out of Queue using BLF. Monitor Queue using BLF, allow pickup]]
 * [[Multicast-Paging]]
+* [[Phonebook-Active-Status]
 
 ***SCCP Phones***
 
