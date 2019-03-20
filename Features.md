@@ -27,6 +27,7 @@ Feature                              | Description
 [[CLI Functions]]                    | Extensive list of CLI Functions to manage the module/devices/lines/channels
 [[AMI Functions]]                    | Extensive list of AMI Functions to control the module/devices/lines/channels
 [[Visual-Parking-Lot]]               | Feature button with attached Visual Representation for all the parked calls
+[[Active-Phonebook-Status-Feedback]] | Get active feedback from the phonebook about remote extensions
 
 Which Feature was introduced in what version
 ------------------
