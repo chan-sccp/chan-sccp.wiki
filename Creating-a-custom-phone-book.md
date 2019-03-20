@@ -72,3 +72,4 @@ That's all there is to it. At this point, you should do a [Basic Reset] or [Fact
 
 For more advanced users, you could also update your current company directory scripts to make them accessible by adding a view that creates <CiscoIpPhoneDirectory> structure.  Information about this will be added later under an [Creating an advanced custom phone book].
 
+Also check this out: [[Active-Phonebook-Status-Feedback]]
