@@ -16,3 +16,4 @@ exten => _XX.,hint,SCCP/${EXTEN}
 
 Now when you access the phonebook you will get something like:
 ![CallListStateUpdate](images/CallListStateUpdate.png)
+Notice how this remote party seems to be offhook (ie: doing something) at the moment.
