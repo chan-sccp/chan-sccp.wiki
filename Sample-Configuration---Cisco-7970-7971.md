@@ -40,36 +40,27 @@ This may be more than you need, but it works for me.
           <members>
             <member priority="0">
               <callManager>
-                <name>ASTERISK_SERVER_ADDRESS</name>
-                <description>DESCRIPTION</description>
+                <name>[ASTERISK_SERVER_NAME]</name>
+                <description>[DESCRIPTION]</description>
                 <ports>
                   <ethernetPhonePort>2000</ethernetPhonePort>
-                  <sipPort>5060</sipPort>
-                  <securedSipPort>5061</securedSipPort>
-                  <mgcpPorts>
-                    <listen>2427</listen>
-                    <keepAlive>2428</keepAlive>
-                  </mgcpPorts>
                 </ports>
-                <processNodeName>ASTERISK_SERVER_ADDRESS</processNodeName>
+                <processNodeName>[ASTERISK_FQDNNAME_OR_IPADDRESS]</processNodeName>
               </callManager>
             </member>
-            <member priority="1">
+            <!-- example of a fall back host, do not list the same server twice in this list-->
+            <!--
+            <member priority="1">  <!-- example of a fall back host, do not list the same device twice --
               <callManager>
-                <name>ASTERISK_SERVER_ADDRESS</name>
-                <description>DESCRIPTION</description>
+                <name>[ASTERISK_SERVER_NAME]</name>
+                <description>[DESCRIPTION]</description>
                 <ports>
                   <ethernetPhonePort>2000</ethernetPhonePort>
-                  <sipPort>5060</sipPort>
-                  <securedSipPort>5061</securedSipPort>
-                  <mgcpPorts>
-                    <listen>2427</listen>
-                    <keepAlive>2428</keepAlive>
-                  </mgcpPorts>
                 </ports>
-                <processNodeName>ASTERISK_SERVER_ADDRESS</processNodeName>
+                <processNodeName>[ASTERISK_FQDNNAME_OR_IPADDRESS]</processNodeName>
               </callManager>
             </member>
+            -->
           </members>
         </callManagerGroup>
         <srstInfo>
@@ -82,12 +73,6 @@ This may be more than you need, but it works for me.
           <port2>2000</port2>
           <ipAddr3/>
           <port3>2000</port3>
-          <sipIpAddr1/>
-          <sipPort1>5060</sipPort1>
-          <sipIpAddr2/>
-          <sipPort2>5060</sipPort2>
-          <sipIpAddr3/>
-          <sipPort3>5060</sipPort3>
           <isSecure>false</isSecure>
         </srstInfo>
         <connectionMonitorDuration>120</connectionMonitorDuration>
@@ -98,18 +83,26 @@ This may be more than you need, but it works for me.
         <backgroundImageAccess>true</backgroundImageAccess>
         <callLogBlfEnabled>2</callLogBlfEnabled>
       </commonProfile>
-      <loadInformation>SCCP70.9-4-2SR1-1S</loadInformation>
+      <!-- make sure you are supplying the right firmware on the server, or remark this entry out -->
+      <loadInformation>SCCP70.9-4-2SR1-1S</loadInformation>  
+      <versionStamp>1460386457-2ae84ad0-d6fc-4305-9f49-5eda6d2dec20</versionStamp>
       <vendorConfig>
         <disableSpeaker>false</disableSpeaker>
         <disableSpeakerAndHeadset>false</disableSpeakerAndHeadset>
+        <useEnblocDialing>1</useEnblocDialing>
+        <enableAudibleAlert>false</enableAudibleAlert>
+        <enableMuteFeature>true</enableMuteFeature>
+        <enableLldpSwPort>0</enableLldpSwPort>
+        <enableLldpPcPort>0</enableLldpPcPort>
+        <spanToPCPort>0</spanToPCPort>
+        <webAccess>0</webAccess>    <!-- enables http access to the phone-->
+        <sshAccess>1</sshAccess>    <!-- disables ssh access to the phone-->
+        <loggingDisplay>1</loggingDisplay>
         <forwardingDelay>1</forwardingDelay>
         <pcPort>0</pcPort>
         <garp>1</garp>
         <voiceVlanAccess>0</voiceVlanAccess>
         <autoSelectLineEnable>1</autoSelectLineEnable>
-        <webAccess>0</webAccess>
-        <spanToPCPort>1</spanToPCPort>
-        <loggingDisplay>1</loggingDisplay>
         <recordingTone>0</recordingTone>
         <recordingToneLocalVolume>100</recordingToneLocalVolume>
         <recordingToneRemoteVolume>50</recordingToneRemoteVolume>
@@ -128,57 +121,34 @@ This may be more than you need, but it works for me.
         <sendGain>0</sendGain>
         <handsetHeadsetMonitor>1</handsetHeadsetMonitor>
         <headsetRecording>0</headsetRecording>
-        <useEnblocDialing>1</useEnblocDialing>
-      </vendorConfig>
-      <commonConfig>
-        <ciscoCamera>1</ciscoCamera>
+        <RingLocale>0</RingLocale>
+
+        <!-- powerwise settings -->
         <displayOnTime>06:30</displayOnTime>
         <displayOnDuration>16:00</displayOnDuration>
         <displayIdleTimeout>0:05</displayIdleTimeout>
-        <enableMuteFeature>true</enableMuteFeature>
-        <g722CodecSupport>2</g722CodecSupport>
-        <hotspot>1</hotspot>
-        <spanToPCPort>0</spanToPCPort>
-        <screenLockDuringDisplayOnTime>false</screenLockDuringDisplayOnTime>
-        <webAccess>0</webAccess>
-        <sshAccess>1</sshAccess>
-        <RingLocale>0</RingLocale>
-        <appInstallFromUnknownSrc>1</appInstallFromUnknownSrc>
-        <ice/>
-        <instantMessaging/>
-        <desktopClient/>
-      </commonConfig>
-      <enterpriseConfig>
-        <ciscoCamera>1</ciscoCamera>
         <enablePowerSavePlus>1,2,3,4,5,6,7</enablePowerSavePlus>
-        <enableAudibleAlert>false</enableAudibleAlert>
         <allowEnergyWiseOverrides>true</allowEnergyWiseOverrides>
         <energyWiseDomain>cisco</energyWiseDomain>
         <energyWiseSecret>cisco</energyWiseSecret>
         <phoneOnTime>06:00</phoneOnTime>
         <phoneOffTime>22:00</phoneOffTime>
         <daysDisplayNotActive>null</daysDisplayNotActive>
-        <enableLldpSwPort>0</enableLldpSwPort>
-        <enableLldpPcPort>0</enableLldpPcPort>
+        <screenLockDuringDisplayOnTime>false</screenLockDuringDisplayOnTime>
+
+        <!--
         <userDefinedVPNProfile>false</userDefinedVPNProfile>
-        <webProtocol>0</webProtocol>
-        <webAccess>0</webAccess>
         <enableCiscoUcmAppClient>false</enableCiscoUcmAppClient>
-        <!-- <voicemailServerPri>172.16.1.210</voicemailServerPri>
-        <presenceServerPri>172.16.1.205</presenceServerPri> -->
         <presenceServerType>1</presenceServerType>
-        <ice>
-          <iceCapability>0</iceCapability>
-        </ice>
         <instantMessaging/>
         <desktopClient>
           <extendAndConnectCapability>0</extendAndConnectCapability>
           <displayContactPhotos>0</displayContactPhotos>
           <numberLookupsOnDirectory>0</numberLookupsOnDirectory>
         </desktopClient>
-        <g722CodecSupport>2</g722CodecSupport>
-      </enterpriseConfig>
-      <versionStamp>1460386457-2ae84ad0-d6fc-4305-9f49-5eda6d2dec20</versionStamp>
+        <appInstallFromUnknownSrc>1</appInstallFromUnknownSrc>
+        -->
+      </commonConfig>
       <userLocale>
         <name>English_United_States</name>
         <uid>1</uid>
