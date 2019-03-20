@@ -16,4 +16,4 @@ Here you will find links to useful hints and tips for setting up the Cisco SCCP 
 * [PTT - Push-to-Talk](https://github.com/chan-sccp/ptt)
 * [[Ringer-RingType-Alert_Info]]
 * [[registration, keepalive and srst]]
-* [[Active-Phonebook-Status-Feedback]]
+* [[Active Phonebook Status Feedback]]
