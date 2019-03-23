@@ -45,7 +45,7 @@ lang    | phonecodepage | cnf.xml winCharSet |image
 ------- | ------------- | ------------------ | ---------------------------------------
 latin1  | iso-8859-1    | iso-8859-1         | ![ISO8859-1](images/7960_latin1_cp.png)
 russian | cp1251        | cp1251             | ![CP1251](images/7960_russian_cp.png)
-<small>(people: we could use a couple more nice examples for example finish, hebrew, japanese)</small>
+colspan="3" <small>(people: we could use a couple more nice examples for example finish, hebrew, japanese)</small>
 
 Note: You need to make sure the phone's locale has been updated before
 making this change, for it to work, because a character set is required on
