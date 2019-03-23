@@ -8,7 +8,7 @@ right codepage, you need to set the phonecodepage parameters in sccp.conf.
 This can be done on a global level or on a per device level.
 
 Like so:
-```
+```ini
 [general]
 ...
 phonecodepage=CP1251
@@ -22,19 +22,16 @@ phonecodepage=CP1251			; setting the russian codepage
 ```
 
 SEP001BC01E4763.cnf.xml:
-```
+```xml
+...
   <userLocale>
-    <name>English_United_States</name>
+    <name>Russian_Russian_Federation</name>
     <uid>1</uid>
-    <langCode>en_US</langCode>
-    <version>9.4.0.1(3)</version>
-    <winCharSet>iso-8859-1</winCharSet>    <!-- this is the codepage used by this device -->
+    <langCode>ru_US</langCode>
+    <version>9.4.0.1</version>
+    <winCharSet>CP-1251</winCharSet>    <!-- this is the codepage used by this device -->
   </userLocale>
-  <networkLocaleInfo>
-    <name>United_States</name>
-    <uid>64</uid>
-    <version>9.4.0.1(3)</version>
-  </networkLocaleInfo>
+...
 ```
 
 The chan-sccp driver will use the libiconv package to convert the UTF-8
