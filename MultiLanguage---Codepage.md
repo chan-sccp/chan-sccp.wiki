@@ -41,7 +41,8 @@ Note: You need to make sure the phone's locale has been updated before
 making this change, for it to work, because a character set is required on
 the phone.
 
-**Realtime DB**
+### Realtime DB
+
 If you are using a database to provide the sccp config information, please
 make sure it's table collation and character set are in UTF-8 format. And
 that that `dbcharset` is set to `utf8` in the res_config_xxxx.conf you are
@@ -49,9 +50,8 @@ using.
 
 For example to switch character sets in Mysql you can do:
 ```
-ALTER TABLE tbl_name
-    DEFAULT CHARACTER SET utf8
-    COLLATE utf8_general_ci;
+ALTER TABLE sccpdevice DEFAULT CHARACTER SET utf8 COLLATE utf8_general_ci;
+ALTER TABLE sccpdevice ADD COLUMN `phonecodepage` varchar(50) DEFAULT NULL,
 ```
 And set res_config_mysql.conf:
 ```
