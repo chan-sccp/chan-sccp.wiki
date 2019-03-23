@@ -11,3 +11,4 @@ This section is meant to provide some helpful hints when troubleshooting a varie
 * [[Using the Aux port for Terminal Access (Console Port)]]
 * [[Troubleshooting 7912G Keeps Rebooting event after Successfull Registration]]
 * [[Unregister, ReRegistering, Keepalive issues]]
+* [multilanguage](MultiLanguage---Codepage) support for older phones
