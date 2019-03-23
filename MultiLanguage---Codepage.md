@@ -41,10 +41,10 @@ not required for the newer phones of course.).
 
 Results:
 
-lang    | codepage                 | image
-------- | ------------------------ | ---------------------------------------
-latin1  | phonecodepage=iso-8859-1 | ![ISO8859-1](images/7960_latin1_cp.png)
-russian | phonecodepage=cp1251     | ![CP1251](images/7960_russian_cp.png)
+lang    | phonecodepage | cnf.xml winCharSet |image
+------- | ------------- | ------------------ | ---------------------------------------
+latin1  | iso-8859-1    | iso-8859-1         | ![ISO8859-1](images/7960_latin1_cp.png)
+russian | cp1251        | cp1251             | ![CP1251](images/7960_russian_cp.png)
 
 
 Note: You need to make sure the phone's locale has been updated before
