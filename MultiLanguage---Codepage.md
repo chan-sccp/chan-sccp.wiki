@@ -1,7 +1,7 @@
 The older phones, like the 7940/60 cannot display UTF-8 characters. However
 when they switch locale's, they also switch codepage. For example for
-european languages the ISO8859-1 codepage is used, whereas in Russia the
-CP1251 codepage is needed.
+european languages the iso-8859-1 codepage is used, whereas in Russia the
+cp1251 codepage is needed.
 
 So to be able to portray the buttonnames and device descriptions in the
 right codepage, you need to set the phonecodepage parameters in sccp.conf.
@@ -11,13 +11,13 @@ Like so:
 ```ini
 [general]
 ...
-phonecodepage=CP1251
+phonecodepage=cp1251
 ...
 
 [SEP001BC01E4763]
 devicetype=7960
 ...
-phonecodepage=CP1251			; setting the russian codepage
+phonecodepage=cp1251			; setting the russian codepage
 ...
 ```
 
@@ -29,7 +29,7 @@ SEP001BC01E4763.cnf.xml:
     <uid>1</uid>
     <langCode>ru_US</langCode>
     <version>9.4.0.1</version>
-    <winCharSet>CP-1251</winCharSet>    <!-- this is the codepage used by this device -->
+    <winCharSet>cp1251</winCharSet>    <!-- this is the codepage used by this device -->
   </userLocale>
 ...
 ```
@@ -40,11 +40,11 @@ set before sending them to one of these older devices. (This conversion is
 not required for the newer phones of course.).
 
 Results:
-phonecodepage=ISO8859-1 showing of the accented characters
+phonecodepage=iso-8859-1 showing of the accented characters
 
 ![ISO8859-1](images/7960_latin1_cp.png)
 
-phonecodepage=CP1251 displaying russian
+phonecodepage=cp1251 displaying russian
 
 ![CP1251](images/7960_russian_cp.png)
 
@@ -56,8 +56,8 @@ the phone.
 
 ### Realtime DB
 
-If you are using a realtime database and need the pjhonecodepage setting per
-device, please make sure it's table collation and character set are in UTF-8
+If you are using a realtime database and need the `phonecodepage` column per
+device, then make sure the table collation and character set are in UTF-8
 format. And that that `dbcharset` is set to `utf8` in the res_config_xxxx.conf
 you are using.
 
