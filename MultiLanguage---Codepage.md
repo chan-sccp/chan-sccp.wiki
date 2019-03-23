@@ -48,7 +48,9 @@ phonecodepage=cp1251 displaying russian
 
 ![CP1251](images/7960_russian_cp.png)
 
+<!--
 ![CP1251](images/7940_russian_working.png)
+-->
 
 Note: You need to make sure the phone's locale has been updated before
 making this change, for it to work, because a character set is required on
