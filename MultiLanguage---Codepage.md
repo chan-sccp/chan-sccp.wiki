@@ -14,11 +14,27 @@ Like so:
 phonecodepage=CP1251
 ...
 
-[SEPxxxxxxxxx]
+[SEP001BC01E4763]
 devicetype=7960
 ...
 phonecodepage=CP1251			; setting the russian codepage
 ...
+```
+
+SEP001BC01E4763.cnf.xml:
+```
+  <userLocale>
+    <name>English_United_States</name>
+    <uid>1</uid>
+    <langCode>en_US</langCode>
+    <version>9.4.0.1(3)</version>
+    <winCharSet>iso-8859-1</winCharSet>    <!-- this is the codepage used by this device -->
+  </userLocale>
+  <networkLocaleInfo>
+    <name>United_States</name>
+    <uid>64</uid>
+    <version>9.4.0.1(3)</version>
+  </networkLocaleInfo>
 ```
 
 The chan-sccp driver will use the libiconv package to convert the UTF-8
