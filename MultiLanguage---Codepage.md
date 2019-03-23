@@ -35,7 +35,7 @@ phonecodepage=cp1251
 
 ![iso8859-1](images/7960_russian_cp.png)
 
-![iso8859-1](7940_russian_working.png)
+![iso8859-1](images/7940_russian_working.png)
 
 Note: You need to make sure the phone's locale has been updated before
 making this change, for it to work, because a character set is required on
