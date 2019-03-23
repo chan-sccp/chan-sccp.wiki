@@ -51,6 +51,12 @@ Note: You need to make sure the phone's locale has been updated before
 making this change, for it to work, because a character set is required on
 the phone.
 
+## Figure out your locale/codepage
+Go to your tftp/language directory and use the iconv command line tool to convert SCCP-dictionary.xml to something that is readable in your language (ie:It should match the content of SCCP-dictionary.utf-8.xml).
+
+To get a list of possible conversions: `iconv --list`
+To try out one of them: `iconv --from cp1251 --to utf8 SCCP-dictionary.xml
+
 ### Realtime DB
 
 If you are using a realtime database and need the `phonecodepage` column per
