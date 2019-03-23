@@ -43,10 +43,10 @@ the phone.
 
 ### Realtime DB
 
-If you are using a database to provide the sccp config information, please
-make sure it's table collation and character set are in UTF-8 format. And
-that that `dbcharset` is set to `utf8` in the res_config_xxxx.conf you are
-using.
+If you are using a realtime database and need the pjhonecodepage setting per
+device, please make sure it's table collation and character set are in UTF-8
+format. And that that `dbcharset` is set to `utf8` in the res_config_xxxx.conf
+you are using.
 
 For example to switch character sets in Mysql you can do:
 ```
