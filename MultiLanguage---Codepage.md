@@ -40,17 +40,12 @@ set before sending them to one of these older devices. (This conversion is
 not required for the newer phones of course.).
 
 Results:
-phonecodepage=iso-8859-1 showing of the accented characters
 
-![ISO8859-1](images/7960_latin1_cp.png)
+lang    | codepage                 | image
+------- | ------------------------ | ---------------------------------------
+latin1  | phonecodepage=iso-8859-1 | ![ISO8859-1](images/7960_latin1_cp.png)
+russian | phonecodepage=cp1251     | ![CP1251](images/7960_russian_cp.png)
 
-phonecodepage=cp1251 displaying russian
-
-![CP1251](images/7960_russian_cp.png)
-
-<!--
-![CP1251](images/7940_russian_working.png)
--->
 
 Note: You need to make sure the phone's locale has been updated before
 making this change, for it to work, because a character set is required on
