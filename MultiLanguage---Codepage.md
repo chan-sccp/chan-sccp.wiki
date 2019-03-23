@@ -28,10 +28,13 @@ not required for the newer phones of course.).
 
 Results:
 phonecodepage=iso8859-1
+
 ![iso8859-1](images/7960_latin1_cp.png)
 
 phonecodepage=cp1251
+
 ![iso8859-1](images/7960_russian_cp.png)
+
 ![iso8859-1](7940_russian_working.png)
 
 Note: You need to make sure the phone's locale has been updated before
