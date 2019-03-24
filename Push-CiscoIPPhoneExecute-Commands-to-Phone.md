@@ -69,7 +69,7 @@ Also note that the Cisco IP Phone webservice names and XML objects are case sens
   $data='<CiscoIPPhoneExecute><ExecuteItem Priority="0" URL="Dial:'.$number2dial.'"/></CiscoIPPhoneExecute>';
   $ipv4="192.168.0.129";
 
-  $response=cisco_voip_phone_xml_push($ipv4,$data)
+  $response=cisco_voip_phone_xml_push($ipv4,$data);
   return;
 
   // push xml-like packet to cisco voip phone...
