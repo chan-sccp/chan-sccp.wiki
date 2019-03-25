@@ -16,6 +16,7 @@
 * [[Taking a screenshot]]
 * [[Push CiscoIPPhoneExecute Commands to Phone]]
 * [[Setup phone authorization]]
+* [[Push-CiscoIPPhoneExecute-Commands-to-Phone]]
 
 ***Chan-sccp-b***
 
