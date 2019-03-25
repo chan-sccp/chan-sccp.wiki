@@ -6,7 +6,7 @@ The Cisco IP Phones have push and pull webservices, for our dialer example we ar
 
 Read more about "CiscoIPPhone XML Objects" at [this page](http://www.cisco.com/c/en/us/td/docs/voice_ip_comm/cuipph/all_models/xsi/5_1/english/programming/guide/ipphsv/ip5_1ch2.html)
 
-###The /CGI/Execute webservice
+### The /CGI/Execute webservice
 
 The webservice we are going to use is YOUR_PHONE_IP/CGI/Execute, and we use HTTP POST when sending the data. The content we are posting is the "CiscoIPPhoneExecute" XML Object:
 
@@ -50,7 +50,7 @@ Server: Allegro-Software-RomPager/4.34
 </CiscoIPPhoneResponse>
 ```
 
-###PHP code to use Cisco IP Phone webservice
+### PHP code to use Cisco IP Phone webservice
 
 Time to look at some code, below is a working example that will post dial command to a Cisco IP Phone. The username and password (uid/pwd) must be changed to match your system.
 
