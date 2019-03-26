@@ -18,8 +18,8 @@ exten => s,n,ExecIf($["${EXTENSION_STATE(${DEXTEN})}" = "UNAVAILABLE"]?Playback(
 exten => s,n,ExecIf($["${EXTENSION_STATE(${DEXTEN})}" = "UNAVAILABLE"]?Hangup())
 ````
 
-This example uses voice templates from VoiceMail vm-isonphone, etc. 
-You can also post your own answers in /var/lib/asterisk/sounds
+In this example you uses voice templates from VoiceMail vm-isonphone, etc.
+You can also put your persanal voice answers in /var/lib/asterisk/sounds
 
 It is important to remember for the extension to set the :
 * Call Waiting = ENABLE <br>
