@@ -10,5 +10,5 @@ FreePBX can be installed manually or as part of the pre-configured FreePBX Distr
 * [Tips and Tricks](FreePBX_Tips-and-Tricks)
 * [FreePBX Specifics](FreePBX_Specifics)
 * [Intercom HOW-TO](FreePBX_Intercom-HowTo)
-* [Update Compiler - Devtools on CentOS](Update-Compiler---Devtools-on-CentOS)
 * [Snippets](FreePBX_Snippets)
+* [Update Compiler - Devtools on CentOS](Update-Compiler---Devtools-on-CentOS 5.x)
