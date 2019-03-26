@@ -18,6 +18,9 @@
 * [[Setup phone authorization]]
 * [[Push-CiscoIPPhoneExecute-Commands-to-Phone]]
 
+***FreePBX***
+* [[FreePBX-Call-waiting]]
+
 ***Chan-sccp-b***
 
 * [[7910 Button Mapping (Hack)]]
