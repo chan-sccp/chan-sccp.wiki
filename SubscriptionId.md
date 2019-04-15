@@ -25,7 +25,7 @@ Would create a line connection for this device. In this case it would be connect
 Setting this callerid information overwrites the cid_num, cid_name pair assigned to the line when this particular shared-line member is called directly.
 
 ### Extra flags
-If you like you can add !silent as an auxiliary paramamter to make this line a silent shared line, which will not produce ringing sounds. For example:
+If you like you can add !silent as an auxiliary parameter to make this line a silent shared line, which will not produce ringing sounds. For example:
 
     button = line, 111@+2:7975,me,Shared!silent
 
