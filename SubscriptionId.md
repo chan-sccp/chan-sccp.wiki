@@ -12,13 +12,13 @@ When you know the subscriptionId of one of the members of a shared line, you can
 
 To circumvent the automatic assignment and statically allocate the subscriptionId you can extend the button statement, following this rule
 
-    button = line, [line]@[+/=][subscriptionId][:cidnum][#cidname], [label] [!aux/silent/default]
+    button = line, [line]@[+/=][subscriptionId][:cidname][#label] [!aux/silent/default]
 
 For example:
 
-    button = line, 111@+1:7960#DdG,Shared    # appending the cidnum and cidname, to the ones found on the line
-    button = line, 111@1:7960#DdG,Shared     # same as the line before (backward compatibily)
-    button = line, 111@=11:7960#DdG,Shared    # instead of appending to the cidnum/cidname, it replaced the line's cidnum and cidname with the new ones.
+    button = line, 111@+1:DdG#Shared    # appending the id and cidname, to the ones found on the line
+    button = line, 111@1:DdG#Shared     # same as the line before (backward compatibily)
+    button = line, 111@=11:DdG#Shared    # instead of appending to the id/cidname, it replaced the line's cidnum and cidname with the new ones.
 
 Would create a line connection for this device. In this case it would be connected to line 111 at subscriptionId 1, with a specific callerId '7960'. It would show up on the phone as 'Shared'. 
 
