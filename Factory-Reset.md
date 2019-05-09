@@ -13,19 +13,20 @@ ____________________________________
 Before you perform a factory reset, ensure that the following conditions are met:
 
 • The phone must be on a DHCP-enabled network.
-• A TFTP server is running and is accessible by the phone.
+• A TFTP server is running and is accessible by the phone and provides a compatible version of the firmware files.
+**Note:** In case of upgrading, please make sure the target firmware is included in the upgrade matric of your phone. This data is proper to your model, the version of the installed firmware, and the target version you want to install.
 
 
-You can perform a factory reset by following these steps:
+**You can perform a factory reset by following these steps:**
 
 1. Unplug the power cable from the phone and then plug it back in.
 2. During the phone's start-up process, press and hold the **#** key.
-If your phone has a color display and BLF:
+_If your phone has a color display and BLF:_
 3a. You will see line buttons blinking the ones after the others. You have one minute to do the step 4.
-If your phone's line buttons are not light capable:
+_If your phone's line buttons are not light capable:_
 3b. You will see a message on the screen such as *"Factory reset key sequence detected"*. Go to step 4.
 4. Release the **#** key and dial 1 2 3 4 5 6 7 8 9 * 0 # .
 
-Note: If you double a key press, just continue the process. If you press the keys out of sequence, the factory reset will not take place and you will need to restart this procedure.
+**Note:** If you double a key press, just continue the process. If you press the keys out of sequence, the factory reset will not take place and you will need to restart this procedure.
 
-Do not power down the phone until it completes the factory reset process and the main screen appears of the phone could become unusable
+Do not power down the phone until it completes the factory reset process and the main screen appears of the phone could become unusable.
