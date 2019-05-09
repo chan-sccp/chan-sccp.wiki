@@ -20,9 +20,12 @@ You can perform a factory reset by following these steps:
 
 1. Unplug the power cable from the phone and then plug it back in.
 2. During the phone's start-up process, press and hold the **#** key.
-3. You will see a message on the screen such as *"Factory reset key sequence detected"*.
+If your phone has a color display and BLF:
+3a. You will see line buttons blinking the ones after the others. You have one minute to do the step 4.
+If your phone's line buttons are not light capable:
+3b. You will see a message on the screen such as *"Factory reset key sequence detected"*. Go to step 4.
 4. Release the **#** key and dial 1 2 3 4 5 6 7 8 9 * 0 # .
 
-Note: If you press the keys out of sequence, the factory reset will not take place and you will need to restart this procedure.  
+Note: If you double a key press, just continue the process. If you press the keys out of sequence, the factory reset will not take place and you will need to restart this procedure.
 
-Do not power down the phone until it completes the factory reset process and the main screen appears.
+Do not power down the phone until it completes the factory reset process and the main screen appears of the phone could become unusable
