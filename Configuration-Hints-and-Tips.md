@@ -17,3 +17,5 @@ Here you will find links to useful hints and tips for setting up the Cisco SCCP 
 * [[Ringer-RingType-Alert_Info]]
 * [[registration, keepalive and srst]]
 * [[Active Phonebook Status Feedback]]
+* [multilanguage](MultiLanguage---Codepage) support for older phones
+* [[Push-CiscoIPPhoneExecute-Commands-to-Phone]]

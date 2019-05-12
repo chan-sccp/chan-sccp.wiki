@@ -35,6 +35,11 @@ inetd & in.tftpd
 
 xinetd & in.tftpd
 -----------------
+Install 
+* Centos
+
+    yum install tftp tftp-server* xinetd*
+
 /etc/xinetd.d/tftpd
 
     service tftp
@@ -49,6 +54,13 @@ xinetd & in.tftpd
         server_args     = /data/tftpboot
         FLAGS           = IPv6 IPv4
     }
+
+Firewall
+-----------------
+Centos 7:
+
+    firewall-cmd --zone=public --add-service=tftp --permanent
+    firewall-cmd --reload
 
 Read more about Provisioning / TFTP and XML files here:
 - [Provisioning via http(6970)](Uploading-XML-files-to-telephones#http)

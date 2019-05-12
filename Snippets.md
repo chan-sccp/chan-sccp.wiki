@@ -16,6 +16,10 @@
 * [[Taking a screenshot]]
 * [[Push CiscoIPPhoneExecute Commands to Phone]]
 * [[Setup phone authorization]]
+* [[Push-CiscoIPPhoneExecute-Commands-to-Phone]]
+
+***FreePBX***
+* [[FreePBX-Call-waiting]]
 
 ***Chan-sccp-b***
 

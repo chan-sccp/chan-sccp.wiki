@@ -30,3 +30,4 @@ Advanced Setup
 * [[Unregister, ReRegistering, Keepalive issues]]
 * [cluster setup](cluster-setup)
 * [vg224 / vg248 / Analog Gateways](vg224_vg248_chan-sccp-b)
+* [multilanguage](MultiLanguage---Codepage) support for older phones
