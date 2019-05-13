@@ -1,7 +1,7 @@
 # Abstract
-In some cases, you will have to enable debugging options. An unpredicted behaviour of your system, the submission of a new issue, etc.
+In some cases, you will have to enable debugging options. Maybe because to analyze a certain behavior of your system or for the submission of a new issue, etc.
 
-Chan-SCCP can become very talkative and the debug output can help you to point a configuration issue or a bug, in order to help you to resolve the problem, or, in case of submitting an issue, helping developer team to perfectly understand what's going on. Most of the time, a description of the problem is not enough and you will have to post a debug output.
+Chan-SCCP can become quite talkative and the debug output can help you pin-point a configuration issue or a bug, help you to resolve the problem, or, in case of submitting an issue, helping developer team to perfectly understand what's going on. Most of the time, a mere description of the problem is not enough and you will have to post some debug output.
 
 The debug can be configured to show only relevant information, it all depends of what is going on.
 
