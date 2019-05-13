@@ -1,0 +1,49 @@
+# Abstract
+In some cases, you will have to enable debugging options. An unpredicted behaviour of your system, the submission of a new issue, etc.
+
+Chan-SCCP can become very talkative and the debug output can help you to point a configuration issue or a bug, in order to help you to resolve the problem, or, in case of submitting an issue, helping developer team to perfectly understand what's going on. Most of the time, a description of the problem is not enough and you will have to post a debug output.
+
+The debug can be configured to show only relevant information, it all depends of what is going on.
+
+# Enabling Debug output
+Two ways allow you to enable debug:
+1. In your _/etc/asterisk/sccp.conf_ file, in the _general_ section, just add `debug= keyword1, keyword2, etc.`, where _keywordX_ is an accepted debug keyword.
+2. In the Asterisk CLI, by issuing the command `sccp debug keyword1, keyword2, etc.`, where _keywordX_ is an accepted debug keyword.
+
+# Debug keywords
+You can use one or more of the debug keywords below:
+
+keyword|description
+------ | -------
+all|all debug levels
+none|all debug levels
+core|core debug level
+hint|hint debug level
+rtp|rtp debug level
+device|device debug level
+line|line debug level
+action|action debug level
+channel|channel debug level
+cli|cli debug level
+config|config debug level
+feature|feature debug level
+feature_button|feature_button debug level
+softkey|softkey debug level
+indicate|indicate debug level
+pbx|pbx debug level
+socket|socket debug level
+mwi|mwi debug level
+event|event debug level
+conference|conference debug level
+buttontemplate|buttontemplate debug level
+speeddial|speeddial debug level
+codec|codec debug level
+realtime|realtime debug level
+callinfo|callinfo debug level
+refcount|refcount lock debug level
+message|message debug level
+parkinglot|parkinglot debug level
+newcode|newcode debug level
+threadpool|threadpool debug level
+filelinefunc|add line/file/function to debug output
+high|high debug level
