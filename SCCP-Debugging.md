@@ -11,7 +11,7 @@ Two ways allow you to enable debug:
 2. In the Asterisk CLI, by issuing the command `sccp debug keyword1, keyword2, etc.`, where _keywordX_ is an accepted debug keyword.
 
 # Debug keywords
-You can use one or more of the debug keywords below:
+You can use **one or more** of the debug keywords below:
 
 keyword|description
 ------ | -------
@@ -47,3 +47,38 @@ newcode|newcode debug level
 threadpool|threadpool debug level
 filelinefunc|add line/file/function to debug output
 high|high debug level
+
+# Use of the keywords
+First of all, please take in account that **no debugging output with "all" keyword will be considered**.
+
+Most of the time, you will have to use _core_ keyword. Then you will need to choose appropriate keywords in the context you are debugging your system.
+
+## For example:
+If you have trouble with sofkeys, buttons, speed dials and button templates, you will have to issue `sccp debug core, config, device, speeddial, softkey, feature, feature_button, button_template`.
+
+If you have trouble with the actions of the softkeys: `sccp debug core, softkey, action`.
+
+If you have trouble with hints: `sccp debug core, device, hint, line`.
+
+If you have trouble with dialplan and indications: `sccp debug core, channel, indicate`.
+
+Combinations are endless.
+
+# Debug number
+When you issue a debug command, a unique number will be returned. This number can also be used to enable debug with a predefined combination of keywords.
+
+## For example:
+If your default debugging mode is _none_, and you want to set it to _core, softkey, action_, you can type:
+
+`sccp debug core, softkey, action`
+
+The CLI will output:
+
+`SCCP new debug status: (0 -> 2081) core,action,softkey`
+
+You can use directly this number to enable debugging with this specific keyword combination.
+
+## For example:
+Issuing the command wil enable debugging the same options as above:
+
+`sccp debug 2081`
