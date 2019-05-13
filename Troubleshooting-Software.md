@@ -1,3 +1,7 @@
+*Q*. How to Debug chan-sccp
+---
+*A*. Have a look at [[SCCP-Debugging]] for a detailed description of how to use `sccp debug`.
+
 *Q*. Can't dial-in or dial-out of an SCCP Phone
 ----
 *A*. Check the context which has been set in the `sccp.conf` or realtime tables. Please make sure you have a corresponding context in your dialplan (`extensions.conf` / `extenstions.ael`). You can also change the `sccp.conf` context(s) to a context you already use in your dialplan (like default / from-internal-users).
