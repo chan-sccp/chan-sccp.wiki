@@ -20,6 +20,7 @@ Basic Setup
 Advanced Setup
 --------------
 
+* [[SCCP-Debugging]]
 * [IPv6 Configuration](IPv6-Configuration)
 * [Change firmware from SIP to SCCP](Change-firmware-from-SIP-to-SCCP)
 * [using templated sccp.conf file](using-templated-sccp.conf-file)
