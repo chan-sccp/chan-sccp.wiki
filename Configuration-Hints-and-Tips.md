@@ -7,6 +7,7 @@ Here you will find links to useful hints and tips for setting up the Cisco SCCP 
 * [[Setting up the phone buttons|Button-Configuration]]
 * [[7910 Button setup|7910-Button-Mapping-(Hack)]]
 * [[Taking a screenshot|Taking-a-screenshot]]
+* [[SCCP-Debugging]]
 * [[Setup phone authorization]]
 * [[Transfer Options|Transfer]]
 * [[Using a visual Parking Lot|Visual Parking Lot]]
