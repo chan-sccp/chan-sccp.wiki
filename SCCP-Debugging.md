@@ -1,11 +1,11 @@
-# Abstract
+## Abstract
 In some cases, you will have to enable debugging options. Maybe because to analyze a certain behavior of your system or for the submission of a new issue, etc.
 
 Chan-SCCP can become quite talkative and the debug output can help you pin-point a configuration issue or a bug, help you to resolve the problem, or, in case of submitting an issue, helping developer team to perfectly understand what's going on. Most of the time, a mere description of the problem is not enough and you will have to post some debug output.
 
 The debug can be configured to show the relevant information, depending on what is going on and what objective is.
 
-# Enabling Debug output
+## Enabling Debug output
 Two ways allow you to enable debug:
 1. In your _/etc/asterisk/sccp.conf_ file, in the _general_ section, just add `debug= keyword1, keyword2, etc.`, where _keywordX_ is an accepted debug keyword (see list below).
 
@@ -14,7 +14,7 @@ Two ways allow you to enable debug:
 
     _Hint: To reset the current debug values and set a number of new keywords, you can start with `sccp debug none` before setting `sccp debug keyword1, keyword2, etc` ._
 
-# Debug keywords
+## Debug keywords
 You can use **one or more** of the debug keywords below:
 
 keyword|description
@@ -52,21 +52,28 @@ threadpool|threadpool debug level
 filelinefunc|add line/file/function to debug output
 high|high debug level
 
-# Use of the keywords
+## Use of the keywords
 First of all, please take in account that using `sccp debug all` output on a github will be dismissed by the developers. If you are not sure about what debug level to set, please ask or guess, just dumping `all` in an issue is somewhat useless.
 
 Most of the time, you will have to use _core_ keyword. Then you will need to choose appropriate keywords in the context you are debugging your system.
 
-## For example:
-If you have trouble with sofkeys, buttons, speed dials and button templates, you will have to issue `sccp debug core, config, device, speeddial, softkey, feature, feature_button, button_template`.
+## Translating Issues to required debug levels:
 
-If you have trouble with the actions of the softkeys: `sccp debug core, softkey, action`.
+issue                                | debug level
+------------------------------------ | -------
+trouble with connecting devices      | `sccp debug core, device, realtime, session, high`
+trouble with calls                   | `sccp debug core, pbx, device, line channel`
+audio problems                       | `sccp debug core, pbx, channel, rtp, codec`
+analyzing config parsing             | `sccp debug core, config, high`
+trouble with sofkeys/buttons/speeddials | `sccp debug core, config, device, speeddial, softkey, feature, feature_button, button_template`
+hint issues                          | `sccp debug core, device, hint, line`
+dialplan and indications             | `sccp debug core, channel, indicate`
+I don't want any debug output        | `sccp debug none`
+developers like to see file/line/func information | just add `sccp debug filelinefunc`
 
-If you have trouble with hints: `sccp debug core, device, hint, line`.
+most should be somewhat self explanatory we hope/think... 
 
-If you have trouble with dialplan and indications: `sccp debug core, channel, indicate`.
-
-Combinations are endless. If you are submitting an issue, developer team may ask you for a certain debug level. Please issue the debug command they indicate. It will be needed in order to help you. Please remember developers are volunteers and working in their free time, the more complete and accurate your issue report is, the easier it is for them to be able to help you quickly. Help them, help you.
+The combinations are endless. If you are submitting an issue, developer team may ask you for a certain debug level. Please issue the debug command they indicate. It will be needed in order to help you. Please remember developers are volunteers and working in their free time, the more complete and accurate your issue report is, the easier it is for them to be able to help you quickly. Help them, help you.
 
 # Debug number (Inside info)
 When you issue a debug command, a unique number will be returned. This number can also be used to enable debug with a predefined combination of keywords.
