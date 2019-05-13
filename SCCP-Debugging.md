@@ -62,7 +62,7 @@ If you have trouble with hints: `sccp debug core, device, hint, line`.
 
 If you have trouble with dialplan and indications: `sccp debug core, channel, indicate`.
 
-Combinations are endless.
+Combinations are endless. If you are submitting an issue, developer team may ask you for a certain debug level. Please issue the debug command they indicate. It will be needed in order to help you. Please remember developers are volunteers and working in their free time, the more your issue report is complete and accurate, the more they will be able to help you quickly. Help them to help you.
 
 # Debug number
 When you issue a debug command, a unique number will be returned. This number can also be used to enable debug with a predefined combination of keywords.
