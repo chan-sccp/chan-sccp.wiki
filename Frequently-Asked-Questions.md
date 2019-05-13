@@ -15,6 +15,7 @@ Follow these links to find out more about these features:
 * [[Hotline]]
 * [[AdHoc - Plar]]
 * [[Compilation]]
+* [[SCCP-Debugging]]
 * [[Troubleshooting Software]]
 * [[Troubleshooting Hardware]]
 
