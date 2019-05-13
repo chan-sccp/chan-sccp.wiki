@@ -49,7 +49,7 @@ filelinefunc|add line/file/function to debug output
 high|high debug level
 
 # Use of the keywords
-First of all, please take in account that **no debugging output with "all" keyword will be considered**.
+First of all, please take in account that **no debugging output with _all_ keyword will be considered**.
 
 Most of the time, you will have to use _core_ keyword. Then you will need to choose appropriate keywords in the context you are debugging your system.
 
