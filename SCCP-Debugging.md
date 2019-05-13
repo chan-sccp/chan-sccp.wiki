@@ -85,6 +85,6 @@ Issuing the command wil enable debugging the same options as above:
 
 # Posting the log publicly on GitHub
 
-Please remember when you post debug output, there can be some private data in it (like usernames, phone numbers, etc). You can hide these informations using the text editor of you choice and replacing private data by '~~~~~'.
+Please remember when you post debug output, there can be some private data in it (like usernames, phone numbers, etc). You can hide these informations using the text editor of you choice and replacing private data by `~~~~~`.
 
 When posting logs, it can be also useful to post the debug level at first. Then, if it is not appropriate, the developer team will be able to ask you quickly to enable another debug level and editing your post with a new debug log.
