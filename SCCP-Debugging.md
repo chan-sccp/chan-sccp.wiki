@@ -53,7 +53,7 @@ filelinefunc|add line/file/function to debug output
 high|high debug level
 
 # Use of the keywords
-First of all, please take in account that **no debugging output with _all_ keyword will be considered**.
+First of all, please take in account that using `sccp debug all` output on a github will be dismissed by the developers. If you are not sure about what debug level to set, please ask or guess, just dumping `all` in an issue is somewhat useless.
 
 Most of the time, you will have to use _core_ keyword. Then you will need to choose appropriate keywords in the context you are debugging your system.
 
@@ -66,9 +66,9 @@ If you have trouble with hints: `sccp debug core, device, hint, line`.
 
 If you have trouble with dialplan and indications: `sccp debug core, channel, indicate`.
 
-Combinations are endless. If you are submitting an issue, developer team may ask you for a certain debug level. Please issue the debug command they indicate. It will be needed in order to help you. Please remember developers are volunteers and working in their free time, the more your issue report is complete and accurate, the more they will be able to help you quickly. Help them to help you.
+Combinations are endless. If you are submitting an issue, developer team may ask you for a certain debug level. Please issue the debug command they indicate. It will be needed in order to help you. Please remember developers are volunteers and working in their free time, the more complete and accurate your issue report is, the easier it is for them to be able to help you quickly. Help them, help you.
 
-# Debug number
+# Debug number (Inside info)
 When you issue a debug command, a unique number will be returned. This number can also be used to enable debug with a predefined combination of keywords.
 
 ## For example:
@@ -83,12 +83,10 @@ The CLI will output:
 You can use directly this number to enable debugging with this specific keyword combination.
 
 ## For example:
-Issuing the command wil enable debugging the same options as above:
-
-`sccp debug 2081`
+Issuing `sccp debug 2081` will enable debugging the same options as above:
 
 # Posting the log publicly on GitHub
 
-Please remember when you post debug output, there can be some private data in it (like usernames, phone numbers, etc). You can hide these informations using the text editor of you choice and replacing private data by `~~~~~`.
+Please remember when you post debug output, there can be some private data in it (like usernames, phone numbers, etc). You can hide this information using the text editor of you choice and replacing private data by `~~~~~`.
 
-When posting logs, it can be also useful to post the debug level at first. Then, if it is not appropriate, the developer team will be able to ask you quickly to enable another debug level and editing your post with a new debug log.
+_Hint: When posting logs, it can be also useful to post the debug level at first. Then, if it is not exactly correct, the developer team will be able to ask you quickly to enable another debug level and editing your post with a new debug log._
