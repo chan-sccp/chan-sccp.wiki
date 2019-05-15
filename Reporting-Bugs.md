@@ -4,7 +4,9 @@ Please do not address the developers directly when asking a general question/rai
 
 Please include asterisk version, chan-sccp-b version and revision (and OS/Distribution/etc if relevant), when starting a new mail thread / asking a question / raising an issue. Maybe repeat it in every mail you send to the mailing-list. If your mail client is intelligent enough, you could create a nice little footer for mails to the mailing-list.
 
-When reporting an issue/bug etc, include a specific description of the issue, the exact steps how to reproduce the issue. And also include a bit of logging to point out what might be happening. Only include the relevant portion of the debug logging and not just attach the log file that was in /var/log/asterisk when you ran into the problem. Have a look at [[SCCP-Debugging]] to see which one of the categories fits your issue or might be related. Note:If you just set "sccp debug all", don't expect me/us/anyone to sift through the result. At a later stage we might specify the actual debug parameters we would like to see, if necessary. (Don't include "all", "refcount" or "filelinefunc", only if asked specifically).
+When reporting an issue/bug etc, include a specific description of the issue, the exact steps how to reproduce the issue. And also include a bit of logging to point out what might be happening. Only include the relevant portion of the debug logging and not just attach the log file that was in /var/log/asterisk when you ran into the problem. Have a look at [[SCCP-Debugging]] to see which one of the categories fits your issue or might be related. 
+
+Note:If you just set "sccp debug all", don't expect me/us/anyone to sift through the result :-). At a later stage we might specify the actual debug parameters we would like to see, if necessary. (Don't include "all", "refcount" or "filelinefunc", only if asked specifically).
 
 When asking questions about config file issues, include an excerpt of the config file (No not the whole file with 1000 phones in it ;-) ).
 
