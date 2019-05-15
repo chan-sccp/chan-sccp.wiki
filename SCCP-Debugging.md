@@ -69,6 +69,7 @@ trouble with sofkeys/buttons/speeddials | `sccp debug core, config, device, spee
 hint issues                          | `sccp debug core, device, hint, line`
 dialplan and indications             | `sccp debug core, channel, indicate`
 I don't want any debug output        | `sccp debug none`
+Remove one/more debug categories     | `sccp debug no device hint line`
 developers like to see file/line/func information | just add `sccp debug filelinefunc`
 
 most should be somewhat self explanatory we hope/think... 
