@@ -39,7 +39,7 @@ Thats all there is to it, and now that the phone has a good universal applicatio
 
 7940/7960
 ---
-See [[Cisco 7940 & 7960 Series IP Telephone Troubleshooting]]
+See [Cisco 7940 & 7960 Series IP Telephone Troubleshooting](https://github.com/chan-sccp/chan-sccp/wiki/Cisco-7940-&-7960-Series-IP-Telephone-Troubleshooting)
 
 7941/7961
 ---
