@@ -148,7 +148,7 @@ This may be more than you need, but it works for me.
     </desktopClient>
     <appInstallFromUnknownSrc>1</appInstallFromUnknownSrc>
     -->
-  </commonConfig>
+  </vendorConfig>
   <userLocale>
     <name>English_United_States</name>
     <uid>1</uid>
