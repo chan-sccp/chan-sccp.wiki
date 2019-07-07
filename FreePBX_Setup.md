@@ -21,3 +21,6 @@ The entry marked "This device uses custom technology" should be filled in with "
 This extension number must match one of the numbers in the "line" definition section of the sccp.conf file.  Unlike SIP, there is no "secret" for this line nor is there a need for one.  Only an SCCP device can connect to this line definition, and the sccp.conf file has IP-based deny and allow rules to limit this to a single device and a single IP address (if required).
 
 Once there is an SCCP specific Extensions page, there may be other elements that need to be added to this section.
+
+> Note: when using the sccp_manager module, do not use the sccp_hardware.conf and sccp_extensions.conf at the same time. Doing so would sow confusion.
+
