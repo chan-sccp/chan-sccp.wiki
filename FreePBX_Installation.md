@@ -74,6 +74,7 @@ load = chan_sccp.so
 5. build a sccp.conf config file (look in the conf/ directory for examples). For example you could use the freepbx examples by doing this:
 ~~~~
 cp conf/sccp.conf.freepbx /etc/asterisk/sccp.conf
-cp conf/sccp_extensions.conf.freepbx /etc/asterisk/sccp_extensions.conf
-cp conf/sccp_hardware.conf.freepbx /etc/asterisk/sccp_hardware.conf
+
+mv /etc/asterisk/sccp_extensions.conf /etc/asterisk/sccp_extensions.conf.bak   ; sccp_manager uses realtimedb for line entries
+mv /etc/asterisk/sccp_hardware.conf /etc/asterisk/sccp_hardware.conf.bak       ; sccp_manager uses realtimedb for device entries
 ~~~~
