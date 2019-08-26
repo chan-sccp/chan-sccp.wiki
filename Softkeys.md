@@ -2,45 +2,52 @@ You can create several softkeyset in you config for use on different devices. Yo
 
 for example:
 
-<pre>
+```
 [SEP001122334455]
 devicetype=7960
 ...
 softkeyset = mysoftkeyset
 
 [SEP005544332211]
-devicetype=7960
+devicetype=6921
 ...
-softkeyset = differentbuttonset
+softkeyset = 6921softkeyset
 
 [mysoftkeyset]
-type=softkeyset
-onhook = redial,newcall,cfwdall,dnd
-connected = hold,endcall,park,select,cfwdall,cfwdbusy,idivert
-onhold = resume,newcall,endcall,transfer,confrn,select,dirtrfr,idivert
-ringin = answer,endcall,idivert
-offhook = redial,endcall,private,cfwdall,cfwdbusy,pickup,gpickup,meetme,barge
-conntrans = hold,endcall,transfer,confrn,park,select,dirtrfr,cfwdall,cfwdbusy
-digitsfoll = back,endcall
-connconf = hold,endcall,join
-ringout = endcall,transfer,cfwdall,idivert
-offhookfeat = redial,endcall
-onhint = pickup,barge
+type            = softkeyset
+;uriaction      = cfwdall,Key:Directories,http://127.0.0.1:8081/test,Key:KeyPad3
+;uriaction      = cfwdall,Dial:98031
+;uriaction      = dnd,Dial:*027#
+onhook          = redial,newcall,cfwdall,pickup,gpickup,dnd,private
+offhook         = redial,endcall,private,cfwdall,cfwdbusy,pickup,gpickup,meetme,barge,monitor
+offhookfeat     = redial,endcall
+onhint          = newcall,pickup,barge
+digitsfoll      = back,endcall,dial
+ringin          = answer,endcall,transvm,idivert,monitor
+ringout         = empty,endcall,transfer
+connected       = hold,endcall,park,transfer,vidmode,idivert,conf,conflist,park,monitor
+onhold          = resume,newcall,endcall,transfer,conflist,select,dirtrfr,idivert,meetme
+conntrans       = hold,endcall,transfer,conf,vidmode,park,select,dirtrfr,meetme,cfwdall,cfwdbusy,monitor
+connconf        = conflist,newcall,endcall,join,hold,monitor
+onstealable     = redial,newcall,cfwdall,pickup,gpickup,dnd,intrcpt
+holdconf        = resume,newcall,endcall,join,vidmode
 
-[differentbuttonset]
-type=softkeyset
-onhook = newcall,redial,cfwdall,dnd
-connected = endcall,hold,park,select,cfwdall,cfwdbusy,idivert
-onhold = newcall,resume,endcall,transfer,confrn,select,dirtrfr,idivert
-ringin = endcall,answer,idivert
-offhook = endcall,redial,private,cfwdall,cfwdbusy,pickup,gpickup,meetme,barge
-conntrans = endcall,hold,transfer,confrn,park,select,dirtrfr,cfwdall,cfwdbusy
-digitsfoll = endcall,back
-connconf = endcall,hold,join
-ringout = endcall,transfer,cfwdall,idivert
-offhookfeat = endcall,redial
-onhint = pickup,barge
-</pre>
+[6921softkeyset]
+type            = softkeyset
+onhook          = redial,newcall,cfwdall,dnd,pickup,gpickup,private
+offhook         = redial,endcall,cfwdall,dnd,pickup,gpickup,private,vidmode
+offhookfeat     = edial,endcall,vidmode
+digitsfoll      = back,endcall,dial
+ringout         = empty,endcall,transfer,vidmode
+connected       = hold,endcall,transfer,vidmode,idivert,conf,conflist,park,monitor
+conntrans       = empty,endcall,transfer,vidmode
+connconf        = hold,endcall,conf,conflist,join,vidmode
+onhold          = resume,newcall,endcall,idivert, vidmode
+ringin          = answer,idivert,vidmode
+onhint          = barge,newcall,redial,pickup,gpickup,vidmode
+onstealable     = redial,newcall,cfwdall,pickup,gpickup,dnd,intrcpt,vidmode
+holdconf        = resume,newcall,endcall,join,vidmode
+```
 
 The [mysoftkeyset] section about contains the state of the phone as the first part (before the equal sign) and the softbuttons shown during this state in the second part.
 
@@ -147,10 +154,18 @@ Using the Meetme Button makes it possible to set up a Simple Three Way Conferenc
 
 Pickup Softkey
 --------------
-Using the Pickup Button Makes it possible to Pickup a Parked Call from the Parking Lot This is equivalent to using the keys defined in features.conf under pickupexten
+Using the Pickup Button Makes it possible to Pickup a Parked Call from the Parking Lot This is equivalent to using the keys defined in features.conf under pickupexten.
+
 More about [Pickup](Pickup-and-Gpickup)
 
 Group Pickup Softkey
 --------------------
-Using the GroupPickup Button Makes it possible to Pickup a Ringing Line in defined in your PickupGroup This is equivalent to using the keys defined in features.conf under pickupexten
+Using the GroupPickup Button Makes it possible to Pickup a Ringing Line in defined in your PickupGroup This is equivalent to using the keys defined in features.conf under pickupexten.
+
 More about [GPickup](Pickup-and-Gpickup)
+
+VidMode Softkey
+--------------------
+Using the VidMode Button Makes it possible for you to start transmitting video once you are on a connected call to another phone supporting video.
+
+More about [[VIDEO]]
