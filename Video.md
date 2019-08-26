@@ -15,7 +15,11 @@ videomode=user
 ```
 videomode can either be 'off', 'auto'(default) or 'user'. In the 'user' case, the user will receive video when/if it is sent. But he/she will have to press the 'VidMode' softkey to start transmitting video. This is to prevent any uncomfortable situations when you only just wanted to answer the phone.
 
-Exception 8945
+You can also control this setting from the dialplan using:
+`Set(SCCP_VIDEO_MODE=user)`
+Before you continue you to the `Dial()` command.
+
+**Exception 8945**
 - On the 8945 phones you need to go to Settings->Preferences->CameraSettings and
   set 'Auto Transmit Video' to 'Off'.
 - The 'videomode=user' config setting is not supported on these devices
