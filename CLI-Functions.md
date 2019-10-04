@@ -1,7 +1,11 @@
 CLI Command                    | Description
 ------------------------------ | ---------------------------
+
+
 sccp add line                  | Add a line to a device.
 sccp answer                    | Remotely answer a call.
+sccp applyconfig               | Force device to reload it's cnf.xml
+sccp callforward               | Set CallForward on a line
 sccp call                      | Start a Call.
 sccp conference                | SCCP Conference Commands.
 sccp config generate           | SCCP generate config file.
@@ -9,6 +13,7 @@ sccp debug                     | Enable SCCP debugging.
 sccp dnd device                | Set DND on a device
 sccp message devices           | Send a message to all SCCP Devices.
 sccp message device            | Send a message to an SCCP Device.
+sccp microphone                | Control Microphone on/off on active call.
 sccp no debug                  | Disable SCCP debugging.
 sccp onhook                    | End a Call.
 sccp reload                    | SCCP module reload.
