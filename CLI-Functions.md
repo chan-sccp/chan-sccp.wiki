@@ -1,7 +1,5 @@
 CLI Command                    | Description
 ------------------------------ | ---------------------------
-
-
 sccp add line                  | Add a line to a device.
 sccp answer                    | Remotely answer a call.
 sccp applyconfig               | Force device to reload it's cnf.xml
@@ -41,6 +39,5 @@ sccp show sessions             | Show All SCCP Sessions.
 sccp show softkeyssets         | Show all mwi configured SoftKeySets
 sccp show version              | SCCP show version.
 sccp system message            | Set the SCCP system message.
-sccp test                      | Test message.
 sccp tokenack                  | Send Token Acknowledgement.
 sccp unregister                | Unregister an SCCP device
