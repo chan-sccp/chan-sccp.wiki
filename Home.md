@@ -9,6 +9,7 @@ Welcome to the wiki for the chan_sccp Project. On these pages, you can find the 
 * [[Features]]
 * [[Optional Features]]
 * Troubleshooting
+    * [[Deprecated - Obsoleted Parameters]]
     * [Software](Troubleshooting-Software)
     * [Hardware](Troubleshooting-Hardware)
 * GUI Frontend:
