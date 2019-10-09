@@ -6,6 +6,7 @@
 * [[Features]]
 * [[Optional Features]]
 * Troubleshooting
+    * [[Deprecated - Obsoleted Parameters]]
     * [Software](Troubleshooting-Software)
     * [Hardware](Troubleshooting-Hardware)
 * GUI Frontend:
