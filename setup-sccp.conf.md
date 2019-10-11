@@ -2,7 +2,7 @@ Setup chan-sccp-b
 =================
 
 sccp.conf options explained:
- * Read more about of the [[sccp.conf options]]
+ * Read more about each of the [[sccp.conf options]]
 
 Examples & Pointers:
  * check the sccp.conf.* in the [conf-directory](../blob/develop/conf/)
