@@ -30,7 +30,7 @@ Welcome to the wiki for the chan_sccp Project. On these pages, you can find the 
 
 Look [here](http://sourceforge.net/projects/chan-sccp-b/) for more information about the Chan_SCCP project. 
 
-And don't forget to Join our [Google+ Community](https://plus.google.com/communities/109678985623908034000) page. And you can monitor development via [OpenHub](https://www.openhub.net/p/chan-sccp-b) if you like.
+You can monitor development via [OpenHub](https://www.openhub.net/p/chan-sccp-b) if you like.
 
 Please do not directly contact any of the maintainers of this project for assistance; The project does provide a web site, mailing lists and this wiki.
 
