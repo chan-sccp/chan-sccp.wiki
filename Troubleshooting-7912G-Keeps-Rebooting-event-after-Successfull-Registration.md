@@ -110,6 +110,7 @@ SIPRegInterval:60
  
 ConnectMode:0x00000010
 ~~~
+[More details](https://www.cisco.com/en/US/docs/voice_ip_comm/cuipph/7905g_7912g/3_3/english/administration/guide/7900alt7.html#wp1010430)
 
 NOTE that the first reginterval is 60, the second (the one for callmanager) is commented, and the "ConnectMode" has the bit #18 set to zero.
 
@@ -118,12 +119,12 @@ Both the "SIPRegInterval" and "SIPRegInterval2" set to 60, cause a delay (more t
 
 This also explains why, when having these values set at 60 and configuring chan-sccp-b sccp.conf:keepalive set to 30, I have would partially work, having less reboots (significatively less, but not totally absent). So we were on our way to finding the solution, but not there yet :-).
 
-Currently My working config is:
+Currently working config is:
 
 ~~~
 #SIPRegInterval:60
 #SIPRegInterval2:60
-ConnectMode:0x00040010
+ConnectMode:0x00040010 (or better 0x80040010 according to @stoyanmarinov, See Notes below)
 ~~~
 
 That solves the issue.
