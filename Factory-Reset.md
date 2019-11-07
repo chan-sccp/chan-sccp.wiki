@@ -15,7 +15,7 @@ Before you perform a factory reset, ensure that the following conditions are met
 * The phone must be on a DHCP-enabled network.
 * A TFTP server is running and is accessible by the phone and provides a compatible version of the firmware files.
 
-**Note:** In case of upgrading, please make sure the target firmware is included in the upgrade matric of your phone. This data is proper to your model, the version of the installed firmware, and the target version you want to install.
+**Note:** In case of upgrading, please make sure the target firmware is included in the upgrade matrix for your specific phone model. This implies the correct model, the version of the installed firmware, and the target version you want to install.
 
 
 **You can perform a factory reset by following these steps:**
