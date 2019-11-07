@@ -17,6 +17,8 @@ Before you perform a factory reset, ensure that the following conditions are met
 
 **Note:** In case of upgrading, please make sure the target firmware is included in the upgrade matrix for your specific phone model. This implies the correct model, the version of the installed firmware, and the target version you want to install.
 
+**Warning: _Performing a factory reset without having a working DHCP/TFTP combination and loaded with the right firmware files will brick the phone until the moment where you have all this in place. Checking if everything works before performing the reset is crucial. Debugging after the reset is much more difficult._**
+
 
 **You can perform a factory reset by following these steps:**
 
