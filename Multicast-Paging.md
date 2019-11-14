@@ -2,26 +2,13 @@ I think this is supported by everything newer then and including the 7910+SW, YM
 
 The main script requires [PAMI](http://marcelog.github.io/PAMI/) as it retrieves the IP addresses of the phones from the Asterisk server via AMI.  When called it will retrieve the IP's of all the phones currently registered, checks if their on the phone then sends them a XML message to start listening to multicast RTP.  
 
-You can improve the speed for large page groups by using push2phone.php.  Replace
-
-    echo $pusher->push2phone($ip)
-
-with
-
-    exec("php push2phone.php {$ip} \"{$uri}\" {$uid} {$pwd} > /dev/null &")
-
-This will shell off a php process and background it, moving on to the next phone while the new process waits for a responce.  Paging a dozen sets on a dual core PC with 4gb of RAM only takes 0.2s.
-
 One big caveat I didn't think of so I'll put it up here at the top.  If your PBX is multi-homed make sure you add routing for multicast to go out the interface your phones are connected to, eg.
 
     route add -net 239.0.0.0/8 dev eth0.2
 ****
 
-####paging.php####
+### Paging.cfg
 
-_Note: Using https://github.com/chan-sccp/PAMI for the PAMI dependency_
-
-Paging.cfg
 ~~~~~~
 <?php
     $options = array(
@@ -46,7 +33,10 @@ Paging.cfg
     );
 ?>
 ~~~~~~
-Paging.php
+
+### Paging.php
+
+_Note: Using https://github.com/chan-sccp/PAMI for the PAMI dependency_
 ~~~~~~
 #!/usr/bin/php -q
 <?php
@@ -201,8 +191,18 @@ exit(0);
 
 _Note: Using https://github.com/chan-sccp/PAMI for the PAMI dependency_
 
-####push2phone.php####
+### Large Page Groups
+You can improve the speed for large page groups by using push2phone.php.  Replace
 
+    echo $pusher->push2phone($ip)
+
+with
+
+    exec("php push2phone.php {$ip} \"{$uri}\" {$uid} {$pwd} > /dev/null &")
+
+This will shell off a php process and background it, moving on to the next phone while the new process waits for a responce.  Paging a dozen sets on a dual core PC with 4gb of RAM only takes 0.2s.
+
+push2phone.php
 ~~~~~~
 #!/usr/bin/php
 <?php
@@ -244,12 +244,13 @@ function push2phone($ip, $uri, $uid, $pwd)
 ?>
 ~~~~~~
 
-I've placed my scripts in /var/lib/asterisk/scripts but you can put them wherever :)  
+### Script Execution
+I've placed my scripts in /var/lib/asterisk/scripts but you can put them wherever you want:)  
 
 I've found on my systems that you need to be root to push the XML commands to the phones.  I've edited the /etc/sudoers file, adding the line
 
 ~~~~~~
-asterisk ALL = NOPASSWD: /path/to/paging.php
+asterisk ALL = NOPASSWD: /path/to/Paging.php
 ~~~~~~
 
 You can then call the script through sudo in your dial plan.  I'm sure there's better way to do it but here's a simple dial plan example that also uses the console channel for overhead paging.
