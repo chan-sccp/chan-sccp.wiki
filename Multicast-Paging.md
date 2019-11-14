@@ -16,6 +16,8 @@ One big caveat I didn't think of so I'll put it up here at the top.  If your PBX
 
     route add -net 239.0.0.0/8 dev eth0.2
 ****
+
+Note: Using https://github.com/chan-sccp/PAMI for the PAMI dependency:
 ####paging.php####
 
 ~~~~~~
@@ -23,13 +25,18 @@ One big caveat I didn't think of so I'll put it up here at the top.  If your PBX
 <?php
 declare(ticks=1);
 
-require('log4php/Logger.php');
-require("PAMI-1.72.phar");
+require(implode(DIRECTORY_SEPARATOR, array(
+    __DIR__,
+    'vendor',
+    'autoload.php'
+)));
 
 use PAMI\Client\Impl\ClientImpl as PamiClient;
 use PAMI\Message\Event\EventMessage;
 use PAMI\Message\Action\ActionMessage;
 use PAMI\Listener\IEventListener;
+use PAMI\Message\Event\SCCPShowDevicesEvent;
+use PAMI\Message\Action\SCCPShowDevicesAction;
 
 date_default_timezone_set('UTC');
 
@@ -56,25 +63,10 @@ $pamiClientOptions = array(
     'scheme' => 'tcp://',
     'port' => 5038,
     'username' => 'admin',
-    'secret' => '<password>',
+    'secret' => 'secret',
     'connect_timeout' => 10000,
     'read_timeout' => 10000
 );
-
-class SCCPShowDevicesEvent extends EventMessage
-{
-	public function getAddress() {
-		$this->getKey['address'];
-	}
-}
-
-class SCCPShowDevicesAction extends ActionMessage
-{
-	public function __construct()
-	{
-		parent::__construct('SCCPShowDevices');
-	}
-}
 
 class Pusher
 {
@@ -166,7 +158,7 @@ try {
 			$devicename = $event->getKey('mac');
 			$connection = $event->getKey('address');
 			/* check if we set a device_array, and only push to those devices */
-			if ($connection != "--" && $event->getKey('act') == "No") && (count($device_array) == 0 || in_array($devicename, $device_array))) {
+			if ($connection != "--" && $event->getKey('act') == "No" && (count($device_array) == 0 || in_array($devicename, $device_array))) {
 				// split the connection into ip/port parts
 				$ip = substr($connection, 0, strrpos($connection, ":", 1));
 				$port = substr(strrchr($connection, ":"), 1);
@@ -188,9 +180,7 @@ try {
 	print "Exception: " . $e->getMessage();
 }
 exit(0);
-
 ?>
-
 ~~~~~~
 
 ####push2phone.php####
