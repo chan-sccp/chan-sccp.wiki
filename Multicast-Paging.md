@@ -17,8 +17,9 @@ One big caveat I didn't think of so I'll put it up here at the top.  If your PBX
     route add -net 239.0.0.0/8 dev eth0.2
 ****
 
-Note: Using https://github.com/chan-sccp/PAMI for the PAMI dependency:
 ####paging.php####
+
+_Note: Using https://github.com/chan-sccp/PAMI for the PAMI dependency_
 
 ~~~~~~
 #!/usr/bin/php
@@ -182,6 +183,7 @@ try {
 exit(0);
 ?>
 ~~~~~~
+_Note: Using https://github.com/chan-sccp/PAMI for the PAMI dependency_
 
 ####push2phone.php####
 
