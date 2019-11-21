@@ -258,8 +258,8 @@ You can then call the script through sudo in your dial plan.  I'm sure there's b
 ~~~~~~
 [multicast-paging]
 exten => 400,1,Answer()
-exten => 400,n,System(sudo /var/lib/asterisk/scripts/paging.php start)
+exten => 400,n,System(sudo /var/lib/asterisk/scripts/paging.php start SEPxxxxx,SEPyyyyy,SEPzzzzzz)
 exten => 400,n,NoOp(${SYSTEMSTATUS})
 exten => 400,n,Page(console/dsp&MulticastRTP/basic/239.0.0.1:21000)
-exten => h,1,System(sudo /var/lib/asterisk/scripts/paging.php)
+exten => h,1,System(sudo /var/lib/asterisk/scripts/paging.php stop SEPxxxxx,SEPyyyyy,SEPzzzzzz)
 ~~~~~~
