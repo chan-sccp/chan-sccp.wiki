@@ -21,6 +21,10 @@ yum update
 yum upgrade
 yum install git asterisk13-devel
 ~~~~~
+or asterisk-16:
+~~~~~
+yum install git asterisk16-devel
+~~~~~
 
 > ***Why is this necessary, you might ask?***
 First, you need to install 'git' so that you can download the source from GitHub. You will need the -devel package to match the Asterisk RANDOM key value so that your compiled channel driver will be loadable. 
