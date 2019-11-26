@@ -72,7 +72,7 @@ load = chan_sccp.so
 
 * 4b. (**FreePBX 15**). Pay attention! This is relevant until core module version at least 15.0.9.47 will be available in FreePBX stable.  
 This is **FreePBX version 15 only** related bug, that prevent you from changing settings in "Asterisk Modules" (step 4c). So you simply can't exclude chan_skinny.so (or any other module).
-To fix this FreePBX **core module version 15.0.9.47** [was released.](https://issues.freepbx.org/browse/FREEPBX-20599?focusedCommentId=167779&page=com.atlassian.jira.plugin.system.issuetabpanels%3Acomment-tabpanel#comment-167779). Until **core module** version in stable FreePBX repository is less than **15.0.9.47**, you need to install fixed core module from so called "edge" truck (unstable repository).
+To fix this FreePBX **core module version 15.0.9.47** [was released.](https://issues.freepbx.org/browse/FREEPBX-20599?focusedCommentId=167779&page=com.atlassian.jira.plugin.system.issuetabpanels%3Acomment-tabpanel#comment-167779). Until **core module** version in stable FreePBX repository is less than **15.0.9.47**, you need to install fixed core module from so called "edge" branch (unstable repository).
 
 Simply run this command to upgrade core module from "edge" truck/repository.
 `fwconsole ma --edge upgrade core`
