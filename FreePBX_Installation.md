@@ -60,12 +60,21 @@ make install
 If you are running into an error/warning stating **_'astmoddir could not be found'_** then please check [this page](https://github.com/chan-sccp/chan-sccp/wiki/astmoddir-could-not-be-found), to resolve the issue.
 
 4. UPDATE YOUR SYSTEM MODULES.
-4a. (FreePBX <= 2.11) edit the /etc/asterisk/modules.conf file. Add: 
-~~~~
+
+* 4a. (FreePBX <= 2.11) edit the /etc/asterisk/modules.conf file. Add: 
+
 noload = chan_skinny.so
 load = chan_sccp.so
-~~~~
-4b. (FreePBX >= 12) Via the FreePBX GUI navigate to Admin->Asterisk Modules, under Excluded Modules add chan_skinny.so and under Manually Loaded Modules add chan_sccp.so
+
+* 4b. (**FreePBX 15**). Pay attention! This is relevant until core module version at least 15.0.9.47 will be available in FreePBX stable.  
+This is **FreePBX version 15 only** related bug, that prevent you from changing settings in "Asterisk Modules" (step 4c). So you simply can't exclude chan_skinny.so (or any other module).
+To fix this FreePBX **core module version 15.0.9.47** [was released.](https://issues.freepbx.org/browse/FREEPBX-20599?focusedCommentId=167779&page=com.atlassian.jira.plugin.system.issuetabpanels%3Acomment-tabpanel#comment-167779). Until **core module** version in stable FreePBX repository is less than **15.0.9.47**, you need to install fixed core module from so called "edge" truck (unstable repository).
+
+Simply run this command to upgrade core module from "edge" truck/repository.
+`fwconsole ma --edge upgrade core`
+More details [here](https://github.com/chan-sccp/chan-sccp/issues/490#issuecomment-558239903).
+
+* 4c. (FreePBX >= 12) Via the FreePBX GUI navigate to Admin->Asterisk Modules, under Excluded Modules add chan_skinny.so and under Manually Loaded Modules add chan_sccp.so
 <br/>
 <a href="https://raw.githubusercontent.com/wiki/chan-sccp/chan-sccp/images/FreePBX-Excluded-Modules.PNG"><img src="https://raw.githubusercontent.com/wiki/chan-sccp/chan-sccp/images/FreePBX-Excluded-Modules.PNG" alt="FreePBX Excluded Modules" width="49%"/></a>
 <a href="https://raw.githubusercontent.com/wiki/chan-sccp/chan-sccp/images/FreePBX-Manually-Loaded-Modules.PNG"><img src="https://raw.githubusercontent.com/wiki/chan-sccp/chan-sccp/images/FreePBX-Manually-Loaded-Modules.PNG" alt="FreePBX Manually Loaded Modules" width="49%"/></a>
