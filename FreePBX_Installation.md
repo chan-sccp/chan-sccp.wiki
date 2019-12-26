@@ -90,4 +90,6 @@ cp conf/sccp.conf.freepbx /etc/asterisk/sccp.conf
 
 mv /etc/asterisk/sccp_extensions.conf /etc/asterisk/sccp_extensions.conf.bak   ; sccp_manager uses realtimedb for line entries
 mv /etc/asterisk/sccp_hardware.conf /etc/asterisk/sccp_hardware.conf.bak       ; sccp_manager uses realtimedb for device entries
+chown asterisk:asterisk /etc/asterisk/*
+chmod 664 /etc/asterisk/*
 ~~~~
