@@ -54,7 +54,8 @@ example:
 
 to set the variable `his_cid_name` to the `cidname` of the device with Mac-Address `00:1B:54:CA:65:43.`
 
-see [Dialplan Functions] for further details.
+See: [[Dialplan Functions]] for further details.
+Note: Asterisk Dialplan functions are CAPS Sensitive, so make sure you write 'SCCPDevice()' and not 'SCCPDEVICE()'.
 
 # Updating called party
 
