@@ -29,3 +29,43 @@ The new phones models with lighted buttons will nicely light up their buttons up
 Example Use of Custom Device State:
 ------------
 [[Monitor and Pickup Incoming Calls via Speeddial Using Custom Devstate]] shows an example of using the Custom Devstate.
+
+Customizing feature colors/rythm and icons
+-----------
+You can extend the use of devstate blf feature buttons by defining your own states/cycles/color/rythm and icons.
+
+    button = feature, [Label], devstate, [devstate-name], [specification]
+
+Examples:
+
+    button = feature, myCustom1, devstate, custom1, 00001|10012|22321
+    button = feature, myCustom2, devstate, custom2, 00001|10012|22323|33331
+    button = feature, cycle, devstate, cycleAll, 00001|10012|22323|33334|44325|55116|66227|77118|81230
+
+Label: TextLabel on the button
+devstate-name: Named used to defined the `Custom:xxxx` in asterisk
+specification: series of states to monitor and cycle through, explained below
+
+The series of numbers at the end of the line is devided in in groups of 5 numbers separated by a '|'. These number follow the following schema:
+- State: Contains the number representation of the Asterisk Custom:DevState to Monitor/Observe
+  Possible Values:0:UNKNOWN|1:NOT_INUSE|2:INUSE|3:BUSY|4:INVALID|5:UNAVAILABLE|6:RINGING|7:RINGINUSE|8:ONHOLD
+- RythmCode: Rythm of the ButtonLight
+  Possible Values:0:off,1:on,2-7:different_speeds,
+- ColorCode: Color of the ButtonLight
+  Possible Values:0:off,1:green,2:red,3:orange
+- IconCode: Icon to show next to the textLabel
+  Possible Values:0:off,1:open,2:closed,3:box
+- NextState: Next state to switch to when the button is pressed
+  Possible Values:0:UNKNOWN|1:NOT_INUSE|2:INUSE|3:BUSY|4:INVALID|5:UNAVAILABLE|6:RINGING|7:RINGINUSE|8:ONHOLD
+
+The first entry in the series is the initial state to switch to when the device registers and the Custom:devstate is not defined in asterisk yet.
+
+### Clarification
+
+    button = feature, myCustom1, devstate, custom1, 00001|10012|22321
+
+New button entry of type devstate feature button, using 'MyCustom1' as the Text Label. It will connect to the asterisk 'Custom:custom1' devicestate. When this devicestate is not yet present in asterisk it will use the '00001' initializer, causing it to switch to state 1 which is NOT_INUSE.
+
+Because the state has just changed to NOT_INUSE, asterisk will tell use the current state is 1:NOT_INUSE. This '1' value is looked up and matched the '10012' entry, where the first '1' matches the state. The light will be turned off (no color (0), no rythm (0), and will show an open option icon (1). When the button is now pressed, the state will switch to '2' : IN_USE.
+
+_Note: how this myCustom1 devstate feature button resembles the standard devstate feature button (where no specification is given)._
