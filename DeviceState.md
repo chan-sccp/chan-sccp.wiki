@@ -7,7 +7,9 @@ Note: This feature is enabled by default. To disable it, please use the _--disab
 Custom Device State
 -------------------
 If you add a new devstate button to you sccp.conf like so, you will have a new custom device state which can be set and monitored using:
+
     button = feature, Coffee is Ready, devstate, coffee
+
 (See [Button Configuration] for more).
 
 When you press this button the device state will go from NOT_INUSE to INUSE and back again
