@@ -1,11 +1,14 @@
-This will make chan-sccp report back the device_state back to asterisk, to be used by for example the Dialplan DEVICE_STATE function as such:
+## Abstract
 
-    exten => s,1,NoOp(My phone state is currently ${DEVICE_STATE(SCCP/98011)})
+Chan-SCCP allows you to set buttons interacting with Device States. These buttons are known to perform two roles at the same time:
+* **Monitor:** It shows the custom device state from asterisk (Off when the state is NOT_INUSE, lit orange when the state is INUSE);
+* **Control:** It toggles the device state between NOT_INUSE and INUSE when the user presses the button.
+This is pretty useful when, if you want to give the ability to some users to control something (in your dialplan or elsewhere) besides monitoring something (a queue, a device, etc).
 
-Note: This feature is enabled by default. To disable it, please use the _--disable-devstate-feature_ configure flag.
+As you probably already noticed, JAVA-based phones like 79x1, 79x2, 79x5 and 7970, have the ability to light up the buttons with different colors, make them blink with different rythms, and show an icon in front of it. 
 
-Custom Device State
--------------------
+### Custom Device State
+
 If you add a new devstate button to you sccp.conf like so, you will have a new custom device state which can be set and monitored using:
 
     button = feature, Coffee is Ready, devstate, coffee
@@ -26,12 +29,20 @@ From the console(CLI) this can be handled via:
 
 The new phones models with lighted buttons will nicely light up their buttons upon "INUSE".
 
-Example Use of Custom Device State:
-------------
+### Reporting State in Asterisk Dialplan
+
+This will make chan-sccp report back the device_state back to asterisk, to be used by for example the Dialplan DEVICE_STATE function as such:
+
+    exten => s,1,NoOp(My phone state is currently ${DEVICE_STATE(SCCP/98011)})
+
+Note: This feature is enabled by default. To disable it, please use the _--disable-devstate-feature_ configure flag.
+
+### Example Use of Custom Device State:
+
 [[Monitor and Pickup Incoming Calls via Speeddial Using Custom Devstate]] shows an example of using the Custom Devstate.
 
-Customizing feature colors/rythm and icons
------------
+## Customizing feature colors/rythm and icons
+
 You can extend the use of devstate blf feature buttons by defining your own states/cycles/color/rythm and icons.
 
     button = feature, [Label], devstate, [devstate-name], [specification]
