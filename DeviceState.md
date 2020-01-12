@@ -29,7 +29,7 @@ From the console(CLI) this can be handled via:
 
 The new phones models with lighted buttons will nicely light up their buttons upon "INUSE".
 
-### Reporting State in Asterisk Dialplan
+### Reporting State of a Extension in Asterisk Dialplan
 
 This will make chan-sccp report back the device_state back to asterisk, to be used by for example the Dialplan DEVICE_STATE function as such:
 
@@ -39,7 +39,11 @@ Note: This feature is enabled by default. To disable it, please use the _--disab
 
 ### Example Use of Custom Device State:
 
-[[Monitor and Pickup Incoming Calls via Speeddial Using Custom Devstate]] shows an example of using the Custom Devstate.
+To show the current state of a Custom device state, you just use the name of the Custom devstate variable, like so:
+
+    exten => s,1,NoOp(My coffee machine state is currently ${DEVICE_STATE(Custom:coffee)})
+
+See Also: [[Monitor and Pickup Incoming Calls via Speeddial Using Custom Devstate]] shows an example of using the Custom Devstate.
 
 ## Customizing feature colors/rythm and icons
 
