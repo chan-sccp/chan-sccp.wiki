@@ -63,9 +63,9 @@ specification: series of states to monitor and cycle through, explained below
 
 The series of numbers at the end of the line is devided in in groups of 5 numbers separated by a '|'. These number follow the following schema:
 
-No | Type      | Explanation                                        | Values
+No | Type      | Explanation                                        | Possible Values
 -- | --------- | -------------------------------------------------- | ---------------
-1  | CurState  | Device State to repond to                         | 1:NOT_INUSE, 2:INUSE, 3:BUSY, 4:INVALID, 5:UNAVAILABLE, 6:RINGING, 7:RINGINUSE, 8:ONHOLD
+1  | CurState  | Device State to repond to                          | 1:NOT_INUSE, 2:INUSE, 3:BUSY, 4:INVALID, 5:UNAVAILABLE, 6:RINGING, 7:RINGINUSE, 8:ONHOLD
 2  | RythmCode | Rythm of the ButtonLight                           | 0:off, 1:on, 2-7:different_speeds
 3  | ColorCode | Color of the ButtonLight                           | 0:off, 1:green, 2:red, 3:orange
 4  | IconCode  | Icon to show next to the textLabel                 | 0:off, 1:open, 2:closed, 3:box
