@@ -62,16 +62,14 @@ devstate-name: Named used to defined the `Custom:xxxx` in asterisk
 specification: series of states to monitor and cycle through, explained below
 
 The series of numbers at the end of the line is devided in in groups of 5 numbers separated by a '|'. These number follow the following schema:
-- State: Contains the number representation of the Asterisk Custom:DevState to Monitor/Observe
-  Possible Values:0:UNKNOWN|1:NOT_INUSE|2:INUSE|3:BUSY|4:INVALID|5:UNAVAILABLE|6:RINGING|7:RINGINUSE|8:ONHOLD
-- RythmCode: Rythm of the ButtonLight
-  Possible Values:0:off,1:on,2-7:different_speeds,
-- ColorCode: Color of the ButtonLight
-  Possible Values:0:off,1:green,2:red,3:orange
-- IconCode: Icon to show next to the textLabel
-  Possible Values:0:off,1:open,2:closed,3:box
-- NextState: Next state to switch to when the button is pressed
-  Possible Values:0:UNKNOWN|1:NOT_INUSE|2:INUSE|3:BUSY|4:INVALID|5:UNAVAILABLE|6:RINGING|7:RINGINUSE|8:ONHOLD
+
+No | Type      | Explanation                                        | Values
+-- | --------- | -------------------------------------------------- | ---------------
+1  | CurState  | Device State to repond to                         | 1:NOT_INUSE, 2:INUSE, 3:BUSY, 4:INVALID, 5:UNAVAILABLE, 6:RINGING, 7:RINGINUSE, 8:ONHOLD
+2  | RythmCode | Rythm of the ButtonLight                           | 0:off, 1:on, 2-7:different_speeds
+3  | ColorCode | Color of the ButtonLight                           | 0:off, 1:green, 2:red, 3:orange
+4  | IconCode  | Icon to show next to the textLabel                 | 0:off, 1:open, 2:closed, 3:box
+5  | NextState | Next state to switch to when the button is pressed | 1:NOT_INUSE, 2:INUSE, 3:BUSY, 4:INVALID, 5:UNAVAILABLE, 6:RINGING, 7:RINGINUSE, 8:ONHOLD
 
 The first entry in the series is the initial state to switch to when the device registers and the Custom:devstate is not defined in asterisk yet.
 
