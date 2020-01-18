@@ -73,6 +73,33 @@ No | Type      | Explanation                                        | Possible V
 
 The first entry in the series is the initial state to switch to when the device registers and the Custom:devstate is not defined in asterisk yet.
 
+#### RythmCodes
+
+RythmCodes:
+
+Code | Description  | Phone Image | Addon Image
+---- | ------------ | ----------- | ------------
+0    | off          | ![devstate_phone_off](images/devstate_phone_off.gif) | ![devstate_addon_off](images/devstate_addon_off.gif)
+1    | off          | ![devstate_phone_off](images/devstate_phone_off.gif) | ![devstate_addon_off](images/devstate_addon_off.gif)
+2    | permanent on | ![devstate_phone_on](images/devstate_phone_on.gif) | ![devstate_addon_on](images/devstate_addon_on.gif)
+3    | rapid blink  | ![devstate_phone_rapid](images/devstate_phone_rapid.gif) | ![devstate_addon_rapid](images/devstate_addon_rapid.gif)
+4    | fast blink   | ![devstate_phone_fast](images/devstate_phone_fast.gif) | ![devstate_addon_fast](images/devstate_addon_fast.gif)
+5    | slow blink | ![devstate_phone_slow](images/devstate_phone_slow.gif) | ![devstate_addon_slow](images/devstate_addon_slow.gif)
+6    | slow blink | ![devstate_phone_slow](images/devstate_phone_slow.gif) | ![devstate_addon_slow](images/devstate_addon_slow.gif)
+7    | rapid blink  | ![devstate_phone_rapid](images/devstate_phone_rapid.gif) | ![devstate_addon_rapid](images/devstate_addon_rapid.gif)
+
+RythmCodes:
+0. off
+1. off
+2. permanent on
+3. rapid blink
+4. fast blink
+5. normal blink
+6. normal blink
+7. rapid blink
+
+![devstate_multiblink](images/devstate_multiblink.gif)
+
 ### Clarification
 
     button = feature, myCustom1, devstate, custom1, 00001|10012|22321
