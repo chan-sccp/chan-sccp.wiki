@@ -73,6 +73,20 @@ No | Type      | Explanation                                        | Possible V
 
 The first entry in the series is the initial state to switch to when the device registers and the Custom:devstate is not defined in asterisk yet.
 
+#### RythmCodes
+
+RythmCodes:
+0. off
+1. off
+2. permanent on
+3. rapid blink
+4. fast blink
+5. normal blink
+6. normal blink
+7. rapid blink
+
+![devstate_multiblink](images/devstate_multiblink.gif)
+
 ### Clarification
 
     button = feature, myCustom1, devstate, custom1, 00001|10012|22321
