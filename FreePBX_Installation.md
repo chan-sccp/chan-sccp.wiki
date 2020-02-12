@@ -93,3 +93,4 @@ mv /etc/asterisk/sccp_hardware.conf /etc/asterisk/sccp_hardware.conf.bak       ;
 chown asterisk:asterisk /etc/asterisk/*
 chmod 664 /etc/asterisk/*
 ~~~~
+If you are going to be using `sccp_manager` plugin, then you only need a very minimal sccp.conf (with just the [general] section).
