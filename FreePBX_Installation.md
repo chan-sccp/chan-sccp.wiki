@@ -95,4 +95,4 @@ chmod 664 /etc/asterisk/*
 ~~~~
 If you are going to be using `sccp_manager` plugin, then you only need a very minimal sccp.conf (with just the [general] section). 
 
-Note: When you ran chan-sccp's:`make install` it will have already installed a minimal sccp.conf example file for you.
+> Note: When you ran chan-sccp's:`make install` it will have already installed a minimal sccp.conf example file for you.
