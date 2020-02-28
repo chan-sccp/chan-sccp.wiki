@@ -84,7 +84,11 @@ More details [here](https://github.com/chan-sccp/chan-sccp/issues/490#issuecomme
 <a href="https://raw.githubusercontent.com/wiki/chan-sccp/chan-sccp/images/FreePBX-Manually-Loaded-Modules.PNG"><img src="https://raw.githubusercontent.com/wiki/chan-sccp/chan-sccp/images/FreePBX-Manually-Loaded-Modules.PNG" alt="FreePBX Manually Loaded Modules" width="49%"/></a>
 <br/>
 
-5. build a sccp.conf config file (look in the conf/ directory for examples). For example you could use the freepbx examples by doing this:
+5. build a sccp.conf config file (look in the conf/ directory for examples). 
+
+> Note: If you are going to be using `sccp_manager` plugin, then you only need a very minimal sccp.conf (with just the [general] section). When you ran chan-sccp's:`make install` it will have already installed a minimal sccp.conf example file for you, so you can skip this step.
+
+For example you could use the freepbx examples by doing this:
 ~~~~
 cp conf/sccp.conf.freepbx /etc/asterisk/sccp.conf
 
@@ -93,6 +97,6 @@ mv /etc/asterisk/sccp_hardware.conf /etc/asterisk/sccp_hardware.conf.bak       ;
 chown asterisk:asterisk /etc/asterisk/*
 chmod 664 /etc/asterisk/*
 ~~~~
-If you are going to be using `sccp_manager` plugin, then you only need a very minimal sccp.conf (with just the [general] section). 
 
-> Note: When you ran chan-sccp's:`make install` it will have already installed a minimal sccp.conf example file for you.
+6. In recent versions of FreePBX, tcp port 2000 (used for Skinny/SCCP traffic) does not permit incoming connections so we will have to make a reservation this in the firewall. ......
+@Han Boetes...
