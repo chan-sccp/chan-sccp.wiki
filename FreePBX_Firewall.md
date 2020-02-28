@@ -7,6 +7,8 @@ Go to connectivity → firewall and then click on the right side menu button
 and select: `Services` → `Custom Services` → `Create new service`.
 As a description add `SCCP`, use both TCP and UDP and use `2000` for the port range and click save.
 
+![](https://user-images.githubusercontent.com/2285225/75585357-30387780-5a72-11ea-8162-68c2badcfb9d.png)
+
 Now make sure the `local interface` button is selected and press the green save button. After that you could double check on the CLI if your changes worked like this:
 
 ```
