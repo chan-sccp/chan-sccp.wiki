@@ -4,17 +4,16 @@ The sccp.conf file follows the standard Asterisk semantics, so you can split the
 
 Here is a sample "sccp.conf" file for Version 4.0.  It is broken up into three pieces - the general information (server-level definitions), the "device" information (information about the particular phones), and the "line" information (information that pertains to Asterisk and the connection to the dialplans and extensions).  Remember, you can put all three of these files together into a single config file (called simply "sccp.conf") or split them.  It's all the same to the channel-driver.
 
-<pre>
+```
 ;=============================================================================
 ;
 ; general definitions
 ;
 ;=============================================================================
 [general]
+debug=core
 servername=pbx.yourhouse.com
 keepalive=60
-;debug=core,event,device,channel
-debug=none
 context=from-internal-xfer
 dateFormat=D.M.Y
 bindaddr=0.0.0.0
@@ -33,8 +32,7 @@ callwaiting_tone=0x2d
 musicclass=default
 language=en
 deny=0.0.0.0/0.0.0.0
-permit=192.168.0.0/255.255.0.0    ; This permit allows the phones in the local network (only) 
-                                  ; to connect.  Adjust to meet the needs of your network.
+permit=internal
 dnd=on
 sccp_tos=0x68
 sccp_cos=4
@@ -48,13 +46,10 @@ trustphoneip=no
 private=on
 callanswerorder=oldestfirst
 meetme=on
-meetmeopts=qxd   ; options to send the app_meetme application (default "qd" = quiet,dynamic pin)
-                 ; Other options (A,a,b,c,C,d,D,E,e,F,i,I,l,L,m,M,o,p,P,q,r,s,S,t,T,w,x,X,1) see app_meetme documentation
+meetmeopts=qxd
+documentation
 regcontext=dundi-e164-customers        ; context used for dundi dialplan registration
-
-;hotline_enabled=yes            ; can devices without configuration register
-;hotline_context=from-internal  ; context for hotline
-;hotline_extension=501          ; extension will be dialed on offHook
+hotline_enabled=yes
 
 devicetable=sccpdevice          ;datebasetable for realtime devices
 linetable=sccpline              ;datebasetable for realtime lines
@@ -75,11 +70,11 @@ connconf        = hold,endcall,join
 ringout         = endcall,transfer,idivert
 offhookfeat     = redial,endcall
 onhint          = pickup,barge
-</pre>
+```
 
 In our three part example, the file that manages the device definitions is called "sccp_devices.conf" and an excerpt is included.  You will need one of these [SEP...] entries for each SCCP device in your network. This SCCP Identifier is how the instruments download their button configuration.
 
-<pre>
+```
 [SEP0003G3GE7G30]
 description=Office
 type=device
@@ -127,7 +122,7 @@ private=on
 mwilamp=on
 mwioncall=off
 softkeyset=no-CFW-softkeys
-</pre>
+```
 
 In general, you should have only as many "button=line..." entries as you need to support your outbound calling.  In most applications, each instrument will only have a single number assigned.  The extension number in the "button=line" should correspond to an extension (or line, in SCCP terms) in the "sccp.conf" (or "sccp_lines.conf") file.  
 
@@ -139,7 +134,7 @@ The entries "directrtp=" and "earlyrtp=" should be looked at if you run into pro
 
 The following options all pertain to the operation of the specific line, regardless of the device they will be used on.  This last piece, called "sccp_lines.conf" (in our three piece example) includes the operational line definition of the channel SCCP/510. Note that this file contains the definitions for the extensions in the."SCCP Setup" section above. 
 
-<pre>
+```
 [510]
 id=510
 type=line
@@ -162,11 +157,11 @@ language=en
 echocancel=on
 regexten=510
 silencesuppression=off
-</pre>
+```
 
 The sccp.conf file (or fileset) also supports templating.  If you have several devices or lines that are almost identical, you can use the standard Asterisk templating syntax.
 
-<pre>
+```
 [79xx](!)             ; this is a template definition for the 79xx series phone.
 type=device
 keepalive=60
@@ -237,6 +232,6 @@ button=speeddial,Day Mode,*271,*271@timeconditions-toggles
 deny=0.0.0.0/0.0.0.0
 permit=192.168.1.126/255.255.255.255
 ;softkeys=                                                 ; use the system default softkeys
-</pre>
+```
 
 Each config entry builds on the ones marked with (!), which defines a template.  Specific elements (like the SEP... element) use these templates for their defaults and either override the defaults, or set entries that don't make sense in a template like "button=" and "description=" lines.
