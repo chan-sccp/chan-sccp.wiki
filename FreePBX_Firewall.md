@@ -1,0 +1,12 @@
+The `FreePBX` firewall does not allow `SCCP` traffic (port 2000, UDP and TCP) when using the setting `local trusted traffic`. To properly work around this issue, proceed like this:
+
+Go to connectivity → firewall and then click on the right side menu button and select: `Services` → `Custom Services` → `Create new service`.
+As a description add `SCCP`, use both TCP and UDP and use `2000` for the port range and click save.
+Now make sure the `local interface` button is selected and press the green save button. After that you could double check on the CLI like this:
+
+```
+root@asterix ~ # iptables-save|grep '2000 '
+-A fpbxsvc-2d288bf3b86d4bb9 -p tcp -m tcp --dport 2000 -j ACCEPT
+-A fpbxsvc-2d288bf3b86d4bb9 -p udp -m udp --dport 2000 -j ACCEPT
+```
+If you still don't see those new rules you have to use the right menu button again and select `main` → `interfaces` and over there press the `save` button.
