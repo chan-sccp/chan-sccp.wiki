@@ -1,5 +1,5 @@
 Have a look here for details about the FreePBX Plugin Module:
-* [Chan_SCCP GUI Manager for FreePBX](https://github.com/PhantomVl/sccp_manager) (Fork from SCCP_Manager)
+* [Chan_SCCP GUI Manager for FreePBX](https://github.com/PhantomVl/sccp_manager) (Fork from SCCP_Manager See below)
 
 These are third-party modules, so please contact their developer if you have any questions/issues. They might need your help to update / fix and maintain, give them a shout.
 
