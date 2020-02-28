@@ -1,3 +1,5 @@
+I've described this issue on the FreePBX forum as well: https://community.freepbx.org/t/adding-a-custom-port-to-the-firewall/65084
+
 The `FreePBX` firewall does not allow `SCCP` traffic (port 2000, UDP and TCP) when using the setting `local trusted traffic`. To properly work around this issue, proceed like this:
 
 Go to connectivity → firewall and then click on the right side menu button
