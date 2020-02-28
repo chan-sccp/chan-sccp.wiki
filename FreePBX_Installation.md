@@ -99,3 +99,4 @@ chmod 664 /etc/asterisk/*
 ~~~~
 
 6. In recent versions of FreePBX, tcp port 2000 (used for Skinny/SCCP traffic) does not permit incoming connections so we will have to make a reservation this in the firewall. See [FreePBX Firewall](FreePBX_Firewall)  on how to add this port.
+> Note: If you are using a different port in sccp.conf, you will have to update the information appropriately.
