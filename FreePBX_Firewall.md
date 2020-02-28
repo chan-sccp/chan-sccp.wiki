@@ -1,7 +1,10 @@
 The `FreePBX` firewall does not allow `SCCP` traffic (port 2000, UDP and TCP) when using the setting `local trusted traffic`. To properly work around this issue, proceed like this:
 
-Go to connectivity → firewall and then click on the right side menu button and select: `Services` → `Custom Services` → `Create new service`.
+Go to connectivity → firewall and then click on the right side menu button
+![](https://user-images.githubusercontent.com/2285225/75585019-73461b00-5a71-11ea-8be3-fa93d7412bb9.png)
+and select: `Services` → `Custom Services` → `Create new service`.
 As a description add `SCCP`, use both TCP and UDP and use `2000` for the port range and click save.
+
 Now make sure the `local interface` button is selected and press the green save button. After that you could double check on the CLI if your changes worked like this:
 
 ```
