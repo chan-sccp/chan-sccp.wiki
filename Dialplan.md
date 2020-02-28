@@ -40,21 +40,23 @@ Dialplan
 
 *Q*: Get infomation about the SCCP device or line from the dialplan.
 
-*A*: use the `SCCPDEVICE`, `SCCPLINE` and `SCCPCHANNEL` functions.
+*A*: use the `SCCPDevice`, `SCCPLine` and `SCCPChannel` functions.
 
 example:
 
-    Set(my_ip=${SCCPDEVICE(current,ip)});
+    Set(my_ip=${SCCPDevice(current,ip)});
 
 to set the variable `my_ip` to the ip-address of the current device.
 
 example:
 
-    Set(his_cid_name=${SCCPDEVICE(SEP001B54CA6543,cidname)});
+    Set(his_cid_name=${SCCPDevice(SEP001B54CA6543,cidname)});
 
 to set the variable `his_cid_name` to the `cidname` of the device with Mac-Address `00:1B:54:CA:65:43.`
 
-see [Dialplan Functions] for further details.
+See: [[Dialplan Functions]] for further details.
+
+Note: Asterisk Dialplan functions are CAPS Sensitive, so make sure you write 'SCCPDevice()' and not 'SCCPDEVICE()'.
 
 # Updating called party
 

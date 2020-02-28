@@ -20,9 +20,13 @@ Before following the information below, do check out the ./conf directory in the
 
 To use realtime entries the only thing you need in the sccp.conf \[general\] sections is:
 
-    [settings]
-    devicetable=sccpdevice 
-    linetable=sccpline     
+```
+[general]
+....
+devicetable=sccpdevice           ; note these are the default values for these two entries, so you can just leave them out.
+linetable=sccpline
+....
+```
 
 Referring to the entries in /etc/asterisk/extconfig.conf, not the actual table names in the database.
 

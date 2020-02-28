@@ -1,4 +1,8 @@
 There are some FreePBX "unique" elements that you need to be aware of.
  
 1. When using FreePBX, double check the context in which your phones will be installed. The normal context for chan-sccp-b is "default", which is equivalent to "from-internal" in FreePBX. Some users find that "from-internal-xfer" works better for them than the stock "from-internal". The "bad-numbers" context was not entailed in "from-internal-xfer", speeding up dialing in countries not having a fix number dialplan (germany for example).
+
 2. When configuring your system, if you have problems with RTP working sporadically when you allow the system to bind to 0.0.0.0, change the bind address to the server address of your PBX. If your server lives behind a NAT, your server address will probably be something like 192.168.x.x or 10.0.0.x. If not, if the system has multiple NICs and only one is associated with PBX functionality, or if the system is dual-addressed, use the address of the interface that the SCCP phones connect to. For most installations, 0.0.0.0 should work fine - you should only do this is you are having one-way audio problems with JUST your SCCP phones.
+
+3. Recent versions of FreePBX, do not permit incoming connections to port 2000/TCP (used for Skinny/SCCP traffic) so you will have to make a reservation this in the freepbx firewall. See [FreePBX Firewall](FreePBX_Firewall)  on how to add this port.
+> Note: If you are using a different port in sccp.conf, you will have to update the information appropriately.

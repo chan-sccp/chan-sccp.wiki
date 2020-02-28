@@ -3,12 +3,15 @@ FreePBX is licensed under the GNU General Public License (GPL), an open source l
 FreePBX can be installed manually or as part of the pre-configured FreePBX Distro that includes the system OS, Asterisk, FreePBX GUI and assorted dependencies. 
 
 * [Installation](FreePBX_Installation)
-* [Setup](FreePBX_Setup)
 * [SCCP Modules](FreePBX_SCCP-modules)
 * [Dialplan](FreePBX_Dialplan)
+* [FreePBX Firewall](FreePBX_Firewall)
 * [Management](FreePBX_Management)
-* [Tips and Tricks](FreePBX_Tips-and-Tricks)
 * [FreePBX Specifics](FreePBX_Specifics)
+* [Tips and Tricks](FreePBX_Tips-and-Tricks)
 * [Intercom HOW-TO](FreePBX_Intercom-HowTo)
 * [Snippets](FreePBX_Snippets)
 * [Update Compiler using Devtools on CentOS 5.x](Update-Compiler---Devtools-on-CentOS)
+
+Old/Obsolete pages:
+* [Setup](FreePBX_Setup)

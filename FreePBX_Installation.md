@@ -21,6 +21,10 @@ yum update
 yum upgrade
 yum install git asterisk13-devel
 ~~~~~
+or asterisk-16:
+~~~~~
+yum install git asterisk16-devel
+~~~~~
 
 > ***Why is this necessary, you might ask?***
 First, you need to install 'git' so that you can download the source from GitHub. You will need the -devel package to match the Asterisk RANDOM key value so that your compiled channel driver will be loadable. 
@@ -60,21 +64,39 @@ make install
 If you are running into an error/warning stating **_'astmoddir could not be found'_** then please check [this page](https://github.com/chan-sccp/chan-sccp/wiki/astmoddir-could-not-be-found), to resolve the issue.
 
 4. UPDATE YOUR SYSTEM MODULES.
-4a. (FreePBX <= 2.11) edit the /etc/asterisk/modules.conf file. Add: 
-~~~~
+
+* 4a. (FreePBX <= 2.11) edit the /etc/asterisk/modules.conf file. Add: 
+
 noload = chan_skinny.so
 load = chan_sccp.so
-~~~~
-4b. (FreePBX >= 12) Via the FreePBX GUI navigate to Admin->Asterisk Modules, under Excluded Modules add chan_skinny.so and under Manually Loaded Modules add chan_sccp.so
+
+* 4b. (**FreePBX 15**). Pay attention! This is relevant until core module version at least 15.0.9.47 will be available in FreePBX stable.  
+This is **FreePBX version 15 only** related bug, that prevent you from changing settings in "Asterisk Modules" (step 4c). So you simply can't exclude chan_skinny.so (or any other module).
+To fix this FreePBX **core module version 15.0.9.47** [was released.](https://issues.freepbx.org/browse/FREEPBX-20599?focusedCommentId=167779&page=com.atlassian.jira.plugin.system.issuetabpanels%3Acomment-tabpanel#comment-167779). Until **core module** version in stable FreePBX repository is less than **15.0.9.47**, you need to install fixed core module from so called "edge" branch (unstable repository).
+
+Simply run this command to upgrade core module from "edge" truck/repository.
+`fwconsole ma --edge upgrade core`
+More details [here](https://github.com/chan-sccp/chan-sccp/issues/490#issuecomment-558239903).
+
+* 4c. (FreePBX >= 12) Via the FreePBX GUI navigate to Admin->Asterisk Modules, under Excluded Modules add chan_skinny.so and under Manually Loaded Modules add chan_sccp.so
 <br/>
 <a href="https://raw.githubusercontent.com/wiki/chan-sccp/chan-sccp/images/FreePBX-Excluded-Modules.PNG"><img src="https://raw.githubusercontent.com/wiki/chan-sccp/chan-sccp/images/FreePBX-Excluded-Modules.PNG" alt="FreePBX Excluded Modules" width="49%"/></a>
 <a href="https://raw.githubusercontent.com/wiki/chan-sccp/chan-sccp/images/FreePBX-Manually-Loaded-Modules.PNG"><img src="https://raw.githubusercontent.com/wiki/chan-sccp/chan-sccp/images/FreePBX-Manually-Loaded-Modules.PNG" alt="FreePBX Manually Loaded Modules" width="49%"/></a>
 <br/>
 
-5. build a sccp.conf config file (look in the conf/ directory for examples). For example you could use the freepbx examples by doing this:
+5. build a sccp.conf config file (look in the conf/ directory for examples). 
+
+> Note: If you are going to be using `sccp_manager` plugin, then you only need a very minimal sccp.conf (with just the [general] section). When you ran chan-sccp's:`make install` it will have already installed a minimal sccp.conf example file for you, so you can skip this step.
+
+For example you could use the freepbx examples by doing this:
 ~~~~
 cp conf/sccp.conf.freepbx /etc/asterisk/sccp.conf
 
 mv /etc/asterisk/sccp_extensions.conf /etc/asterisk/sccp_extensions.conf.bak   ; sccp_manager uses realtimedb for line entries
 mv /etc/asterisk/sccp_hardware.conf /etc/asterisk/sccp_hardware.conf.bak       ; sccp_manager uses realtimedb for device entries
+chown asterisk:asterisk /etc/asterisk/*
+chmod 664 /etc/asterisk/*
 ~~~~
+
+6. Recent versions of FreePBX, do not permit incoming connections to port 2000/TCP (used for Skinny/SCCP traffic) so you will have to make a reservation this in the freepbx firewall. See [FreePBX Firewall](FreePBX_Firewall)  on how to add this port.
+> Note: If you are using a different port in sccp.conf, you will have to update the information appropriately.

@@ -110,6 +110,7 @@ SIPRegInterval:60
  
 ConnectMode:0x00000010
 ~~~
+[More details](https://www.cisco.com/en/US/docs/voice_ip_comm/cuipph/7905g_7912g/3_3/english/administration/guide/7900alt7.html#wp1010430)
 
 NOTE that the first reginterval is 60, the second (the one for callmanager) is commented, and the "ConnectMode" has the bit #18 set to zero.
 
@@ -118,12 +119,12 @@ Both the "SIPRegInterval" and "SIPRegInterval2" set to 60, cause a delay (more t
 
 This also explains why, when having these values set at 60 and configuring chan-sccp-b sccp.conf:keepalive set to 30, I have would partially work, having less reboots (significatively less, but not totally absent). So we were on our way to finding the solution, but not there yet :-).
 
-Currently My working config is:
+Currently working config is:
 
 ~~~
 #SIPRegInterval:60
 #SIPRegInterval2:60
-ConnectMode:0x00040010
+ConnectMode:0x00040010 (or better 0x80040010 according to @stoyanmarinov, See Notes below)
 ~~~
 
 That solves the issue.
@@ -131,3 +132,7 @@ That solves the issue.
 Once those parameters are set, and we run the "cfgfmt" anew, to do the binary conversion, the phones should be reset from menu (and NOT with off/on cycle or "**#**")
 
 SUGGESTION: I've cleaned up the "gk<mac>" txt file from phone specific parameters (line, username, etc.) because they are provided form chan_sccp. So you only need one central gkdefault.cnf file, and you can create symlinks to that file for each phone you have, to create the gk[MAC].cnf, saving some space in your tftp folder, and ease updating later on.
+
+**UPDATE**: I tried the above approach, but couldn't get devices to stop rebooting. Mostly by accident I found out that issuing `sccp reset SEPXXXXXXXXXXXX` followed by `sccp restart SEPXXXXXXXXXXXX` once it gets back seems to, at least temporary fix the issue.
+
+**Note**: Found some documentation about different bits and their meanings at [Cisco website](https://www.cisco.com/en/US/docs/voice_ip_comm/cuipph/7905g_7912g/3_3/english/administration/guide/7900alt7.html). Seems like setting bit 31 (adding 0x80000000 to ConnectMode) makes phones look for SEPMAC.cnf.xml, while having it unset makes them look for the old style SEPMAC.cnf.

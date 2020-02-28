@@ -91,6 +91,8 @@ To connect the console port, complete the following tasks:
     * "debug sccp" / "debug sip": Enables you to view a text display of a call flow 
 If the 'telnet' port on the phone is enabled, you can log into the phone using telnet. Remember that the telnet port automatically shuts down after five minutes of inactivity and will not restart until the phone is restarted.
 
+Another way is to make a up cable using one end of a modular four pin cable (provided it has a wire in each of the four pins) and a DB9 connector on the other.  The four pin ones are narrower than a 6 or 8 pin connector but otherwise the same, and easier to get than a six pin one, as just about all analog phones came with one (although many only had the middle two pins with a wire attached). The pins are (for the purposes of this article) the equivalent of 2,3,4,& 5.  Although they are narrower the are designed to also be able to click into the wider 6 and 8 pin (ethernet) sockets, and the contacts all align correctly.  I have built one and successfully used it to debug a 7970, using PuTTy.
+
 Sources:
 http://www.hardwarebook.info/Cisco_Console_%289%29
 http://www.connectzone.com/cab-7960-cons.html
