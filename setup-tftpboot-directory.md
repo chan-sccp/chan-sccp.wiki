@@ -29,7 +29,7 @@ You can find more information about the parameters inside the cnf.xml files via 
 Tip:
 To speed up restarting Java Based phones, you need to know that they will try to download firmware files via http on port 6970 before connecting to the tftp server. If you do not provide an http server on this port, the device have to wait for the http request to timeout, which can take some time. makeing the restart on these devices slow. Just start a new http service on 6970 and point it at the same tftpboot directory to speed things up.
 
-Here is an example apache configuration file, on RedHat systems you should save it as: `/etc/httpd/conf.d/tftpd.conf`  
+Here is an example apache configuration file, on RedHat systems you could save it as: `/etc/httpd/conf.d/tftpd.conf`  
 ```html
 # java cisco phones also can get their config from http instead of tftpd, which is much faster.
 Listen *:6970
