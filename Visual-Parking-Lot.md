@@ -4,6 +4,9 @@ The visual parking lot feature allows a feature button to be assigned which open
 
 ![Parking Lot Screenshot](images/visualParkingLot.png)
 
+### sccp_manager
+If you are using sccp_manager the following does not apply, at the moment this feature hangs at this ticket: https://github.com/PhantomVl/sccp_manager/issues/64
+
 ### Basic Configuration
 In the device section of sccp.conf, you can add a feature button like this:
 
