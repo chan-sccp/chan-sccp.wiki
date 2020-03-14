@@ -64,7 +64,10 @@ The files are available from the cisco site, as a registered user.  I had to cho
 These three files are the same xml format, but there are more files in the g3 one than the 7960, and more again in the g4 files.  I think this is because older phones use the 7960 definition, mine (probably) use the g3 definition and newer phones use the g4 definition.  But I'm not sure.  Installing/Changing them all works for me. The two we are interested in (contained identically in each of the three files) are "idial" and" "odial".
 
 If you insert (or already have) two lines into an extension definition in sccp.conf (or sccp_extensions.conf if you've split them out):
+
+
 secondary_dialtone_digits=9; and
+
 secondary_dialtone_tone=0x22
 
 This will enable you to hear the current internal and outside dial tones that the phone is using.  The first tone you hear is the current "idial" definition, and if you dial 9 then you hear the  current "odial" definition.
