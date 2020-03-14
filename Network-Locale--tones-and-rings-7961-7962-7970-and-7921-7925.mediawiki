@@ -49,13 +49,13 @@ These would change depending on your country, of course. I know that Asterisk ca
 
 The phone generates tones according to the definitions it either has on board (the defaults) or contained in the appropriate place in my case /tftpboot/Australia. The phone is pointed to this location by the entries in SEPMAC.cnf.xml.  In my case:
 
->  <networkLocale>Australia</networkLocale>
+ <networkLocale>Australia</networkLocale>
  <networkLocaleInfo>
-  <name>Australia</name>
-  <uid></uid>
-  <version>1.0000</version>
+ <name>Australia</name>
+ <uid></uid>
+ <version>1.0000</version>
  </networkLocaleInfo>
-> 
+
 
 The version number is optional.  All that happens is the version number is displayed in phone settings.
 
