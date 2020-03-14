@@ -3,13 +3,13 @@ I am sick of having to endure US sourced cultural imperialism (:-)to the extent 
 
 I use FreePBX (:-( and have a mix of 7921, 7925, 7940, 7961, 7962 and 7970 phones running SCCP.  FreePBX doesn't have much influence here, so read on if you don't use it but are still interested in getting the tones right.
 
-I have concentrated here on the 7970/7961/7962 phones.  I expect that it will work for most other Cisco phones, but I don't know. The other phones that I have (7921, 7925, 7940) I haven't tested/debugged yet.  I imagine it would also work for phones running SIP firmware, but I have given that up - SCCP is so much easier and feature rich.  
+I have concentrated here on the 7970/7961/7962 phones.  I expect that it will work for most other Cisco phones, but I don't know. I think the 7940’s are different. The 7921 and 7925 worked too, although you don’t hear the dial tone unless you push the central ”select” button, and who does that before you dial? As well there Australian ring is a bit unusual - two rings, but much longer. I imagine it would also work for phones running SIP firmware, but I have given that up - SCCP is so much easier and feature rich.  
 
 This work relates to the _network locale_.  _User locale_ is different and is independent of _network locale_.  For most sites I expect that _user locale_ can be left at the (internal) default of US, which is what I have done.
 
-The tones a user hears are generated in two places, either by Asterisk or the phone itself, depending on the circumstances. I was going to go through which ones, but it doesn't really matter if you configure both sources. 
+The tones a user hears are generated in two places, either by Asterisk or the phone itself, depending on the circumstances. 
 
-Firstly, in Asterisk _indications.conf_ contains the tone specifications that Asterisk uses.  It is easy in FreePBX because they are set in Advanced Settings with _"Country Indication Tones"_.
+Firstly, in Asterisk _indications.conf_ contains the tone specifications that Asterisk uses.  It is easy in FreePBX because they are set in Advanced Settings with _"Country Indication Tones"_.  This would look like this in standard Asterisk:
 
 country=au
 
