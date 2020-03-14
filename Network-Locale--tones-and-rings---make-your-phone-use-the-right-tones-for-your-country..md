@@ -12,21 +12,37 @@ The tones a user hears are generated in two places, either by Asterisk or the ph
 Firstly, in Asterisk _indications.conf_ contains the tone specifications that Asterisk uses.  It is easy in FreePBX because they are set in Advanced Settings with _"Country Indication Tones"_.
 
 country=au
+
 [au]
+
 description = Australia
+
 ringcadence = 400,200,400,2000
+
 dial = 413+438
+
 busy = 425/375,0/375
+
 ring = 413+438/400,0/200,413+438/400,0/2000
+
 congestion = 425/375,0/375,420/375,0/375
+
 callwaiting = 425/200,0/200,425/200,0/4400
+
 dialrecall = 413+438
+
 record = !425/1000,!0/15000,425/360,0/15000
+
 info = 425/2500,0/500
+
 std = !525/100,!0/100,!525/100,!0/100,!525/100,!0/100,!525/100,!0/100,!525/100
+
 facility = 425
+
 stutter = 413+438/100,0/40
+
 ringmobile = 400+450/400,0/200,400+450/400,0/2000
+
 
 These would change depending on your country, of course.
 
