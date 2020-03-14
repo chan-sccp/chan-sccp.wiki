@@ -45,7 +45,7 @@ stutter = 413+438/100,0/40
 ringmobile = 400+450/400,0/200,400+450/400,0/2000
 
 
-These would change depending on your country, of course.
+These would change depending on your country, of course. I know that Asterisk can support multiple countries, but I don’t need to do that. 
 
 The phone generates tones according to the definitions it either has on board (the defaults) or contained in the appropriate place in my case /tftpboot/Australia. The phone is pointed to this location by the entries in SEPMAC.cnf.xml.  In my case:
 
