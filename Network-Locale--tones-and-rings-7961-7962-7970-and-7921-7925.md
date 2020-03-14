@@ -1,9 +1,10 @@
-I live in Australia.  Tones in this country are very similar to the UK and NZ, but very different from the US.
-I am sick of having to endure US sourced cultural imperialism (:-)to the extent that it happens every time I use the phone, so a while ago I decided to do something about it.  It's also taken a while to get it right, but it has been a great opportunity to learn more.
+I live in Australia.  Tones in this country are identical/very similar to the UK and NZ, but very different from the US.
+
+I am sick of having to endure US sourced cultural imperialism (:-)to the extent that it happens every time I use the phone, so I decided to do something about it.  It's taken a while to get it right, but it has been a great opportunity to learn more.
 
 I use FreePBX (:-( and have a mix of 7921, 7925, 7940, 7961, 7962 and 7970 phones running SCCP.  FreePBX doesn't have much influence here, so read on if you don't use it but are still interested in getting the tones right.
 
-I have concentrated here on the 7970/7961/7962 phones.  I expect that it will work for most other Cisco phones, but I don't know. I think the 7940’s are different. The 7921 and 7925 worked too, although you don’t hear the dial tone unless you push the central ”select” button, and who does that before you dial? As well their Australian ring is a bit unusual - two rings, but much longer. I imagine it would also work for phones running SIP firmware, but I have given that up - SCCP is so much easier and feature rich.  
+I have concentrated here on the 7970/7961/7962 phones.  I expect that it will work for most other xml based Cisco phones. The 7940’s are different. The wireless 7921 and 7925 worked too, although you don’t hear the dial tone unless you select a line and then push the central ”select” button, and who does that before you dial using one of these phones? As well their Australian ring is a bit unusual - two rings, but much longer.
 
 This work relates to the _network locale_.  _User locale_ is different and is independent of _network locale_.  For most sites I expect that _user locale_ can be left at the (internal) default of US, which is what I have done.
 
@@ -65,12 +66,12 @@ If you insert (or already have) two lines into an extension definition in sccp.c
 secondary_dialtone_digits=9; and
 secondary_dialtone_tone=0x22
 
-this will enable you to hear the current internal and outside dial tones that the phone is using.  The first tone you hear is the current "idial" definition, and if you dial 9 then you hear the  current "odial" definition.
+This will enable you to hear the current internal and outside dial tones that the phone is using.  The first tone you hear is the current "idial" definition, and if you dial 9 then you hear the  current "odial" definition.
 
 I do not use a numbering scheme which requires a 9 to "get an outside line"; I just dial the number.  Consequently I want to change the inside tone definition to use the outside tone definition.  I do this by changing "odial" to "idial" and then the original "idial" I change to "odial", making the original internal tone the external tone and the original external (secondary) tone the internal tone.  Of course there is no need to do this if you use the secondary dialtone in production.  Seems a bit klugy but it works.
 
 Getting the phone to use these new definitions can be a bit fiddly.  If the phone is currently using the internal defaults then you just reboot it (chan_sccp reload SEPMAC.cnf.xml) so it picks up the new locale.  Otherwise you have to revert to the internals (by commenting out the locale in SEPMAC) and reboot, and then set back to the ones just loaded in tftp by changing the SEPMAC file and rebooting.  I thought at one point you had to factory reset, but I don't think that is necessary.
 
-You can check that you have the right tones by using comparing tones by dialing 9 if you have the above entries in sccp.conf.
+You can check that you have the right tones by comparing tones by dialing 9 if you have the above entries in sccp.conf. Remove them later if you don’t need them!
 
-Hopefully you will hear all the tones the way you want!  You can of course remove the changes you made to the extension definition once you are happy with the tones.
+Hopefully you will hear all the tones the way you want, and the phone rings the way you want too (the selection of chirps in user preferences changes only the tone of the locale ring.  If you have custom rings these also appear).  
