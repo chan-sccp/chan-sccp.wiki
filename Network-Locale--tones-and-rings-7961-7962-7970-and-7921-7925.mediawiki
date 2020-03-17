@@ -74,6 +74,8 @@ This will enable you to hear the current internal and outside dial tones that th
 
 I do not use a numbering scheme which requires a 9 to "get an outside line"; I just dial the number.  Consequently I want to change the inside tone definition to use the outside tone definition.  I do this by changing "odial" to "idial" and then the original "idial" I change to "odial", making the original internal tone the external tone and the original external (secondary) tone the internal tone.  Of course there is no need to do this if you use the secondary dialtone in production.  Seems a bit klugy but it works.
 
+I will correct this - all you have to do is set ringtype=Outside in sccp.conf to achieve this end. The default is inside
+
 Getting the phone to use these new definitions can be a bit fiddly.  If the phone is currently using the internal defaults then you just reboot it (chan_sccp reload SEPMAC.cnf.xml) so it picks up the new locale.  Otherwise you have to revert to the internals (by commenting out the locale in SEPMAC) and reboot, and then set back to the ones just loaded in tftp by changing the SEPMAC file and rebooting.  I thought at one point you had to factory reset, but I don't think that is necessary.
 
 You can check that you have the right tones by comparing tones by dialing 9 if you have the above entries in sccp.conf. Remove them later if you don’t need them!
