@@ -90,10 +90,11 @@ More details [here](https://github.com/chan-sccp/chan-sccp/issues/490#issuecomme
 
 For example you could use the freepbx examples by doing this:
 ~~~~
+cd /usr/src/chan-sccp
 cp conf/sccp.conf.freepbx /etc/asterisk/sccp.conf
 
-cp /etc/asterisk/sccp_extensions.conf /etc/asterisk/sccp_extensions.conf.bak   ; sccp_manager uses realtimedb for line entries
-cp /etc/asterisk/sccp_hardware.conf /etc/asterisk/sccp_hardware.conf.bak       ; sccp_manager uses realtimedb for device entries
+cp /etc/asterisk/sccp_extensions.conf /etc/asterisk/sccp_extensions.conf   ; sccp_manager uses realtimedb for line entries
+cp /etc/asterisk/sccp_hardware.conf /etc/asterisk/sccp_hardware.conf       ; sccp_manager uses realtimedb for device entries
 chown asterisk:asterisk /etc/asterisk/*
 chmod 664 /etc/asterisk/*
 ~~~~
