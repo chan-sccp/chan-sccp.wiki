@@ -88,13 +88,12 @@ More details [here](https://github.com/chan-sccp/chan-sccp/issues/490#issuecomme
 
 > Note: If you are going to be using `sccp_manager` plugin, then you only need a very minimal sccp.conf (with just the [general] section). When you ran chan-sccp's:`make install` it will have already installed a minimal sccp.conf example file for you, so you can skip this step.
 
-For example you could use the freepbx examples by doing this:
+For example you could use the FreePBX examplefile by doing this:
 ~~~~
 cd /usr/src/chan-sccp
 cp conf/sccp.conf.freepbx /etc/asterisk/sccp.conf
-
-cp conf/sccp_extensions.conf /etc/asterisk/sccp_extensions.conf   ; sccp_manager uses realtimedb for line entries
-cp conf/sccp_hardware.conf /etc/asterisk/sccp_hardware.conf       ; sccp_manager uses realtimedb for device entries
+cp conf/sccp_hardware.conf.freepbx /etc/asterisk/sccp_hardware.conf       ; sccp_manager uses realtimedb for device entries
+cp conf/sccp_extensions.conf.freepbx /etc/asterisk/sccp_extensions.conf   ; sccp_manager uses realtimedb for line entries
 chown asterisk:asterisk /etc/asterisk/*
 chmod 664 /etc/asterisk/*
 ~~~~
