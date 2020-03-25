@@ -67,8 +67,10 @@ If you are running into an error/warning stating **_'astmoddir could not be foun
 
 * 4a. (FreePBX <= 2.11) edit the /etc/asterisk/modules.conf file. Add: 
 
+```
 noload = chan_skinny.so
 load = chan_sccp.so
+```
 
 * 4b. (**FreePBX 15**). Pay attention! This is relevant until core module version at least 15.0.9.47 will be available in FreePBX stable.  
 This is **FreePBX version 15 only** related bug, that prevent you from changing settings in "Asterisk Modules" (step 4c). So you simply can't exclude chan_skinny.so (or any other module).
