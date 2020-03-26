@@ -13,17 +13,17 @@ To be able to compile a new module like chan-sccp against asterisk, we require t
 ~~~~~
 yum update
 yum upgrade
-yum install git asterisk-devel
+yum install git asterisk-devel autoconf automake gcc
 ~~~~~
 or when running a specific asterisk version, like asterisk-13  (check with `rpm -qa | grep asterisk`)
 ~~~~~
 yum update
 yum upgrade
-yum install git asterisk13-devel
+yum install git asterisk13-devel autoconf automake gcc
 ~~~~~
 or asterisk-16:
 ~~~~~
-yum install git asterisk16-devel
+yum install git asterisk16-devel autoconf automake gcc
 ~~~~~
 
 > ***Why is this necessary, you might ask?***
@@ -89,7 +89,8 @@ systemctl restart xinetd
 
 Source Based Installation
 -------------------------
-The first step in the source install is downloading the source for the latest stable release or from SVN.
+The first step in the source install is downloading the source for the latest stable release or directly from [github](https://github.com/chan-sccp/chan-sccp).
+
 Get the tar file or Git files you need and place them in the source directory with the root of the Asterisk source directory.
 For most installations, the base directory for installation will be /usr/src. 
 Perform the actions below, which download the initial GIT source tree and copying it into the /usr/src directory.
@@ -107,7 +108,7 @@ Other than that, continue the "Quick Installation" from point 3 instructions bel
 Quick Installation
 ------------------
 Installing Chan-SCCP on FreePBX derivative systems is quite simple.  The general instructions are:
-1. download the source for chan-sccp-b that corresponds to your version of Asterisk, un-tar it, 
+1. download the source for chan-sccp that corresponds to your version of Asterisk and un-tar it
 2. 'cd' into the source directory
 3. execute:
 ~~~~
@@ -154,7 +155,7 @@ During the installation of chan-sccp a sample sccp.conf will already have been c
 
 > Note: If you are going to be using `sccp_manager` plugin, then you only need a very minimal sccp.conf (with just the [general] section). When you ran chan-sccp's:`make install` it will have already installed a minimal sccp.conf example file for you, so you can skip the next part.
 
-If you are installing an older version of sccp_manager or running without the module, you can use the FreePBX example file by doing this:
+If you are installing an older version of sccp_manager or running without the sccp_manager module, you can use the FreePBX manual example files by doing this:
 ~~~~
 cd /usr/src/chan-sccp
 cp conf/sccp.conf.freepbx /etc/asterisk/sccp.conf
