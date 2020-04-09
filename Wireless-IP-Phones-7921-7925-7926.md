@@ -23,7 +23,7 @@ When using a WPA2-PSK network, make sure to select _Auto (AKM)_ as the security 
 
 ## Web Administration Pages
 The phone offers a built-in web server for flashing firmware images and configuration options.
-To access the web interface, go to https://<PhoneIP>/index.html with your browser.
+To access the web interface, go to https://[You Phone's IP-Address]/ with your browser.
 
 In newer Firefox versions, you might see an _SSL_ERROR_BAD_MAC_ALERT_. Just add the IP address (or 192.168.1.100 if you're using the USB variant) to `security.tls.insecure_fallback_hosts` in _about:config_.
 
