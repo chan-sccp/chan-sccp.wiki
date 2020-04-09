@@ -20,3 +20,4 @@ Here you will find links to useful hints and tips for setting up the Cisco SCCP 
 * [[Active Phonebook Status Feedback]]
 * [multilanguage](MultiLanguage---Codepage) support for older phones
 * [[Push-CiscoIPPhoneExecute-Commands-to-Phone]]
+* [[Wireless IP Phones 7921/7925/7926|Wireless-IP-Phones-7921-7925-7926]]
