@@ -41,7 +41,7 @@ In newer Firefox versions, you might see an _SSL_ERROR_BAD_MAC_ALERT_. Just add 
 ### Access via Mini-USB port
 Plug your phone into your PC and configure the newly created network interface as follows:
 
-IP address: 192.168.1.150
+IP address: 192.168.1.150  
 Subnet mask: 255.255.255.0
 
 After that, you'll be able to access the phone at https://192.168.1.100/index.html
