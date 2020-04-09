@@ -27,7 +27,7 @@ To access the web interface, go to https://[You Phone's IP-Address]/ with your b
 
 In newer Firefox versions, you might see an _SSL_ERROR_BAD_MAC_ALERT_. Just add the IP address (or 192.168.1.100 if you're using the USB variant) to `security.tls.insecure_fallback_hosts` in _about:config_.
 
-### Access via Mini-USB port
+### Direct Access through the Mini-USB port
 Plug your phone into your PC and configure the newly created network interface as follows:
 
 IP address: 192.168.1.150  
