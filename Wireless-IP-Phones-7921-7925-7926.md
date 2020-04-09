@@ -48,3 +48,4 @@ in your log similar, shortly after it registered and are not able to get a stabl
 
 ## Links
 See: [cisco 7925 deployment guide](https://www.cisco.com/c/dam/en/us/td/docs/voice_ip_comm/cuipph/7925g/7_0/english/deployment/guide/7925dply.pdf)
+Push-To-Talk: [Example script showing how to setup Push-to-Talk functionatity](https://github.com/chan-sccp/ptt)
