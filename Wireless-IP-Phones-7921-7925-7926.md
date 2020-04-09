@@ -45,4 +45,4 @@ sccp_session.c:679 sccp_session_device_thread: SEPXXXXXXXXXXXX: Closing session 
 in your log similar, shortly after it registered and are not able to get a stable connection. Try to toggle WMM Mode (Wi-Fi Multimedia) in your Wireless Access Point(AP) (part of 801.11e).
 
 ## Links
-Deployment: [cisco 7925 deployment guide](https://www.cisco.com/c/dam/en/us/td/docs/voice_ip_comm/cuipph/7925g/7_0/english/deployment/guide/7925dply.pdf)
+See: [cisco 7925 deployment guide](https://www.cisco.com/c/dam/en/us/td/docs/voice_ip_comm/cuipph/7925g/7_0/english/deployment/guide/7925dply.pdf)
