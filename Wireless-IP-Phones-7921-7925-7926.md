@@ -11,7 +11,7 @@ If you're getting messages in your log similar to:
 SCCP: Alarm Message: Severity: Informational (2), Name=SEPXXXXXXXXXXXX Load=CP7925G-1.4.8.4 Last=TCP-Timeout [67584/1241711370]
 sccp_session.c:679 sccp_session_device_thread: SEPXXXXXXXXXXXX: Closing session because connection timed out after 98 seconds (ip-address: SEPXXXXXXXXXXXX).
 ```
-try to disable WMM Mode (Wi-Fi Multimedia) in your Wireless Router/Access Point.
+try to toggle WMM Mode (Wi-Fi Multimedia) in your Wireless Router/Access Point (part of 801.11e).
 
 If you messed anything up you can reset the phone to factory default settings. To do this, go to _Settings → Phone settings_ and press `**2` - Confirm your action using the softkeys.
 
@@ -34,7 +34,7 @@ If you messed anything up you can reset the phone to factory default settings. T
 
 ## Web Administration Pages
 The phone offers a built-in web server for flashing firmware images and configuration options.
-To access the web interface, go to https://\<PhoneIP\>/index.html with your browser.
+To access the web interface, go to https://<PhoneIP>/index.html with your browser.
 
 In newer Firefox versions, you might see an _SSL_ERROR_BAD_MAC_ALERT_. Just add the IP address (or 192.168.1.100 if you're using the USB variant) to `security.tls.insecure_fallback_hosts` in _about:config_.
 
