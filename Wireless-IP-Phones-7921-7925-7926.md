@@ -21,7 +21,7 @@ When using a WPA2-PSK network, make sure to select _Auto (AKM)_ as the security 
 <scannerCommands></scannerCommands>
 ```
 
-See : [conf/SEP0000000000.cnf.xml_7925_template](https://github.com/chan-sccp/chan-sccp/blob/develop/conf/tftp/SEP0000000000.cnf.xml_7925_template)
+See : [SEP0000000000.cnf.xml_7925_template](https://github.com/chan-sccp/chan-sccp/blob/develop/conf/tftp/SEP0000000000.cnf.xml_7925_template) for a 7925 SEPxxxx.cnf.xml example.
 
 ## Web Administration Pages
 The phone offers a built-in web server for flashing firmware images and configuration options.
