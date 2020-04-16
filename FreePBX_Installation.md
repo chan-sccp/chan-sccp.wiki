@@ -40,11 +40,12 @@ If you are going to be running a dhcp server on the FreePBX server, you will nee
 yum install dhcp
 
 cat > /etc/dhcp/dhcpd.conf << EOF
+default-lease-time 86400;
+max-lease-time 172800;
+
 option cisco-tftp code 150 = array of ip-address;
 subnet 192.168.1.0 netmask 255.255.255.0 {
     range 192.168.1.150 192.168.1.200;
-    default-lease-time 86400;
-    max-lease-time 172800;
     option domain-name-servers 192.168.1.1;
     option routers 192.168.1.1;
     option cisco-tftp 192.168.1.2;
@@ -52,8 +53,8 @@ subnet 192.168.1.0 netmask 255.255.255.0 {
 }
 EOF
 
-systemctl start dhcp
-systemctl enable dhcp
+systemctl start dhcpd
+systemctl enable dhcpd
 ```
 Note: the ip-addresses in the example content above need to be adjusted to your local installation. See: [[setup-dhcp-service]] for more information.
 
