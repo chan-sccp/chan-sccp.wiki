@@ -5,6 +5,33 @@ Donations Received
 
 | Date        | Name                                                            | Amount (USD) |
 | ----------- | --------------------------------------------------------------- | ------------:|
+| 2020-04-11 | Joseph Valerio (joeyvalerio94@gmail.com ) | $50,00 |
+| 2020-04-11 | Jed Giblin (Jed.GIblin@gmail.com ) | $50,00 |
+| 2020-03-25 | Joan Nin Consulting (jninhilario@gmail.com ) | $20,00 |
+| 2020-02-19 | Randy Petersen (randynealpetersen@gmail.com ) | $5,00 |
+| 2020-02-13 | Stoyan Marinov (paypal@marinov.us ) | $50,00 |
+| 2020-02-10 | Francis Cliff (jcliff@pencliff.com ) | $100,00 |
+| 2019-11-25 | Wizardry Inc. (belew-paypal20180417@wizardry.com ) | $100,00 |
+| 2019-10-02 | Eugene Enyaosa (pnannery@msmts.com ) | $100,00 |
+| 2019-09-27 | Simon Telephonics (bill@billsimon.net ) | $20,00 |
+| 2019-04-14 | Jensen Cross Integrated Solutions (customerservice@jensencross.com ) | $20,00 |
+| 2019-04-14 | Jensen Cross Integrated Solutions (customerservice@jensencross.com ) | $10,00 |
+| 2019-04-01 | Jensen Cross Integrated Solutions (customerservice@jensencross.com ) | $35,00 |
+| 2019-01-25 | Matouš Oubrecht (ebay@oubcom.net ) | $100,00 |
+| 2019-01-17 | Шаров Виктор (egorsharov123@mail.ru ) | $5,00 |
+| 2019-01-01 | Jozef Matický (cibula@gamepub.sk ) | $111,00 |
+| 2017-02-28 | ASNET Unipessoal, Lda. (diogo@asnet.pt ) | $200,00 |
+| 2016-05-19 | Mark Cianfaglione (markcia@labrat.ca) | $100,00 |
+| 2016-05-04 | Richard Bankhead (rbankhead@gmail.com) | $40,00 |
+| 2016-02-26 | RJ Technologies, LLC (riten@jaiswal.net) | $100,00 |
+| 2016-01-19 | MODULIS.CA INC. (paypal@modulis.ca) | $100,00 |
+| 2015-11-19 | Vladimir Smitka (v.smitka@seznam.cz) | $10,00 |
+| 2015-10-08 | Edge Tech Ltd. (dparmar@edgetechltd.com) | $100,00 |
+| 2015-09-07 | Ward Mundy(wardmundy@gmail.com) | $100,00 |
+| 2015-08-06 | Robert Wilson(rob@ros.com.au) | $50,00 |
+| 2015-07-22 | Conglomorate.com Internet Solutions(drew@drewyates.com) | $150,00 |
+| 2015-06-21 | RJ Technologies, LLC(riten@jaiswal.net) | $100,00 |
+| 2015-06-01 | Marco Paland(info@paland.com) | $100,00 |
 |  8 Jan 2015 | [LinuxBox](http://www.linuxbox.cz)                              |    $  200.00 |
 | 15 Nov 2014 | [Vertiro](http://Vertiro.com.au) Softkey UriAction (D)          |    $  300.00 |
 | 12 Nov 2014 | [John Bittner / Xaccel](http://www.xaccel.net/) (D)             |    $  600.00 |
