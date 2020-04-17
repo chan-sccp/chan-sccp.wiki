@@ -5,33 +5,33 @@ Donations Received
 
 | Date        | Name                                                            | Amount (USD) |
 | ----------- | --------------------------------------------------------------- | ------------:|
-| 2020-04-11 | Joseph Valerio| $50,00 |
-| 2020-04-11 | Jed Giblin| $50,00 |
-| 2020-03-25 | Joan Nin Consulting | $20,00 |
-| 2020-02-19 | Randy Petersen | $5,00 |
-| 2020-02-13 | Stoyan Marinov | $50,00 |
-| 2020-02-10 | Francis Cliff| $100,00 |
-| 2019-11-25 | Wizardry Inc. | $100,00 |
-| 2019-10-02 | Eugene Enyaosa | $100,00 |
-| 2019-09-27 | Simon Telephonics | $20,00 |
-| 2019-04-14 | Jensen Cross Integrated Solutions | $20,00 |
-| 2019-04-14 | Jensen Cross Integrated Solutions | $10,00 |
-| 2019-04-01 | Jensen Cross Integrated Solutions | $35,00 |
-| 2019-01-25 | Matouš Oubrecht | $100,00 |
-| 2019-01-17 | Шаров Виктор | $5,00 |
-| 2019-01-01 | Jozef Matický | $111,00 |
-| 2017-02-28 | ASNET Unipessoal, Lda.| $200,00 |
-| 2016-05-19 | Mark Cianfaglione | $100,00 |
-| 2016-05-04 | Richard Bankhead | $40,00 |
-| 2016-02-26 | RJ Technologies, LLC | $100,00 |
-| 2016-01-19 | MODULIS.CA INC. | $100,00 |
-| 2015-11-19 | Vladimir Smitka  | $10,00 |
-| 2015-10-08 | Edge Tech Ltd. | $100,00 |
-| 2015-09-07 | Ward Mundy | $100,00 |
-| 2015-08-06 | Robert Wilson | $50,00 |
-| 2015-07-22 | Conglomorate.com Internet Solutions | $150,00 |
-| 2015-06-21 | RJ Technologies, LLC | $100,00 |
-| 2015-06-01 | Marco Paland | $100,00 |
+| 11 Apr 2020 | Joseph Valerio| $50,00 |
+| 11 Apr 2020 | Jed Giblin| $50,00 |
+| 25 Mar 2020 | Joan Nin Consulting | $20,00 |
+| 19 Feb 2020 | Randy Petersen | $5,00 |
+| 13 Feb 2020 | Stoyan Marinov | $50,00 |
+| 10 Feb 2020 | Francis Cliff| $100,00 |
+| 25 Nov 2019 | Wizardry Inc. | $100,00 |
+| 02 Oct 2019 | Eugene Enyaosa | $100,00 |
+| 27 Sep 2019 | Simon Telephonics | $20,00 |
+| 14 Apr 2019 | Jensen Cross Integrated Solutions | $20,00 |
+| 14 Apr 2019 | Jensen Cross Integrated Solutions | $10,00 |
+| 01 Apr 2019 | Jensen Cross Integrated Solutions | $35,00 |
+| 25 Jan 2019 | Matouš Oubrecht | $100,00 |
+| 17 Jan 2019 | Шаров Виктор | $5,00 |
+| 01 Jan 2019 | Jozef Matický | $111,00 |
+| 28 Feb 2017 | ASNET Unipessoal, Lda.| $200,00 |
+| 19 Jun 2016 | Mark Cianfaglione | $100,00 |
+| 04 Jun 2016 | Richard Bankhead | $40,00 |
+| 26 Feb 2016 | RJ Technologies, LLC | $100,00 |
+| 19 Jan 2016 | MODULIS.CA INC. | $100,00 |
+| 19 Nov 2015 | Vladimir Smitka  | $10,00 |
+| 08 Oct 2015 | Edge Tech Ltd. | $100,00 |
+| 07 Sep 2015 | Ward Mundy | $100,00 |
+| 06 Aug 2015 | Robert Wilson | $50,00 |
+| 22 Jul 2015 | Conglomorate.com Internet Solutions | $150,00 |
+| 21 Jun 2015 | RJ Technologies, LLC | $100,00 |
+| 01 Jun 2015 | Marco Paland | $100,00 |
 |  8 Jan 2015 | [LinuxBox](http://www.linuxbox.cz)                              |    $  200.00 |
 | 15 Nov 2014 | [Vertiro](http://Vertiro.com.au) Softkey UriAction (D)          |    $  300.00 |
 | 12 Nov 2014 | [John Bittner / Xaccel](http://www.xaccel.net/) (D)             |    $  600.00 |
