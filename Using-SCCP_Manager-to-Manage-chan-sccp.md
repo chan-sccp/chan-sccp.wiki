@@ -9,3 +9,9 @@ After your basic setup has been done, you can start adding extensions and then a
 After you have the first couple of devices setup, do make sure you switch off the "SCCP Connectivity" -> "Server Config" -> "Hotline" option (Enabling this option allows you to see all sccp devices. This is convenient in the configuration phase, but not safe in everyday use.)
 
 note: This page could use some images:-)
+<br>
+![General](images/FreePBX-General.png)
+![Phones](images/FreePBX-Phones.png)
+![Expansion](images/FreePBX-Expansion.png)
+![SCCPDevice](images/FreePBX-SCCPDevice.png)
+![SCCPCodec](images/FreePBX-SCCPCodec.png)
