@@ -12,6 +12,7 @@ http://www.freepbx.org/forum/freepbx/tips-and-tricks/sccp-cisco-phone-paging-int
 [macro-1way-paging]
  
 exten => s,1(check),ChanIsAvail(SCCP/${ARG1},sj)
+exten => s,n,Set(ALERT_INFO=Off)                  ; Needed to suppress any ringing (optional)
 exten => s,n,Dial(SCCP/${ARG1}/aa=1wb,5,A(beep))
 exten => s,n(end),Busy(20)
 exten => s,n,Macro(hangupcall,)
