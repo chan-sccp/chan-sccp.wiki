@@ -13,4 +13,4 @@ This section is meant to provide some helpful hints when troubleshooting a varie
 * [[Unregister, ReRegistering, Keepalive issues]]
 * [Multi Language](MultiLanguage---Codepage) support for older phones
 * [Wireless phone reregistering over and over](Wireless-IP-Phones-7921-7925-7926#potential-issues-related-to-wmm-wireless-multimedia)
-* [[Converting frequencies to transformed figures]]
+* [Converting Indication Frequencies to G3/G4 entries](Converting-frequencies-to-transformed-figures)
