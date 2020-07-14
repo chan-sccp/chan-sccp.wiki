@@ -16,4 +16,4 @@ This section is meant to provide some helpful hints when troubleshooting a varie
 * [Converting Indication Frequencies to G3/G4 entries](Converting-frequencies-to-transformed-figures)
 
 External Links:
-* [Cisco 7926 and Chan-sccp](https://www.encrypted.at/cisco-7925-with-asterisk/)
+* [Setting up a Cisco 7925 with chan-sccp](https://www.encrypted.at/cisco-7925-with-asterisk/)
