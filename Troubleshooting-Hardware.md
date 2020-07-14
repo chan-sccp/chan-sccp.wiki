@@ -14,3 +14,6 @@ This section is meant to provide some helpful hints when troubleshooting a varie
 * [Multi Language](MultiLanguage---Codepage) support for older phones
 * [Wireless phone reregistering over and over](Wireless-IP-Phones-7921-7925-7926#potential-issues-related-to-wmm-wireless-multimedia)
 * [Converting Indication Frequencies to G3/G4 entries](Converting-frequencies-to-transformed-figures)
+
+External Links:
+* [Cisco 7926 and Chan-sccp](https://www.encrypted.at/cisco-7925-with-asterisk/)
