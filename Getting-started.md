@@ -5,6 +5,9 @@ As far as I know, all Cisco 79XX support two different types of firmware: SCCP a
 
 Well: The main reason is integration and compatibility. While the SIP firmware does work great with Asterisk too, the SCCP protocol provides some really cool features that just don't even exist in the SIP protocol or they just don't work with Asterisk.
 
+Also See:
+- [[What is chan-sccp-b]]
+
 ## Preparations
 
 This manual assumes that you have basic knowledge of using a terminal (Bash) and that you're already a bit axperienced when it comes to the Asterisk VoIP server.
