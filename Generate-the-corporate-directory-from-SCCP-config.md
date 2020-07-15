@@ -11,7 +11,7 @@ You will also need to point your phone's XML config files to this PHP script wit
 In basic use, you will have to copy your _sccp.conf_ file to a reachable location for your HTTP server, like `/var/www/html`, you should be careful and make sure sensitive files are not readable by anybody.
 
 # Script
-```
+```php
 <?php
 /**
  * Written by Diederik De Groot, in July 2020
