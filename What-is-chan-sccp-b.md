@@ -36,3 +36,7 @@ chan_sccp get's the button/line assingment information from the sccp.conf (or sc
 Both the sepfile and the chan_sccp configuration are required for a phone to boot and subsequently register extensions on the phone.
 
 Note: This does not compare with the way cisco phones work when they have the sip firmware installed on them (ie use the sip protocol instead of the skinny/sccp protocol). When the sip firmware is installed, the phone will get all it's information from the sepfile (xml file). In this case the sep file would contain line/extension and button assingment information.
+
+Links:
+======
+https://www.encrypted.at/cisco-ip-phones-on-asterisk-with-chan-sccp/
