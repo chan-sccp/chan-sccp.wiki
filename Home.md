@@ -1,8 +1,15 @@
-Welcome to the wiki for the chan_sccp Project. On these pages, you can find the support documentation, example setup, Q&A and more. By the way, all members of the chan-sccp project are invited to extend this wiki, update pages and add comments.
+Welcome to the chan_sccp project wiki! You'll find some useful information on here: Support documentation, example setups, Q&A and more.
 
-**To get started, please have a look at the some of these pages:**
+All members and supporters of the chan-sccp project are invited to extend this wiki: Update some pages or add comments, everything counts!
 
-* [[What is chan-sccp-b]]
+## What is chan-sccp-b?
+Take a look at the corresponding wiki article: [[What is chan-sccp-b]]
+
+## Getting started
+Getting chan-sccp to work might seem a bit hard on the first look, but it's actually pretty easy! Head over to [[Getting started]] to get some information on what you'll need.
+
+**After that, have a look at the some of these pages to get going:**
+
 * [[Building and Installation Guide]]
 * [[How to setup the chan_sccp Module]]
 * [[Frequently Asked Questions]]
@@ -22,7 +29,7 @@ Welcome to the wiki for the chan_sccp Project. On these pages, you can find the 
 * Interesting/Remote [[Links]]
 * [Chan-SCCP developers](../blob/master/AUTHORS)
 
-**Guidelines:**
+## Guidelines
 
 * [[Reporting Issues]]
 * [[Reporting Bugs]]
