@@ -1,5 +1,6 @@
 Follow these links to find out more about these features:
 
+* [[What is chan-sccp-b]]
 * [[Shared Lines]]
 * [[Dynamic Speeddials]]
 * [[Button Configuration]]
