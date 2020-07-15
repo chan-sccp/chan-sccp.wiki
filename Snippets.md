@@ -12,6 +12,7 @@
 * [[Creating a custom phone book]]
   * [[Generate-the-corporate-directory-from-SCCP-config]]
   * [[Getting phone book from mysql database]]
+  * [[Active-Phonebook-Status-Feedback]]
 * [[Dynamic Config Generation]], Generate cnf.xml config for phones from Realtime DB
 * [[Cisco-Linksys - MAC Codes]]
 * [Push to Talk Functionality (792x)](https://github.com/chan-sccp/ptt)
