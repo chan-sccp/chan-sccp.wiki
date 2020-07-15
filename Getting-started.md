@@ -5,7 +5,7 @@ As far as I know, all Cisco 79XX support two different types of firmware: SCCP a
 
 Well: The main reason is integration and compatibility. While the SIP firmware does work great with Asterisk too, the SCCP protocol provides some really cool features that just don't even exist in the SIP protocol or they just don't work with Asterisk.
 
-## Preparing it
+## Preparations
 
 This manual assumes that you have basic knowledge of using a terminal (Bash) and that you're already a bit axperienced when it comes to the Asterisk VoIP server.
 
@@ -49,6 +49,9 @@ Example file name of archive for 7940/7960: `cmterm-7940-7960-sccp.8-1-2SR2.tar`
 
 Extract the archive and make sure to copy all of the files inside into the root directory (/) of your TFTP server.
 
+Also See:
+- [[Change-firmware-from-SIP-to-SCCP]]
+
 ## TFTP files
 After you’ve copied the needed firmware files into the root of your TFTP directory, you’ll have to create some other files to let the phone know the required firmware version.
 
@@ -84,6 +87,10 @@ Again, replace the IP address in `processNodeName` in `callManagerGroup` with th
 Check out [[Cisco phone configuration files SEPXXXXXXXXX.cnf.xml]] for more information about the config parameters.
 
 _Trick:_ You can use softlinks or aliases instead of copying the template files for each device.
+
+Also See: 
+- [[setup-tftp-service]]
+- [[setup-tftpboot-directory]]
 
 ## Next steps
 The TFTP server should now be ready to serve all needed files.  
