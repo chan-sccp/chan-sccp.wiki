@@ -13,17 +13,22 @@ In basic use, you will have to copy your _sccp.conf_ file to a reachable locatio
 # Script
 ```
 <?php
+/**
+ * Written by Diederik De Groot, in July 2020
+ * Tested and corrected by @DarkPonay
+ */
 
-// Made by Diederik De Groot, in July 2020
+// please update/change this line to make sure it's pointing at your sccp.conf file
+$inidata = parse_ast_conf("/etc/asterisk/sccp.conf");
 
-$inidata = parse_ast_conf("/path/to/your/sccp.conf");
-
+/**
+ * Extended ini parser to support asterisk conf files
+ * Which includes support for asterisk templated blocks and #includes
+ */
 function parse_ast_conf($filename)
 {
     $str = file_get_contents($filename);
-
     if(empty($str)) return false;
-
     if (preg_match_all("/#include (.*)/", $str, $includes)) {
         foreach($includes[1] as $include) {
             $str .= file_get_contents($include);
@@ -88,7 +93,6 @@ function parse_ast_conf($filename)
 }
 
 $count = count($inidata);
-
 $xml = new SimpleXMLElement('<CiscoIPPhoneDirectory/>');
 $title = $xml->addChild("Title", "Corporate Directory");
 $prompt = $xml->addChild("Prompt", $count. " Records");
