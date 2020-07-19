@@ -8,7 +8,7 @@ Take a look at the corresponding wiki article: [[What is chan-sccp-b]]
 ## Getting started
 Getting chan-sccp to work might seem a bit hard on the first look, but it's actually pretty easy! Head over to [[Getting started]] to get some information on what you'll need.
 
-**After that, have a look at the some of these pages to get going:**
+**After that, have a look at some of these pages to get going:**
 
 * [[Building and Installation Guide]]
 * [[How to setup the chan_sccp Module]]
