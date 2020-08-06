@@ -196,9 +196,11 @@ You can improve the speed for large page groups by using push2phone.php.  Replac
 
     echo $pusher->push2phone($ip)
 
-with
+with:
 
-    exec("php push2phone.php {$ip} \"{$uri}\" {$this->options['phone']['uid']} {$this->options['phone']['pwd']} > /dev/null &")
+    $uid = $this->options['phone']['uid']
+    $pwd = $this->options['phone']['pwd']
+    exec("php push2phone.php {$ip} \"{$uri}\" {$uid} {$pwd} > /dev/null &")
 
 This will shell off a php process and background it, moving on to the next phone while the new process waits for a responce.  Paging a dozen sets on a dual core PC with 4gb of RAM only takes 0.2s.
 
