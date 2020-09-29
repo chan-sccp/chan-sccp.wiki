@@ -1,7 +1,7 @@
 *Please note, this is not my work, credit goes to [Diederik de Groot](https://sourceforge.net/u/ddegroot/) and Bob Brown I believe*
 
 Initial version published here by p_lindheimer:
-http://www.freepbx.org/forum/freepbx/tips-and-tricks/sccp-cisco-phone-paging-intercom
+- https://community.freepbx.org/t/sccp-cisco-phone-paging-intercom/3503
 
 **1. Configure your paging group in FreePBX** 
   Note - Add a single phone to test with and add as system resources allow – paging is VERY system resource intense so paging 100 phones all at once can have bad results.
