@@ -65,13 +65,16 @@ database del DEVICE/<Paging Group\>/autoanswer macro
 Different Solution (Using the Multicasting & XML-push instead)
 --------------------------------------------------------------
 Add a multicast transmission extension to the dialplan:
+```
 exten => 500,n,Page(MulticastRTP/basic/239.0.0.1:1234);
+```
 
 Push an XML Message to the phones that want to start listening:
-
-   <CiscoIPPhoneExecute\>
-   <ExecuteItem Priority="0" URL="RTPMRx:239.0.0.1:1234:50"/\>
-   </CiscoIPPhoneExecute\>
+```
+<CiscoIPPhoneExecute\>
+<ExecuteItem Priority="0" URL="RTPMRx:239.0.0.1:1234:50"/\>
+</CiscoIPPhoneExecute\>
+```
 
 Dial extension 500 
 
