@@ -31,6 +31,6 @@ If you like you can add !silent as an auxiliary parameter to make this line a si
 
 Would create a line connection for this device. In this case it would be connected to line 111 at subscriptionId 2, with a specific callerId '7975'. It would show up on the phone as 'Shared' and be silent when the the shared line is run. 
 
-If you call this line including the subscriptionId (like DIAL(111@2) however, the device would ring, This setup is sometimes used in a so called Boss/Secretary Setup.
+If you call this line including the subscriptionId (like DIAL(SCCP/111@2) however, the device would ring, This setup is sometimes used in a so called Boss/Secretary Setup.
 
 
