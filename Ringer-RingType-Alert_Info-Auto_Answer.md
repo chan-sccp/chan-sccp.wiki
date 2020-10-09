@@ -46,6 +46,9 @@ This will create a button that is silent by default (will not ring), the incomin
 ### Using AUTO_ANSWER setting
 
 You can use this to automatically answer an incoming call. Using 1way(1w) will switch mute the microphone on the incoming side, after answering the call.
+
+Definition: ```Dial(SCCP/[Extension]/aa=[1w|w2], [timeout], [flags]);```
+
 Example:
 ```
 Set(__AUTO_ANSWER=2way);
