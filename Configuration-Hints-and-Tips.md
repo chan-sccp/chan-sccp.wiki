@@ -15,7 +15,7 @@ Here you will find links to useful hints and tips for setting up the Cisco SCCP 
 * [[Adding custom ringtones|Adding-custom-ringtones]]
 * [[Shared-Lines]]
 * [PTT - Push-to-Talk](https://github.com/chan-sccp/ptt)
-* [[Ringer-RingType-Alert_Info]]
+* [[Ringer-RingType-Alert_Info-Auto_Answer]]
 * [[registration, keepalive and srst]]
 * [[Active Phonebook Status Feedback]]
 * [multilanguage](MultiLanguage---Codepage) support for older phones
