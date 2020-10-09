@@ -42,3 +42,17 @@ We have mapped these bellcore values as follows.
 Example: ```button = line, 1100!silent```
 
 This will create a button that is silent by default (will not ring), the incoming call is still indicated on the phone though. You can overwrite the button silent parameter by giving the incoming call ringtype='urgent'. If the incoming call is urgent, silence will be broken and the line will ring.
+
+### Using AUTO_ANSWER setting
+
+You can use this to automatically answer an incoming call. Using 1way(1w) will switch mute the microphone on the incoming side, after answering the call.
+Example:
+```
+Set(__AUTO_ANSWER=2way);
+Dial(SCCP/1100, 60);
+```
+or
+```
+Dial(SCCP/1100/aa=1w, 60);
+```
+
