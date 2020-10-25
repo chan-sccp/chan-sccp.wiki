@@ -24,8 +24,8 @@ This is a listing of IDs for all of the keys on the 7900 series of telephones to
 | Key of interest | Regular Function | When shifted with help, it could... |
 | :-- | :-- | :-- |
 | "Screen On" Key | Turns the screen on if asleep. (Turns off touch functionality if held down for 60s) | Turn the screen OFF manually. |
-| Speed Dial Key | Calls a pre-defined telephone number | Calls an alternate telephone number. |
-| Speaker Key | Initiates new call, switches current call audio to loudspeaker, or disconnects ongoing loudspeaker call. | Initiate system-wide page |
+| Speed Dial Key | Calls a pre-defined telephone number | Call an alternate telephone number. |
+| Speaker Key | Initiates new call, switches current call audio to loudspeaker, or disconnects ongoing loudspeaker call. | Initiate a system-wide page |
 
 As you can see, the possibilities are endless.
 
@@ -59,7 +59,8 @@ On the CP-7970G, CP-7971G, and CP-7975G there are a total of 8 lighted line, fea
 |8|8019|
 
 ## Feature Keys
-When keys are used for anything other than line or line pool access. Example: BLF, Speed Dial or Visual Parking Lot (Feature available in Chan_SCCP-B channel driver for Asterisk and FreePBX [here](http://chan-sccp-b.sourceforge.net)
+When keys are used for anything other than line or line pool access.
+Example: BLF, Speed Dial or Visual Parking Lot.
 
 _Note: The key ID remains the same regardless of the state of the line._
 
@@ -74,7 +75,7 @@ _Note: The key ID remains the same regardless of the state of the line._
 |7|8131|
 |8|8132|
 
-## Keypad / Dialing Pad
+## Dialing Keypad
 
 | Digit | Key ID |
 | :--: | :-- |
@@ -91,7 +92,7 @@ _Note: The key ID remains the same regardless of the state of the line._
 | # | 8010 |
 | * | 8011 |
 
-## 79XX Softkeys (by Key ID)
+## Softkeys
 
 | Softkey | Key ID |
 | :-- | :-- |
@@ -112,23 +113,156 @@ _Note: The key ID remains the same regardless of the state of the line._
 | Dial | 2059 |
 | More | 8086 |
 
-## Function Cluster
+## Function Cluster Keys
 
 | Function Key | Key ID |
 | :-- | :-- |
-| Messages | 5012 |
+| Settings | 1012 |
 | Directories | 2012 |
 | Applications | 3012 |
-| Settings | 1012 |
 | Help pressed twice | 4000 |
 | Help pressed once | 4003 |
+| Messages | 5012 |
+
+## Function Cluster Menu Items
+
+When a certain menu from the function cluster is on-screen (messages, directories, applications and settings) and the help key is pressed followed by selecting one of the items in that menu by pressing the Select softkey while the item is highlighted, the following key IDs are sent to the URL designated in the phone's SEP configuration file. 
+
+### Settings Menu Items
+
+| Settings Menu Item | Key ID |
+| :-- | :-- |
+| 1 User Preferences | 1017 |
+| 2 Network Configuration | 1018 |
+| 3 Device Configuration | 1019 |
+| 4 Security Configuration | 1147 |
+| 5 Model Information | 1020 |
+| 6 Status | 1021 |
+| 7 Applications | 1261 |
+| Exit Softkey | 1016 |
+
+#### Unlocked Softkeys in Settings Menu
+
+These are the key IDs for softkeys visible when settings menu is unlocked by * * #.
+
+| Softkey | Key ID |
+| :-- | :-- |
+| Edit | 1016 |
+| Exit | 1066 |
+| Erase | 1067 |
+
+#### User Preferences Sub-Menu Key IDs
+
+| Menu Item | Key ID |
+| :-- | :-- |
+| 1 Rings | 1022 |
+| ... Default Ring | 1024 |
+| ... Line a,b,c... | 1025, 1026, 1027... |
+| 2 Background Images | 1139 |
+| ... Selection a,b,c... | 1140, 1141, 1142... |
+| 3 Audio Preferences | 1116 |
+| ... Wideband Headset | 1206 |
+| ... Wideband Handset | 1218 |
+| 4 Brightness | 1258 |
+| ... Softkey Down | 1044 |
+| ... Softkey Up | 1045 |
+| ... Softkey Save | 1046 |
+| ... Sofkey Cancel | 1047 |
+| 5 Viewing Angle | 1023 |
+| ... Softkey Down | 1044 |
+| ... Softkey Up | 1045 |
+| ... Softkey Save | 1046 |
+| ... Sofkey Cancel | 1047 |
+
+#### Network Configuration Sub-Menu Key IDs
+
+| Menu Item | Key ID |
+| :-- | :-- |
+| 1 IPv4 Configuration | 1244 |
+| 2 IPv6 Configuration | 1245 |
+| 3 MAC Address | 1050 |
+| 4 Host Name | 1051 |
+| 5 Operational VLAN ID | 1061 |
+| 6 Admin. VLAN ID | 1062 |
+| 7 SW Port Configuration | 1091 |
+| 8 PC Port Configuration | 1092 |
+| 9 PC VLAN | 1184 |
+
+#### Device Configuration Sub-Menu Key IDs
+
+| Menu Item | Key ID |
+| :-- | :-- |
+| 1 Unified CM Configuration | 1161 |
+| 2 HTTP Configuration | 1162 |
+| 3 Locale Configuration | 1163 |
+| 4 UI Configuration | 1168 |
+| 5 Media Configuration | 1166 |
+| 6 Power Save Configuration | 1164 |
+| 7 Ethernet Configuration | 1165 |
+| 8 Security Configuration | 1147 |
+| 9 QoS Configuration | 1167 |
+| 10 Network Configuration | 1193 |
+
+#### Security Configuration Sub-Menu Key IDs
+
+| Menu Item | Key ID |
+| :-- | :-- |
+| 1 Web Access Enabled | 1142 |
+| 2 Security Mode | 1143 |
+| 3 MIC | 1144 |
+| 4 Trust List | 1176 |
+| 5 802.1X Authentication | 1210 |
+| 6 802.1X Authentication Status | 1211 |
+
+#### Model Information Sub-Menu Key IDs
+
+| Menu Item | Key ID |
+| :-- | :-- |
+| 1 Model Number | 1095 |
+| 2 MAC Address | 1050 |
+| 3 Load File | 1096 |
+| 4 Boot Load ID | 1098 |
+| 5 Serial Number | 1099 |
+| 6 MIC | 1144 |
+| 7 LSC | 1145 |
+| 8 Call Control Protocol | 1185 |
+
+#### Status Sub-Menu Key IDs
+
+| Menu Item | Key ID |
+| :-- | :-- |
+| 1 Status Messages | 1100 |
+| 2 Network Statistics | 1101 |
+| 3 Firmware Versions | 1117 |
+| 4 Expansion Modules | 1186 |
+| ... Expansion Module 1 | 1187 |
+| ... Expansion Module 2 | 1188 |
+| 5 Call Statistics | 1189 |
+
+#### Applications Sub-Menu Softkeys
+
+| Softkey | Key ID |
+| :-- | :-- |
+| Details | 1262 |
+| Exit | 1263 |
+
+### Directories Menu Items
+
+| Directory | Key ID |
+| :-- | :-- |
+| Missed Calls | 2053 |
+| Received Calls | 2054 |
+| Placed Calls | 2055 |
+| Custom XML Directory 1 | 2056 |
+| Custom XML Directory 2 | 2057 |
+| Custom XML Directory 3 | 2058 |
 
 ## Volume Rocker
 
 | Direction | Key ID |
 | :-- | :-- |
-| Left (Vol Dn) | 9004 |
 | Right (Vol Up) | 9003 |
+| Left (Vol Dn) | 9004 |
 
 ## Audio Cluster
 
@@ -143,8 +277,8 @@ _Note: The key ID remains the same regardless of the state of the line._
 | Direction | Key ID |
 | :-- | :-- |
 | Up and Down | 8087 |
-| Right | 8165 |
 | Left | 8164 |
+| Right | 8165 |
 
 ## Hardware Keys / Other
 
@@ -152,4 +286,4 @@ _Note: The key ID remains the same regardless of the state of the line._
 | :-- | :-- |
 | Hookswitch | 4000 |
 
-More is on the way! Stay tuned. 10/24/20
+More is on the way! Stay tuned. 10/25/20
