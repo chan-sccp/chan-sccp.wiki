@@ -1,6 +1,6 @@
 # About Cisco™ 7900 Series Key IDs
 
-![Chart: 7900 Model Key IDs](http://rsrc.jcis.us/KeyIDs-79xx.jpg)
+![7900 Series Key ID Diagram](http://rsrc.jcis.us/KeyIDs-79xxv2.jpg)
 
 Most of the 7900 series of phones from Cisco™ include a Help key in the middle of the function cluster to the right of the phone. When this key is pressed before another key or pressed alone followed by pausing for 3 seconds, the phone sends an ID variable back to a URL. This URL is defined in your SEP configuration file as:
 
