@@ -49,3 +49,8 @@ Once the conference is started you will be presented with the conflist menu whic
 *Question*: Creating a conference call on my 7961 does not seem to work. Once I hit the Conference softbutton, it will create a conference but put me and the other person directly into the conference without giving me any way to call a third party.
 
 *Solution*: Just put the first person on hold, dial the second person (and a third, fourth etc) and then press the conference button. All of the calls connected to your phone will automatically be put into the conference.
+
+### DTMF in Conferences ###
+*Question*: Trying to press keys on the phone's keypad does not send any DTMF through to the other parties.
+
+*Solution*: While in the conference list, the phone is assuming that you are trying to switch between conference participants in order to perform an action. To send DTMF, either press the Exit softkey or tap the call icon in the upper left of the phone screen. You can then send DTMF.
