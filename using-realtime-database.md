@@ -2,17 +2,16 @@ MySQL
 -----------
 /etc/asterisk/res_config_mysql.conf:
 
-    [general]
+    [asterisk]
+    dbname = asterisk
+    dbuser = asterisk                                       ; The user name specific to your implementation, asterisk or freepbxuser, etc.
+    dbpass = asterisk_password
     ;dbhost = 10.11.12.13
     ;dbport = 3306
     dbsock = /var/lib/mysql/mysql.sock                      ; Either use dbsock or dbhost/dbport combination. 
                                                             ; dbsock is preferred when the database is on the local machine
                                                             ; The location of mysql.sock may vary from system to system (please check)
-    requirements = warn                                       ; Needs to be specified since asterisk 1.8, cannot be left out
-    [asterisk]
-    dbname = asterisk
-    dbuser = asterisk
-    dbpass = asterisk_password
+    requirements = warn                                     ; Needs to be specified since asterisk 1.8, cannot be left out 
 
 To load the sample database schema into the database do:
 
@@ -96,7 +95,7 @@ Asterisk Configuration for Realtime
 Clarification:
 - The 'alias' above is what chan-sccp (sccp.conf) used to look up where to find the realtime table.
 - The 'driver' tells asterisk (extconfig) which driver should be used to access the database. This also determines which res_config_xxxx file is used.
-- The 'dbsection' refers to the section name withing the res_config_xxxx file.
+- The 'dbsection' refers to the section name within the res_config_xxxx file. Note, This MUST match from res_config_xxxx
 - The 'dbtablename' is the name within the database that should be associated with this alias.
 
 Chan-sccp-b Configuration for Realtime
