@@ -4,6 +4,7 @@
 * [[Monitor and Pickup Incoming Calls via Speeddial Using Custom Devstate]]
 * [[Busy Lamp Field]]
 * [[Sign In/Out of Queue using BLF. Monitor Queue using BLF, allow pickup]]
+* (Intercom/Paging)[FreePBX_Intercom-Paging-HowTo]
 * [[Multicast-Paging]]
 * [[Active-Phonebook-Status-Feedback]]
 
