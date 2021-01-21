@@ -1,5 +1,3 @@
-*Please note, this is not my work, credit goes to [Diederik de Groot](https://sourceforge.net/u/ddegroot/) and Bob Brown I believe*
-
 Initial version published here by p_lindheimer:
 - https://community.freepbx.org/t/sccp-cisco-phone-paging-intercom/3503
 
@@ -8,58 +6,31 @@ Initial version published here by p_lindheimer:
 
 **2a. Add the following to /etc/asterisk/extensions_custom.conf:**
 
-~~~~~~
-[macro-1way-paging]
- 
-exten => s,1(check),ChanIsAvail(SCCP/${ARG1},sj)
-exten => s,n,Set(ALERT_INFO=Off)          ; Needed to suppress any ringing (optional)
-exten => s,n,Dial(SCCP/${ARG1}/aa=1wb,5,A(beep))
-exten => s,n(end),Busy(20)
-exten => s,n,Macro(hangupcall,)
-exten => s,check+101,Busy(20)
-exten => s,n,Macro(hangupcall,)
-~~~~~~
- 
-**In CLI… add the paging group in the database (replacing <Paging Group\> with your group ext):**
+```
+[macro-sccp_aa1w]             ; auto_answer 1 way communication (receive only)
+exten => s, 1, Set(AUTO_ANSWER=2way)
+
+[macro-sccp_aa2w]             ; auto_answer 2 way communication
+exten => s, 1, Set(AUTO_ANSWER=2way)
+```
+**In CLI… we need to instruct freepbx how to auto answer an sccp extension when included in a paging group. To do this we need to add an entry in the ASTDB for each extension in question. We do this by:
+
+```
+database put DEVICE/[EXTENSION]/autoanswer macro sccp_aa1w
+```
+or
+```
+database put DEVICE/[EXTENSION]/autoanswer macro sccp_aa2w
+```
+depending if you want 1 way (aa1w) or 2 way (aa2w) communication during paging. When a larger group of phones are paged i would recommend "aa1w". Note: Replace "[EXTENSION]" with the number of the extension you are adding. Example for extension 1234:
+```
+database put DEVICE/1234/autoanswer macro sccp_aa1w
+```
+**To remove the auto_answer from an extension in the database:**
 
 ~~~~~~
-database put DEVICE/**<Paging Group\>**/autoanswer macro 1way-paging
+database del DEVICE/[EXTENSION]/autoanswer macro
 ~~~~~~
-
-**To remove the paging group in the database:**
-
-~~~~~~
-database del DEVICE/**<Paging Group\>**/autoanswer macro
-~~~~~~
-
-**2b.  If you want 2 way paging use: (not suggested for multiple phones)**
-
-~~~~~~
-[macro-2way-paging]
- 
-exten => s,1(check),ChanIsAvail(SCCP/${ARG1},sj)
-exten => s,n,Set(ALERT_INFO=Off)          ; Needed to suppress any ringing (optional)
-exten => s,n,Dial(SCCP/${ARG1}/aa=2wb,5,A(beep))
-exten => s,n(end),Busy(20)
-exten => s,n,Macro(hangupcall,)
-exten => s,check+101,Busy(20)
-exten => s,n,Macro(hangupcall,)
-~~~~~~
-
-**In CLI… add the paging group in the database (replacing <Paging Group\> with your group ext):**
-
-~~~~~~
-database put DEVICE/<Paging Group\>/autoanswer macro 2way-paging
-~~~~~~
-
-**To remove the paging group in the database:**
-
-~~~~~~
-database del DEVICE/<Paging Group\>/autoanswer macro
-~~~~~~
-
-**Then be sure to CLI> *dialplan reload* **
-
 
 
 Different Solution (Using the Multicasting & XML-push instead)
