@@ -13,6 +13,12 @@ exten => s, 1, Set(AUTO_ANSWER=2way)
 [macro-sccp_aa2w]             ; auto_answer 2 way communication
 exten => s, 1, Set(AUTO_ANSWER=2way)
 ```
+If you want to suppress the ringing you can add:
+```
+exten => s, 1, Set(ALERT_INFO=Off);
+```
+To these macro's.
+
 **In CLI… we need to instruct freepbx how to auto answer an sccp extension when included in a paging group. To do this we need to add an entry in the ASTDB for each extension in question. We do this by:
 
 ```
