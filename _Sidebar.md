@@ -18,6 +18,7 @@
     * [[Donate]]
 * Sample device configs
   * [7970/7971](Sample-Configuration---Cisco-7970-7971)
+  * [VG224/VG248](vg224_vg248_chan-sccp-b)
 * [[Configuration Hints and Tips]]
 * Interesting/Remote [[Links]]
 * [Chan-SCCP developers](../blob/master/AUTHORS)
