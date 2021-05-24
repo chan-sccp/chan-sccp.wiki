@@ -14,7 +14,7 @@ How to install sccp_manager
 ```
 mysql -p asterisk < /usr/src/chan-sccp/conf/mysql-v5_enum.sql
 ```
-2. Download the [sccp_manager module](https://github.com/chan-sccp/sccp_manager/tarball/extension_mobility) to your desktop.
+2. Download the [sccp_manager module](https://github.com/chan-sccp/sccp_manager/tarball/develop) to your desktop.
 
 3. Create a new tab and log in to FreePBX
 4. Goto FreePBX Admin -> Module Admin.
