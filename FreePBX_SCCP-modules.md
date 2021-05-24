@@ -1,9 +1,10 @@
 FreePBX Plugin Modules:
 -----
 
-There have been multiple FreePBX Plugin module over time. The current one is [Chan_SCCP GUI Manager for FreePBX](https://github.com/PhantomVl/sccp_manager) also called 'sccp_manager'. 
+There have been multiple FreePBX Plugin module over time. The current one is [Chan_SCCP GUI Manager for FreePBX](https://github.com/chan-sccp/sccp_manager) also called 'sccp_manager'. 
 
-sccp_manager is a fork of SCCP_Manager created by @cynjut ([See below](FreePBX_SCCP-modules#historic-plugin-modules)).
+chan-sccp/sccp_manager is a fork of phantomVl/SCCP_Manager maintained by @phantomVl ([See below](FreePBX_SCCP-modules#historic-plugin-modules)).
+phantomVl/sccp_manager is a fork of cynjut/SCCP_Manager created by @cynjut ([See below](FreePBX_SCCP-modules#historic-plugin-modules)).
 
 
 How to install sccp_manager
@@ -13,7 +14,7 @@ How to install sccp_manager
 ```
 mysql -p asterisk < /usr/src/chan-sccp/conf/mysql-v5_enum.sql
 ```
-2. Download the [sccp_manager module](https://github.com/PhantomVl/sccp_manager/tarball/extension_mobility) to your desktop.
+2. Download the [sccp_manager module](https://github.com/chan-sccp/sccp_manager/tarball/extension_mobility) to your desktop.
 
 3. Create a new tab and log in to FreePBX
 4. Goto FreePBX Admin -> Module Admin.
