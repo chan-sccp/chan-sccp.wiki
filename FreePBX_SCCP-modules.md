@@ -6,6 +6,13 @@ There have been multiple FreePBX Plugin module over time. The current one is [Ch
 chan-sccp/sccp_manager is a fork of phantomVl/SCCP_Manager maintained by @phantomVl ([See below](FreePBX_SCCP-modules#historic-plugin-modules)).
 phantomVl/sccp_manager is a fork of cynjut/SCCP_Manager created by @cynjut ([See below](FreePBX_SCCP-modules#historic-plugin-modules)).
 
+Prerequisites
+----
+
+sccp_manager requires PHPx.x-zip to be installed (where x.x is the installed version of PHP)
+For example, on Debian, use
+apt-get install PHPx.x-zip
+
 
 How to install sccp_manager
 -----
