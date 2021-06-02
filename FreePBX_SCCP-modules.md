@@ -11,8 +11,9 @@ Prerequisites
 
 sccp_manager requires PHPx.x-zip to be installed (where x.x is the installed version of PHP).
 For example, on Debian, use
+```
 apt-get install PHPx.x-zip
-
+```
 
 How to install sccp_manager
 -----
