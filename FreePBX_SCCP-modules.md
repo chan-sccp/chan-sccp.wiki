@@ -25,9 +25,15 @@ mysql -p asterisk < /usr/src/chan-sccp/conf/mysql-v5_enum.sql
 2. Create a new tab and log in to FreePBX
 3. Go to Admin -> Module Admin
 4. Click Upload Modules.
-5. Enter the following url
+5. Enter one of the following urls:
+
+Stable
 ```
 https://github.com/chan-sccp/sccp_manager/tarball/develop/chan-sccp-sccp_manager-legacy-1-g9ef59f0.tar
+```
+Develop
+```
+https://github.com/chan-sccp/sccp_manager/archive/refs/heads/develop.zip
 ```
 6. Click Download From Web.
 7. Click Manage Local Modules.
