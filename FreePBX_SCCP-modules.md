@@ -27,7 +27,7 @@ mysql -p asterisk < /usr/src/chan-sccp/conf/mysql-v5_enum.sql
 4. Click Upload Modules.
 5. Enter the following url
 ```
-https://github.com/chan-sccp/sccp_manager/tarball/develop
+https://github.com/chan-sccp/sccp_manager/tarball/develop/chan-sccp-sccp_manager-legacy-1-g9ef59f0.tar
 ```
 6. Click Download From Web.
 7. Click Manage Local Modules.
