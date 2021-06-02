@@ -31,7 +31,7 @@ Stable
 ```
 https://github.com/chan-sccp/sccp_manager/tarball/develop/chan-sccp-sccp_manager-legacy-1-g9ef59f0.tar
 ```
-Develop. _This module can be updated through module admin as modifications are made_
+Develop. _This module can be updated through module admin as modifications are made, but may still have issues_
 ```
 https://github.com/chan-sccp/sccp_manager/archive/refs/heads/develop.zip
 ```
