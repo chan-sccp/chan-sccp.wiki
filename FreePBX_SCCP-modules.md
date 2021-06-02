@@ -29,7 +29,7 @@ mysql -p asterisk < /usr/src/chan-sccp/conf/mysql-v5_enum.sql
 ```
 https://github.com/chan-sccp/sccp_manager/tarball/develop
 ```
-6. click Download From Web.
+6. Click Download From Web.
 7. Click Manage Local Modules.
 8. Find and click SCCP Manager. Check Install. Click Process button.
 9. Confirm installation.
