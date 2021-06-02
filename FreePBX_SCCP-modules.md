@@ -9,7 +9,7 @@ phantomVl/sccp_manager is a fork of cynjut/SCCP_Manager created by @cynjut ([See
 Prerequisites
 ----
 
-sccp_manager requires PHPx.x-zip to be installed (where x.x is the installed version of PHP)
+sccp_manager requires PHPx.x-zip to be installed (where x.x is the installed version of PHP).
 For example, on Debian, use
 apt-get install PHPx.x-zip
 
