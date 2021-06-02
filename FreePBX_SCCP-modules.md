@@ -29,14 +29,13 @@ mysql -p asterisk < /usr/src/chan-sccp/conf/mysql-v5_enum.sql
 ```
 https://github.com/chan-sccp/sccp_manager/tarball/develop
 ```
-and click Download From Web
-6. Browse to the location of the module on your computer (desktop) and select Upload.
-7. Click Manage Local Modules.
-8. Find and click SCCP Manager. Check Install. Click Process button.
-9. Confirm installation.
-10. Close Status window.
-11. Apply Config to FreePBX.
-12. Continue to [[Using-SCCP_Manager-to-Manage-chan-sccp]]
+and click Download From Web.
+6. Click Manage Local Modules.
+7. Find and click SCCP Manager. Check Install. Click Process button.
+8. Confirm installation.
+9. Close Status window.
+10. Apply Config to FreePBX.
+11. Continue to [[Using-SCCP_Manager-to-Manage-chan-sccp]]
 
 Historic Plugin Modules
 -----
