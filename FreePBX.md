@@ -3,7 +3,7 @@ FreePBX is licensed under the GNU General Public License (GPL), an open source l
 FreePBX can be installed manually or as part of the pre-configured FreePBX Distro that includes the system OS, Asterisk, FreePBX GUI and assorted dependencies. 
 
 * [Installation](FreePBX_Installation)
-* [SCCP Modules](FreePBX_SCCP-modules)
+* [SCCP Modules](https://github.com/chan-sccp/sccp_manager/blob/develop/README.md#link)
 * [FreePBX Firewall](FreePBX_Firewall)
 * [[Using SCCP_Manager to Manage chan sccp]]
 * [Dialplan](FreePBX_Dialplan)
