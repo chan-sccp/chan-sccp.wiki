@@ -15,6 +15,7 @@ The following prerequisites are required:
       * The GNU make program
       * Posix Utilities like awk, sed, tr, etc
       * **Recent GNU C compiler (>= 4.3) see [Snippets](Snippets)**
+* If you want to use non-latin characters on the phones (cyrillic for example), ```libiconv``` must be installed first
 
 Building and Installation
 -------------------------
