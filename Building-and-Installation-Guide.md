@@ -5,7 +5,9 @@ These instructions are valid for most UNIX-like operating systems, including BSD
 Precompiled for your Platform
 
 In [README.md](../blob/README.md) you can find links to a lot of pre-compiled versions of chan-sccp. You can just at the specific repository file specific to your platform to your system and install chan-sccp from there.
+
 Prerequisites
+-------------
 
 The following prerequisites are required:
 
