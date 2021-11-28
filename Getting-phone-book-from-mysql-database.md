@@ -168,11 +168,26 @@ if ( ($page=='') )
 
 Updating the SEPxxxxxxxxxx.cnf.xml -or- XMLDefault.xnf.xml file
 ---------------------------------------------------------------
-In order for the telephone to configure its menu system to use the new directory, you must make sure you update the <DirectoryURL> tag in this file.  The following is an example (remember to change the IP address):
+In order for the telephone to configure its menu system to use the new directory, you must make sure you update the <DirectoryURL> tag in this file.
+
+### Static Config:
+If you're using static config files, you can just enter the URL directly. The following is an example (remember to change the IP address):
 
 ```xml
 <directoryURL>http://[your_web_server_ip]/cisco/menu.xml</directoryURL>
 ```
+
+### Realtime Config
+If you're using a realtime database, any manual changes to the config XML files will be overwritten. 
+1. Go to 'SCCP Connectivity' > 'Server Config'
+2. Select the 'SCCP Device URL' tab 
+3. Enter your directory URL (http://[your_web_server_ip]/cisco/menu.xml) into the 'Phone directory service URL' box
+4. Click 'Submit'
+5. Go to 'SCCP Connectivity' > 'Phones Manager'
+6. Select the 'SCCP Phone' tab
+7. Select all of your phones
+8. Click the 'Create CNF' button
+9. Click the 'Reset Device' button
 
 Finished!
 ---------
