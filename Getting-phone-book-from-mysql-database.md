@@ -13,7 +13,7 @@ For this example, you will require 3 files:
 * menu2.xml
 * search.php
 
-These three files need to be stored on a web server accessible by your telephones (not necessarily the public/WAN).
+These three files need to be stored on a web server accessible by your telephones (not necessarily the public/WAN). If you're running the FreePBX distro, you can use its webserver by putting them in the /var/www/html/cisco directory.
 
 For this purposes of this simple How-To, just follow these steps:
 
