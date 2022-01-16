@@ -66,3 +66,4 @@ Here is a list of some of the supported phones, as seen in the [chan-sccp source
 | Cisco SPA500DS (32 Buttons)   |
 | Cisco SPA932DS (32 Buttons)   |
 | Cisco ATA 186                 |
+| Cisco ATA 188                 |
