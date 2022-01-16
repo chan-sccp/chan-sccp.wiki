@@ -1,5 +1,6 @@
 This section is meant to provide some helpful hints when troubleshooting a variety of software/hardware issues.
 
+* [[Supported-Phones]]
 * [[SCCP Phone Is Unprovisioned or Is Unable to Obtain an IP Address]]
 * [[Outbound Calls Cannot Be Placed from a SCCP Phone]]
 * [[Inbound Calls Cannot Be Received on a SCCP Phone]]
