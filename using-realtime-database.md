@@ -1,3 +1,5 @@
+## NOTE: If you're using a modern version of sccp_manager, it will automatically set up the Realtime Database for you. This information is meant for anyone using an older version, (or not running sccp_manager).
+
 MySQL
 -----------
 /etc/asterisk/res_config_mysql.conf:
