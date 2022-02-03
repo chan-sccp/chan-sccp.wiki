@@ -1,4 +1,6 @@
-Saving the configuration in some kind of online storage like postgresql, mysql or ldap instead of   a file, that is what asterisk calls a realtime configuration. Because the settings can be recalled in realtime. If you have compiled you asterisk server with support for postgresql, mysql or sqlite(3), then you can store the line and device configuration in one of these databases. Underneath you will find setup examples for all of these databases.
+## NOTE: If you're using a modern version of sccp_manager, it will automatically set up the Realtime Database for you. This information is meant for anyone using an older version, (or not running sccp_manager).
+
+Saving the configuration in some kind of online storage like postgresql, mysql or ldap instead of a file, that is what asterisk calls a realtime configuration. Because the settings can be recalled in realtime. If you have compiled you asterisk server with support for postgresql, mysql or sqlite(3), then you can store the line and device configuration in one of these databases. Underneath you will find setup examples for all of these databases.
 
 There are several advantages to using a realtime setup, namely:
 
