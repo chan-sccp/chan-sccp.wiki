@@ -25,7 +25,7 @@ Advanced Setup
 * [IPv6 Configuration](IPv6-Configuration)
 * [Change firmware from SIP to SCCP](Change-firmware-from-SIP-to-SCCP)
 * [using templated sccp.conf file](using-templated-sccp.conf-file)
-* [using realtime database](using-realtime-database)
+* [using realtime database](Realtime-Configuration)
 * [advanced features](advanced-features)
 * [automatic provisioning](automatic-provisioning)
 * [Troubles using VOIP and SCCP through a Firewall (NAT)](Troubles-using-VOIP-and-SCCP-through-a-Firewall-(NAT))
