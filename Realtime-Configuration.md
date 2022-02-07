@@ -1,5 +1,3 @@
-## NOTE: If you're using a modern version of sccp_manager, it will automatically set up the Realtime Database for you. The information below is meant for anyone using an older version, (or not running sccp_manager).
-
 Saving the configuration in some kind of online storage like postgresql, mysql or ldap instead of a file, that is what asterisk calls a realtime configuration. Because the settings can be recalled in realtime. If you have compiled you asterisk server with support for postgresql, mysql or sqlite(3), then you can store the line and device configuration in one of these databases. Underneath you will find setup examples for all of these databases.
 
 There are several advantages to using a realtime setup, namely:
@@ -15,9 +13,12 @@ There are several advantages to using a realtime setup, namely:
 * sccp reload line 1111
 * sccp reset SEP0012345676
 * sccp restart SEP0012345676
+
  
 SCCP Setup
 ----------
+
+
 Before following the information below, do check out the ./conf directory in the source distribution, it will contain exact example files tailored to the version you are using. These might be a better fit than the example presented below.
 
 To use realtime entries the only thing you need in the sccp.conf \[general\] sections is:
