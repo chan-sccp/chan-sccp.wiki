@@ -14,10 +14,12 @@ There are several advantages to using a realtime setup, namely:
 * sccp reset SEP0012345676
 * sccp restart SEP0012345676
 
- 
-SCCP Setup
 ----------
 
+## NOTE: If you're using a modern version of sccp_manager, it will automatically set up the Realtime Database for you. The information below this line is meant for anyone using an older version, (or not running sccp_manager). 
+
+SCCP Setup
+----------
 
 Before following the information below, do check out the ./conf directory in the source distribution, it will contain exact example files tailored to the version you are using. These might be a better fit than the example presented below.
 
