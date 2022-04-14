@@ -13,3 +13,8 @@ hotline_extension=111
 </pre>
 
 This will add a Hotline on all phones, dialing 111 via context default.
+
+
+***
+
+Note: Hotline is disabled by modern versions of SCCP Manager
