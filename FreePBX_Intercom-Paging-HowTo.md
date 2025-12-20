@@ -15,7 +15,7 @@ exten => s, 1, Set(AUTO_ANSWER=2way)
 ```
 If you want to suppress the ringing you can add:
 ```
-exten => s, 1, Set(ALERT_INFO=Off);
+exten => s, n, Set(ALERT_INFO=Off);
 ```
 To these macro's.
 
